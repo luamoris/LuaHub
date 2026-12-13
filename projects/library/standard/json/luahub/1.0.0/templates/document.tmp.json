@@ -1,0 +1,28 @@
+{
+   "id": "",
+   "name": "",
+   "description": "",
+   "enabled": true,
+   "settings": {
+      "language": "en",
+      "theme": "dark",
+      "timeout": 30
+   },
+   "tags": [
+      ""
+   ],
+   "items": [
+      {
+         "id": "",
+         "name": "",
+         "quantity": 0,
+         "enabled": true
+      }
+   ],
+   "metadata": {
+      "created": "",
+      "updated": "",
+      "version": 1
+   },
+   "notes": null
+}

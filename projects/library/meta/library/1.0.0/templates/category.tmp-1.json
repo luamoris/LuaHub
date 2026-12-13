@@ -1,0 +1,31 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "",
+   "description": "",
+   "items": [
+      {
+         "type": "category",
+         "name": "",
+         "path": "",
+         "items": [
+            {
+               "type": "category",
+               "name": "",
+               "path": "",
+               "items": []
+            },
+            {
+               "type": "rule",
+               "name": "",
+               "path": ""
+            }
+         ]
+      },
+      {
+         "type": "rule",
+         "name": "",
+         "path": ""
+      }
+   ]
+}

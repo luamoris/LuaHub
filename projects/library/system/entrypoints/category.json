@@ -1,0 +1,13 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "entrypoints",
+   "description": "Agent entry-point formats sharing the universal system.workflow protocol.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "agents",
+         "path": "./agents/rule.json"
+      }
+   ]
+}

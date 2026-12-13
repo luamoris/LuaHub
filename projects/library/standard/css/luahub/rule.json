@@ -1,0 +1,18 @@
+{
+   "id": "24897045188e4ba6a54dd092af7349a1",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.css.luahub",
+   "name": "LuaHub CSS",
+   "description": "CSS formatting, organization and maintainable styling.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

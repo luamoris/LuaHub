@@ -1,0 +1,18 @@
+{
+   "id": "eb577dd15e164993b9e27e438fedf185",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.review",
+   "name": "LuaHub Review Rules",
+   "description": "Review criteria, findings, scope, evidence and structured review reports.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

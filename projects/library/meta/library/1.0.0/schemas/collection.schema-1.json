@@ -1,0 +1,49 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "LuaHub Collection Metadata",
+   "type": "object",
+   "properties": {
+      "type": {
+         "type": "string",
+         "const": "collection",
+         "description": "Metadata type."
+      },
+      "schema": {
+         "type": "integer",
+         "description": "Metadata schema number.",
+         "minimum": 1,
+         "const": 1
+      },
+      "name": {
+         "type": "string",
+         "description": "Collection directory name.",
+         "pattern": "^[a-z0-9-]+$"
+      },
+      "description": {
+         "type": "string",
+         "description": "Brief description.",
+         "minLength": 1
+      },
+      "protected": {
+         "type": "boolean",
+         "description": "Whether the collection is protected."
+      },
+      "items": {
+         "type": "array",
+         "description": "Recursive item tree.",
+         "items": {
+            "$ref": "category.schema-1.json#/$defs/item"
+         },
+         "uniqueItems": true
+      }
+   },
+   "required": [
+      "type",
+      "schema",
+      "name",
+      "description",
+      "protected",
+      "items"
+   ],
+   "additionalProperties": false
+}

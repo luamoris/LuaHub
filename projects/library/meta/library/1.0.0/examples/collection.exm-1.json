@@ -1,0 +1,26 @@
+{
+   "type": "collection",
+   "schema": 1,
+   "name": "system",
+   "description": "LuaHub system rules.",
+   "protected": true,
+   "items": [
+      {
+         "type": "category",
+         "name": "entrypoints",
+         "path": "./entrypoints/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "agents",
+               "path": "./entrypoints/agents/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "rule",
+         "name": "workflow",
+         "path": "./workflow/rule.json"
+      }
+   ]
+}

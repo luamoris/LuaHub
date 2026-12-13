@@ -1,0 +1,18 @@
+{
+   "id": "cc49d5223e9840f1bb138e4515adf0aa",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.project",
+   "name": "LuaHub Project Rules",
+   "description": "Single and Multi organization, naming, relative paths and project metadata.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

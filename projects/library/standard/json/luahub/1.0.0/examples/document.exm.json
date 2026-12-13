@@ -1,0 +1,36 @@
+{
+   "id": "example-document",
+   "name": "Example Document",
+   "description": "An illustrative document demonstrating JSON data structures.",
+   "enabled": true,
+   "settings": {
+      "language": "en",
+      "theme": "dark",
+      "timeout": 30
+   },
+   "tags": [
+      "example",
+      "documentation",
+      "configuration"
+   ],
+   "items": [
+      {
+         "id": "example-item-1",
+         "name": "First Item",
+         "quantity": 10,
+         "enabled": true
+      },
+      {
+         "id": "example-item-2",
+         "name": "Second Item",
+         "quantity": 0,
+         "enabled": false
+      }
+   ],
+   "metadata": {
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "version": 1
+   },
+   "notes": null
+}

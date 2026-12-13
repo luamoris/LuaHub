@@ -1,0 +1,18 @@
+{
+   "id": "",
+   "type": "rule",
+   "schema": 1,
+   "latest": "",
+   "key": "",
+   "name": "",
+   "description": "",
+   "author": "",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "",
+         "path": ""
+      }
+   ]
+}

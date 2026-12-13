@@ -1,0 +1,18 @@
+{
+   "id": "9eef87d96b234c3cb1bf9a3a3c1630cf",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.rust.luahub",
+   "name": "LuaHub Rust",
+   "description": "Rust organization, ownership, interfaces and error handling.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

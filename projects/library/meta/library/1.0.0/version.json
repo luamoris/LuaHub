@@ -1,0 +1,102 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "a8fae9b604d0cceccad8efde20d80ef507b1dcd520c8c15bd669580a2700500b",
+   "description": "Initial library organization rules and metadata contracts, with schemas, templates and examples.",
+   "date": "2026-12-07",
+   "language": "en",
+   "include": [
+      "**/library.json",
+      "**/collection.json",
+      "**/category.json",
+      "**/rule.json",
+      "**/version.json"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Library organization, metadata contracts, artifact numbering and library versioning."
+   },
+   "schemas": [
+      {
+         "path": "./schemas/library.schema-1.json",
+         "description": "Library metadata schema.",
+         "schema": 1
+      },
+      {
+         "path": "./schemas/collection.schema-1.json",
+         "description": "Collection metadata schema.",
+         "schema": 1
+      },
+      {
+         "path": "./schemas/category.schema-1.json",
+         "description": "Category metadata schema.",
+         "schema": 1
+      },
+      {
+         "path": "./schemas/rule.schema-1.json",
+         "description": "Rule metadata schema.",
+         "schema": 1
+      },
+      {
+         "path": "./schemas/version.schema-1.json",
+         "description": "Version metadata schema.",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "./templates/library.tmp-1.json",
+         "description": "Library metadata template.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/collection.tmp-1.json",
+         "description": "Collection metadata template.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/category.tmp-1.json",
+         "description": "Category metadata template.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/rule.tmp-1.json",
+         "description": "Rule metadata template.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/version.tmp-1.json",
+         "description": "Version metadata template.",
+         "schema": 1
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/library.exm-1.json",
+         "description": "Library metadata example.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/collection.exm-1.json",
+         "description": "Collection metadata example.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/category.exm-1.json",
+         "description": "Category metadata example.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/rule.exm-1.json",
+         "description": "Rule metadata example.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/version.exm-1.json",
+         "description": "Version metadata example.",
+         "schema": 1
+      }
+   ]
+}

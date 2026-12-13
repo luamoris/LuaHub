@@ -1,0 +1,18 @@
+{
+   "id": "504bf205da0c497fb44b09b596c4156f",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.markdown.luahub",
+   "name": "LuaHub Markdown",
+   "description": "Markdown formatting and readable document structure.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

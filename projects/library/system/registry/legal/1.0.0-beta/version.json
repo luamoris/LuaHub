@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/_registry/_LEGAL.json"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Legal document editions, effective versions, translations and integrity metadata."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

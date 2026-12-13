@@ -1,0 +1,18 @@
+{
+   "id": "a664342a24734a71ad74afada288311f",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.registry.licenses",
+   "name": "LuaHub License Registry Rules",
+   "description": "Third-party resources, provenance, licenses and distribution scope.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

@@ -1,0 +1,18 @@
+{
+   "id": "114df7cec8294c74a9a1139e1d7f4752",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.security.luahub",
+   "name": "LuaHub Security",
+   "description": "Universal security principles for project development, data handling and operation.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

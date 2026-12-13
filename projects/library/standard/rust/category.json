@@ -1,0 +1,13 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "rust",
+   "description": "Rust development standards.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "luahub",
+         "path": "./luahub/rule.json"
+      }
+   ]
+}

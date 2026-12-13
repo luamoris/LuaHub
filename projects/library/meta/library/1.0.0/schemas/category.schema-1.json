@@ -1,0 +1,121 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "LuaHub Category Metadata",
+   "type": "object",
+   "properties": {
+      "type": {
+         "type": "string",
+         "const": "category",
+         "description": "Metadata type."
+      },
+      "schema": {
+         "type": "integer",
+         "description": "Metadata schema number.",
+         "minimum": 1,
+         "const": 1
+      },
+      "name": {
+         "type": "string",
+         "description": "Category directory name.",
+         "pattern": "^[a-z0-9-]+$"
+      },
+      "description": {
+         "type": "string",
+         "description": "Brief description.",
+         "minLength": 1
+      },
+      "items": {
+         "type": "array",
+         "description": "Recursive item tree.",
+         "items": {
+            "$ref": "#/$defs/item"
+         },
+         "uniqueItems": true
+      }
+   },
+   "required": [
+      "type",
+      "schema",
+      "name",
+      "description",
+      "items"
+   ],
+   "additionalProperties": false,
+   "$defs": {
+      "item": {
+         "oneOf": [
+            {
+               "type": "object",
+               "properties": {
+                  "type": {
+                     "type": "string",
+                     "const": "category",
+                     "description": "Item type."
+                  },
+                  "name": {
+                     "type": "string",
+                     "description": "Item directory name.",
+                     "pattern": "^[a-z0-9-]+$"
+                  },
+                  "path": {
+                     "type": "string",
+                     "description": "Relative path to category metadata.",
+                     "pattern": "^\\./(?:(?!\\.{1,2}(?:/|$))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}$)[^/\\\\:\\x00-\\x1f]+$",
+                     "allOf": [
+                        {
+                           "pattern": "/category\\.json$"
+                        }
+                     ]
+                  },
+                  "items": {
+                     "type": "array",
+                     "description": "Recursive child items.",
+                     "items": {
+                        "$ref": "#/$defs/item"
+                     },
+                     "uniqueItems": true
+                  }
+               },
+               "required": [
+                  "type",
+                  "name",
+                  "path",
+                  "items"
+               ],
+               "additionalProperties": false
+            },
+            {
+               "type": "object",
+               "properties": {
+                  "type": {
+                     "type": "string",
+                     "const": "rule",
+                     "description": "Item type."
+                  },
+                  "name": {
+                     "type": "string",
+                     "description": "Item directory name.",
+                     "pattern": "^[a-z0-9-]+$"
+                  },
+                  "path": {
+                     "type": "string",
+                     "description": "Relative path to rule metadata.",
+                     "pattern": "^\\./(?:(?!\\.{1,2}(?:/|$))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}$)[^/\\\\:\\x00-\\x1f]+$",
+                     "allOf": [
+                        {
+                           "pattern": "/rule\\.json$"
+                        }
+                     ]
+                  }
+               },
+               "required": [
+                  "type",
+                  "name",
+                  "path"
+               ],
+               "additionalProperties": false
+            }
+         ]
+      }
+   }
+}

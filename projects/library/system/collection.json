@@ -1,0 +1,133 @@
+{
+   "type": "collection",
+   "schema": 1,
+   "name": "system",
+   "description": "LuaHub project contracts and system document rules.",
+   "protected": true,
+   "items": [
+      {
+         "type": "rule",
+         "name": "app",
+         "path": "./app/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "custom",
+         "path": "./custom/rule.json"
+      },
+      {
+         "type": "category",
+         "name": "entrypoints",
+         "path": "./entrypoints/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "agents",
+               "path": "./entrypoints/agents/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "rule",
+         "name": "faq",
+         "path": "./faq/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "legal",
+         "path": "./legal/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "marketing",
+         "path": "./marketing/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "project",
+         "path": "./project/rule.json"
+      },
+      {
+         "type": "category",
+         "name": "registry",
+         "path": "./registry/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "cookies",
+               "path": "./registry/cookies/rule.json"
+            },
+            {
+               "type": "rule",
+               "name": "docs",
+               "path": "./registry/docs/rule.json"
+            },
+            {
+               "type": "rule",
+               "name": "legal",
+               "path": "./registry/legal/rule.json"
+            },
+            {
+               "type": "rule",
+               "name": "licenses",
+               "path": "./registry/licenses/rule.json"
+            },
+            {
+               "type": "rule",
+               "name": "regist",
+               "path": "./registry/regist/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "rule",
+         "name": "release",
+         "path": "./release/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "reports",
+         "path": "./reports/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "review",
+         "path": "./review/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "rules",
+         "path": "./rules/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "spec",
+         "path": "./spec/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "structure",
+         "path": "./structure/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "tasks",
+         "path": "./tasks/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "tests",
+         "path": "./tests/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "views",
+         "path": "./views/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "workflow",
+         "path": "./workflow/rule.json"
+      }
+   ]
+}

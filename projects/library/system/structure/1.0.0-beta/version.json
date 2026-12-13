@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/_STRUCTURE.json"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Annotated source structure and maintenance of the project structure registry."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

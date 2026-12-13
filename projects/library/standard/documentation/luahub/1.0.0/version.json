@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "7c7bb07d1ae55a4f878e7cb7ffb4d167300f42ff6fef5ed399e98896c146eeba",
+   "description": "Documentation necessity, accuracy, information organization, maintenance procedures and validation criteria.",
+   "date": "2026-12-07",
+   "language": "en",
+   "include": [
+      "**/*.md"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Universal documentation principles, information classification and maintenance requirements."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

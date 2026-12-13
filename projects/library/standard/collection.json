@@ -1,0 +1,189 @@
+{
+   "type": "collection",
+   "schema": 1,
+   "name": "standard",
+   "description": "Universal development standards.",
+   "protected": false,
+   "items": [
+      {
+         "type": "category",
+         "name": "code",
+         "path": "./code/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./code/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "cpp",
+         "path": "./cpp/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./cpp/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "css",
+         "path": "./css/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./css/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "documentation",
+         "path": "./documentation/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./documentation/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "html",
+         "path": "./html/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./html/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "javascript",
+         "path": "./javascript/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./javascript/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "json",
+         "path": "./json/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./json/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "kiss",
+         "path": "./kiss/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./kiss/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "markdown",
+         "path": "./markdown/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./markdown/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "react",
+         "path": "./react/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./react/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "report",
+         "path": "./report/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./report/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "rust",
+         "path": "./rust/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./rust/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "security",
+         "path": "./security/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./security/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "translation",
+         "path": "./translation/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./translation/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "typescript",
+         "path": "./typescript/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./typescript/luahub/rule.json"
+            }
+         ]
+      }
+   ]
+}

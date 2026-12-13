@@ -1,0 +1,18 @@
+{
+   "id": "866099808d9e4b61888ed2fb62f4bf66",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.legal",
+   "name": "LuaHub Legal Document Rules",
+   "description": "Legal documents, dated editions, translations and review before release.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

@@ -1,0 +1,18 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "399b960c0982ae83cdf0fd43822740d017021881bafd9fdd5b14b49fde062ef6",
+   "description": "Universal security requirements, secure development procedure and validation criteria.",
+   "date": "2026-12-07",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Universal security requirements."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

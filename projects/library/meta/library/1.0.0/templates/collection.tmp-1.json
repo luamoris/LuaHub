@@ -1,0 +1,32 @@
+{
+   "type": "collection",
+   "schema": 1,
+   "name": "",
+   "description": "",
+   "protected": false,
+   "items": [
+      {
+         "type": "category",
+         "name": "",
+         "path": "",
+         "items": [
+            {
+               "type": "category",
+               "name": "",
+               "path": "",
+               "items": []
+            },
+            {
+               "type": "rule",
+               "name": "",
+               "path": ""
+            }
+         ]
+      },
+      {
+         "type": "rule",
+         "name": "",
+         "path": ""
+      }
+   ]
+}

@@ -1,0 +1,18 @@
+{
+   "id": "aff5d3046e0548f5a383766701ea2a61",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.code.luahub",
+   "name": "LuaHub Code",
+   "description": "General maintainability, modularity, reuse and error handling principles.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

@@ -1,0 +1,18 @@
+{
+   "id": "4537d8a136a948b4a62c3395eade8719",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.react.luahub",
+   "name": "LuaHub React",
+   "description": "React components, hooks, state and composition.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

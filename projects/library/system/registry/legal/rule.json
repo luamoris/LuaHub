@@ -1,0 +1,18 @@
+{
+   "id": "947de81238644417a60365df52f7388d",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.registry.legal",
+   "name": "LuaHub Legal Registry Rules",
+   "description": "Legal document editions, effective versions, translations and integrity metadata.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

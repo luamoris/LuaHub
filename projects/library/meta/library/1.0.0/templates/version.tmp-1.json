@@ -1,0 +1,40 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "",
+   "hash": "",
+   "description": "",
+   "date": "",
+   "language": "en",
+   "include": [
+      ""
+   ],
+   "exclude": [
+      ""
+   ],
+   "rules": {
+      "path": "./RULES.md",
+      "description": ""
+   },
+   "schemas": [
+      {
+         "path": "",
+         "description": "",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "",
+         "description": "",
+         "schema": 1
+      }
+   ],
+   "examples": [
+      {
+         "path": "",
+         "description": "",
+         "schema": 1
+      }
+   ]
+}

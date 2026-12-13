@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/APP.md"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Purpose, implemented capabilities and current product behavior in APP.md."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

@@ -1,0 +1,18 @@
+{
+   "id": "2a1aadd7886044bc997f239c0244de21",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.documentation.luahub",
+   "name": "LuaHub Documentation",
+   "description": "Documentation necessity, information accuracy, organization and maintenance.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

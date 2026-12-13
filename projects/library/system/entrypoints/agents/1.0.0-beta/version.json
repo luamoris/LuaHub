@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for AGENTS.md entry points; rule content and templates are pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/AGENTS.md"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "AGENTS.md formation, placement, project discovery references and fallback behavior."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

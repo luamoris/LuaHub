@@ -1,0 +1,13 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "entrypoints",
+   "description": "Agent entrypoint rules.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "agents",
+         "path": "./agents/rule.json"
+      }
+   ]
+}

@@ -1,0 +1,22 @@
+{
+   "type": "library",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "name": "LuaHub Library",
+   "description": "LuaHub rules library.",
+   "language": "en",
+   "collections": [
+      {
+         "name": "meta",
+         "path": "./meta/collection.json"
+      },
+      {
+         "name": "system",
+         "path": "./system/collection.json"
+      },
+      {
+         "name": "standard",
+         "path": "./standard/collection.json"
+      }
+   ]
+}

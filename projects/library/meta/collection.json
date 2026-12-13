@@ -1,0 +1,14 @@
+{
+   "type": "collection",
+   "schema": 1,
+   "name": "meta",
+   "description": "Library metadata and organization rules.",
+   "protected": true,
+   "items": [
+      {
+         "type": "rule",
+         "name": "library",
+         "path": "./library/rule.json"
+      }
+   ]
+}

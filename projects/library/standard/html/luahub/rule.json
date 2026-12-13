@@ -1,0 +1,18 @@
+{
+   "id": "54ef0b715ed74df383f60f7f4e260eee",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.html.luahub",
+   "name": "LuaHub HTML",
+   "description": "HTML semantics, document structure and accessibility.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

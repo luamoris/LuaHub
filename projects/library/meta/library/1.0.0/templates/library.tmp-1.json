@@ -1,0 +1,22 @@
+{
+   "type": "library",
+   "schema": 1,
+   "version": "",
+   "name": "",
+   "description": "",
+   "language": "en",
+   "collections": [
+      {
+         "name": "meta",
+         "path": "./meta/collection.json"
+      },
+      {
+         "name": "system",
+         "path": "./system/collection.json"
+      },
+      {
+         "name": "standard",
+         "path": "./standard/collection.json"
+      }
+   ]
+}

@@ -1,0 +1,262 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "LuaHub Version Metadata",
+   "type": "object",
+   "properties": {
+      "type": {
+         "type": "string",
+         "const": "version",
+         "description": "Metadata type."
+      },
+      "schema": {
+         "type": "integer",
+         "description": "Metadata schema number.",
+         "minimum": 1,
+         "const": 1
+      },
+      "version": {
+         "type": "string",
+         "description": "Rule set version.",
+         "pattern": "^[1-9][0-9]*\\.0\\.0(?:-beta)?$"
+      },
+      "hash": {
+         "type": "string",
+         "description": "SHA-256 of version content.",
+         "pattern": "^[0-9a-f]{64}$"
+      },
+      "description": {
+         "type": "string",
+         "description": "Brief description.",
+         "minLength": 1
+      },
+      "date": {
+         "type": "string",
+         "description": "Release date.",
+         "format": "date",
+         "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "language": {
+         "type": "string",
+         "const": "en",
+         "description": "Published rule language."
+      },
+      "include": {
+         "type": "array",
+         "description": "Included glob patterns.",
+         "items": {
+            "type": "string",
+            "description": "Glob pattern.",
+            "minLength": 1
+         },
+         "uniqueItems": true
+      },
+      "exclude": {
+         "type": "array",
+         "description": "Excluded glob patterns.",
+         "items": {
+            "type": "string",
+            "description": "Glob pattern.",
+            "minLength": 1
+         },
+         "uniqueItems": true
+      },
+      "rules": {
+         "type": "object",
+         "properties": {
+            "path": {
+               "type": "string",
+               "const": "./RULES.md",
+               "description": "Relative path to the rules document."
+            },
+            "description": {
+               "type": "string",
+               "description": "Brief description.",
+               "minLength": 1
+            }
+         },
+         "required": [
+            "path",
+            "description"
+         ],
+         "additionalProperties": false
+      },
+      "schemas": {
+         "type": "array",
+         "description": "Registered schemas.",
+         "items": {
+            "type": "object",
+            "properties": {
+               "path": {
+                  "type": "string",
+                  "description": "Relative resource path.",
+                  "pattern": "^\\./(?:(?!\\.{1,2}(?:/|$))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}$)[^/\\\\:\\x00-\\x1f]+$",
+                  "allOf": [
+                     {
+                        "pattern": "^\\./schemas/.+\\.schema-[1-9][0-9]*\\.json$"
+                     }
+                  ]
+               },
+               "description": {
+                  "type": "string",
+                  "description": "Brief description.",
+                  "minLength": 1
+               },
+               "schema": {
+                  "type": "integer",
+                  "description": "Associated JSON Schema number.",
+                  "minimum": 1
+               }
+            },
+            "required": [
+               "path",
+               "description",
+               "schema"
+            ],
+            "additionalProperties": false
+         },
+         "uniqueItems": true
+      },
+      "templates": {
+         "type": "array",
+         "description": "Registered templates.",
+         "items": {
+            "type": "object",
+            "properties": {
+               "path": {
+                  "type": "string",
+                  "description": "Relative resource path.",
+                  "pattern": "^\\./(?:(?!\\.{1,2}(?:/|$))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}$)[^/\\\\:\\x00-\\x1f]+$",
+                  "allOf": [
+                     {
+                        "pattern": "^\\./templates/.+\\.tmp(?:-[1-9][0-9]*)?\\.[^/]+$"
+                     }
+                  ]
+               },
+               "description": {
+                  "type": "string",
+                  "description": "Brief description.",
+                  "minLength": 1
+               },
+               "schema": {
+                  "type": "integer",
+                  "description": "Associated JSON Schema number, when applicable.",
+                  "minimum": 1
+               }
+            },
+            "required": [
+               "path",
+               "description"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+               {
+                  "if": {
+                     "properties": {
+                        "path": {
+                           "pattern": "\\.tmp-[1-9][0-9]*\\.json$"
+                        }
+                     }
+                  },
+                  "then": {
+                     "required": [
+                        "schema"
+                     ]
+                  },
+                  "else": {
+                     "not": {
+                        "required": [
+                           "schema"
+                        ]
+                     },
+                     "properties": {
+                        "path": {
+                           "pattern": "\\.tmp\\.[^/]+$"
+                        }
+                     }
+                  }
+               }
+            ]
+         },
+         "uniqueItems": true
+      },
+      "examples": {
+         "type": "array",
+         "description": "Registered examples.",
+         "items": {
+            "type": "object",
+            "properties": {
+               "path": {
+                  "type": "string",
+                  "description": "Relative resource path.",
+                  "pattern": "^\\./(?:(?!\\.{1,2}(?:/|$))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}$)[^/\\\\:\\x00-\\x1f]+$",
+                  "allOf": [
+                     {
+                        "pattern": "^\\./examples/.+\\.exm(?:-[1-9][0-9]*)?\\.[^/]+$"
+                     }
+                  ]
+               },
+               "description": {
+                  "type": "string",
+                  "description": "Brief description.",
+                  "minLength": 1
+               },
+               "schema": {
+                  "type": "integer",
+                  "description": "Associated JSON Schema number, when applicable.",
+                  "minimum": 1
+               }
+            },
+            "required": [
+               "path",
+               "description"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+               {
+                  "if": {
+                     "properties": {
+                        "path": {
+                           "pattern": "\\.exm-[1-9][0-9]*\\.json$"
+                        }
+                     }
+                  },
+                  "then": {
+                     "required": [
+                        "schema"
+                     ]
+                  },
+                  "else": {
+                     "not": {
+                        "required": [
+                           "schema"
+                        ]
+                     },
+                     "properties": {
+                        "path": {
+                           "pattern": "\\.exm\\.[^/]+$"
+                        }
+                     }
+                  }
+               }
+            ]
+         },
+         "uniqueItems": true
+      }
+   },
+   "required": [
+      "type",
+      "schema",
+      "version",
+      "hash",
+      "description",
+      "date",
+      "language",
+      "include",
+      "exclude",
+      "rules",
+      "schemas",
+      "templates",
+      "examples"
+   ],
+   "additionalProperties": false
+}

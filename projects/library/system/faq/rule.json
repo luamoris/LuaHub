@@ -1,0 +1,18 @@
+{
+   "id": "6aacb3bc54924a63a7a2a610fe3faf70",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "system.faq",
+   "name": "LuaHub FAQ Rules",
+   "description": "Factual product questions, answers, limitations and troubleshooting.",
+   "author": "LUAMORIS",
+   "protected": true,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

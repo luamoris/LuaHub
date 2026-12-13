@@ -1,0 +1,34 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "8c6ccc3a501d8188e0356480d444be3dec828a7b0c6afcf8de7f2ef68e93421c",
+   "description": "JSON formatting, data organization, schema guidance, maintenance procedures and illustrative resources.",
+   "date": "2026-12-07",
+   "language": "en",
+   "include": [
+      "**/*.json"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "JSON formatting and maintenance of structured data."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/document.tmp.json",
+         "description": "Illustrative general JSON document template."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/document.exm.json",
+         "description": "Populated JSON document demonstrating data types and nested structures."
+      },
+      {
+         "path": "./examples/document.schema.exm.json",
+         "description": "Illustrative JSON Schema for the example document; not a library metadata contract."
+      }
+   ]
+}

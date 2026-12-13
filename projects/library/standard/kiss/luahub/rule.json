@@ -1,0 +1,18 @@
+{
+   "id": "0281c8a59a7847dbba759232c891fc4f",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.kiss.luahub",
+   "name": "LuaHub KISS",
+   "description": "General simplicity principles across design, implementation and documentation.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

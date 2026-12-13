@@ -1,0 +1,21 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/*.jsx",
+      "**/*.tsx"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "React components, hooks, state and composition."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

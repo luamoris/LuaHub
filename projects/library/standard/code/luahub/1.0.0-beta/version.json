@@ -1,0 +1,33 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-07",
+   "language": "en",
+   "hash": null,
+   "include": [
+      "**/*.js",
+      "**/*.jsx",
+      "**/*.mjs",
+      "**/*.cjs",
+      "**/*.ts",
+      "**/*.tsx",
+      "**/*.mts",
+      "**/*.cts",
+      "**/*.cpp",
+      "**/*.cc",
+      "**/*.cxx",
+      "**/*.h",
+      "**/*.hpp",
+      "**/*.rs"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "General maintainability, modularity, reuse and error handling principles."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

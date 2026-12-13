@@ -1,0 +1,18 @@
+{
+   "id": "8a22b61b892442bd99e456f742f8f52d",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.json.luahub",
+   "name": "LuaHub JSON",
+   "description": "JSON formatting and maintenance of structured data.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": true,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

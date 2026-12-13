@@ -1,0 +1,47 @@
+# Installed dependencies and local environments
+node_modules/
+.venv/
+venv/
+
+# Generated builds and caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vite/
+.turbo/
+.cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# Test output and coverage
+coverage/
+.pytest_cache/
+playwright-report/
+test-results/
+
+# Local environment variables (keep safe configuration examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+
+# Logs, editor recovery files and operating system metadata
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local IDE state
+.idea/
+.vs/
+
+# Local project documentation and agent tools
+/agents/
+AGENTS.md

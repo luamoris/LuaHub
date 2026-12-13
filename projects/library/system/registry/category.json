@@ -1,0 +1,33 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "registry",
+   "description": "Project registry rule sets.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "cookies",
+         "path": "./cookies/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "docs",
+         "path": "./docs/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "legal",
+         "path": "./legal/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "licenses",
+         "path": "./licenses/rule.json"
+      },
+      {
+         "type": "rule",
+         "name": "regist",
+         "path": "./regist/rule.json"
+      }
+   ]
+}

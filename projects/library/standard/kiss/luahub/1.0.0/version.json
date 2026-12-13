@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5e54515081a30f3a61d3ec2219f64a18d36e2c3f4077cbc6a35da5c7ee16745f",
+   "description": "General KISS principles, limitations, decision-making procedure and validation criteria.",
+   "date": "2026-12-07",
+   "language": "en",
+   "include": [
+      "**/*"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "General simplicity principles across design, implementation and documentation."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

@@ -1,0 +1,18 @@
+{
+   "id": "dc8c93aff9e24b24a472311aa2f3016a",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.javascript.luahub",
+   "name": "LuaHub JavaScript",
+   "description": "JavaScript organization, language usage and maintainable implementation.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}
