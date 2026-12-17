@@ -1,0 +1,19 @@
+project/
+├── next.config.mjs         # output: "standalone" when selected
+├── package.json
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── api/status/route.ts
+│   ├── server/
+│   │   ├── auth/
+│   │   └── data/
+│   └── views/
+├── tests/
+└── .next/                 # Generated
+    ├── standalone/
+    └── static/
+
+For standalone deployment, stage the traced server output and the required public and .next/static files at their supported runtime paths, or serve static assets separately. Inject private runtime configuration externally. The generated tree is illustrative, not an instruction to create empty directories.

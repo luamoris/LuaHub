@@ -17,6 +17,10 @@
       {
          "name": "standard",
          "path": "./standard/collection.json"
+      },
+      {
+         "name": "architecture",
+         "path": "./architecture/collection.json"
       }
    ]
 }

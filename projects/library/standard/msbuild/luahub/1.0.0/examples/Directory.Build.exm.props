@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONFIGURATION: Directory.Build
+
+   Early defaults for a managed-only repository. Rename to Directory.Build.props at the repository root.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project>
+
+   <PropertyGroup>
+      <BuildProfile Condition="'$(BuildProfile)' == ''">Dev</BuildProfile>
+      <ProductBuildRoot>$(MSBuildThisFileDirectory)build/</ProductBuildRoot>
+   </PropertyGroup>
+
+   <!-- Example requires unique project names and one managed project per project directory. -->
+   <PropertyGroup>
+      <BaseIntermediateOutputPath>$(ProductBuildRoot)obj/$(MSBuildProjectName)/$(BuildProfile)/$(Platform)/</BaseIntermediateOutputPath>
+      <BaseOutputPath>$(ProductBuildRoot)bin/$(MSBuildProjectName)/$(BuildProfile)/$(Platform)/</BaseOutputPath>
+   </PropertyGroup>
+
+   <PropertyGroup>
+      <DefaultItemExcludes>$(DefaultItemExcludes);$(ProductBuildRoot)**/*</DefaultItemExcludes>
+   </PropertyGroup>
+
+</Project>

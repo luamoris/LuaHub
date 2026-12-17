@@ -1,0 +1,68 @@
+/* =================================
+   THEMES
+==================================== */
+
+:root {
+
+   --app-background: light-dark(#f5f5f5, #0f0f0f);
+   --app-surface: light-dark(#ffffff, #191919);
+   --app-surface-hover: light-dark(#e5e5e5, #303030);
+   --app-surface-pressed: light-dark(#dddddd, #383838);
+   --app-text-primary: light-dark(#202020, #e5e5e5);
+   --app-text-secondary: light-dark(#505050, #a3a3a3);
+   --app-text-on-accent: light-dark(#ffffff, #0f0f0f);
+   --app-text-link: light-dark(#005a9c, #8ec5fc);
+   --app-border: light-dark(#767676, #707070);
+   --app-accent: light-dark(#087d2c, #00ff66);
+   --app-success: light-dark(#087d2c, #00ff66);
+   --app-warning: light-dark(#805500, #ffcc66);
+   --app-danger: light-dark(#a12626, #ff6666);
+   --app-scroll-thumb: light-dark(#767676, #858585);
+
+   /* Automatic theme; explicit selection overrides the supported schemes. */
+   color-scheme: light dark;
+
+}
+
+:root[data-theme="dark"] {
+
+   color-scheme: dark;
+
+}
+
+:root[data-theme="light"] {
+
+   color-scheme: light;
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

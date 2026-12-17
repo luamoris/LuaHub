@@ -1,0 +1,18 @@
+{
+   "id": "607f20997b8a4d0f871d899011e1ac4f",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.winui3.luahub",
+   "name": "LuaHub WinUI 3",
+   "description": "WinUI 3 interface organization, application lifecycle and platform integration.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

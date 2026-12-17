@@ -1,0 +1,20 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5d71a0438e16be752b90a68429a58eda2b0466f8b5abe8ab7fcfd8baff0893a6",
+   "description": "Report structure, result states, verifiability, final-state reporting, historical integrity and maintenance procedures.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [
+      "**/*.md"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Clear factual reporting of results, checks, limitations and remaining work."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

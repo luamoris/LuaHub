@@ -1,0 +1,18 @@
+{
+   "id": "37ef544f9b9949c89db9a329f4861aac",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.python.luahub",
+   "name": "LuaHub Python",
+   "description": "Python language organization, type contracts and maintainable implementation.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

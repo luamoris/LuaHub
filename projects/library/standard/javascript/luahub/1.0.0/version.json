@@ -1,0 +1,53 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "01618ab1afb028554abdb11cf214b3982d556846c3361193ce559b899c8ce8a4",
+   "description": "Initial release of JavaScript organization, formatting, JSDoc contracts, modules, asynchronous operations and resource lifecycle requirements.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [
+      "**/*.js",
+      "**/*.jsx",
+      "**/*.mjs",
+      "**/*.cjs"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "JavaScript file organization, syntax, naming, type contracts, asynchronous behavior, DOM, security and resource management requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/module.tmp.js",
+         "description": "Module template with replaceable header, dependency, function contract and implementation placeholders."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/module.exm.js",
+         "description": "Document parsing and serialization with shared contracts and runtime validation."
+      },
+      {
+         "path": "./examples/constants.exm.js",
+         "description": "Shared document text length constraint with documented units."
+      },
+      {
+         "path": "./examples/types.exm.js",
+         "description": "Reusable document data and visitor callback JSDoc contracts."
+      },
+      {
+         "path": "./examples/class.exm.js",
+         "description": "Encapsulated counter class with private state and documented public methods."
+      },
+      {
+         "path": "./examples/async.exm.js",
+         "description": "Cancellable document fetch with response status checking and document validation."
+      },
+      {
+         "path": "./examples/dom.exm.js",
+         "description": "Browser counter view with checked DOM elements and listener cleanup."
+      }
+   ]
+}

@@ -1,26 +1,107 @@
 {
    "type": "collection",
    "schema": 1,
-   "name": "system",
-   "description": "LuaHub system rules.",
-   "protected": true,
+   "name": "architecture",
+   "description": "Language-independent project architecture and responsibility boundaries.",
+   "protected": false,
    "items": [
       {
          "type": "category",
-         "name": "entrypoints",
-         "path": "./entrypoints/category.json",
+         "name": "desktop",
+         "path": "./desktop/category.json",
          "items": [
             {
-               "type": "rule",
-               "name": "agents",
-               "path": "./entrypoints/agents/rule.json"
+               "type": "category",
+               "name": "windows",
+               "path": "./desktop/windows/category.json",
+               "items": [
+                  {
+                     "type": "rule",
+                     "name": "luahub",
+                     "path": "./desktop/windows/luahub/rule.json"
+                  }
+               ]
             }
          ]
       },
       {
-         "type": "rule",
-         "name": "workflow",
-         "path": "./workflow/rule.json"
+         "type": "category",
+         "name": "web",
+         "path": "./web/category.json",
+         "items": [
+            {
+               "type": "category",
+               "name": "react",
+               "path": "./web/react/category.json",
+               "items": [
+                  {
+                     "type": "rule",
+                     "name": "luahub",
+                     "path": "./web/react/luahub/rule.json"
+                  }
+               ]
+            },
+            {
+               "type": "category",
+               "name": "react-nextjs",
+               "path": "./web/react-nextjs/category.json",
+               "items": [
+                  {
+                     "type": "rule",
+                     "name": "luahub",
+                     "path": "./web/react-nextjs/luahub/rule.json"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "server",
+         "path": "./server/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./server/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "library",
+         "path": "./library/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./library/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "ui-library",
+         "path": "./ui-library/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./ui-library/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "cli",
+         "path": "./cli/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./cli/luahub/rule.json"
+            }
+         ]
       }
    ]
 }

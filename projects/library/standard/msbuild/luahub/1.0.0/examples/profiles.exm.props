@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONFIGURATION: Profiles
+
+   Illustrates product profile selection for native projects. Import before consumers of these custom properties.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+   <PropertyGroup>
+      <BuildProfile Condition="'$(BuildProfile)' == ''">Dev</BuildProfile>
+      <ProductPrivateFeatures>false</ProductPrivateFeatures>
+      <ProductDiagnostics>false</ProductDiagnostics>
+   </PropertyGroup>
+
+   <PropertyGroup Condition="'$(BuildProfile)' == 'Dev' Or '$(BuildProfile)' == 'Test'">
+      <ProductPrivateFeatures>true</ProductPrivateFeatures>
+      <ProductDiagnostics>true</ProductDiagnostics>
+   </PropertyGroup>
+
+   <!-- Consumers must validate the profile and isolate all outputs before use. -->
+
+</Project>

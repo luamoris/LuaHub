@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   DOCUMENT: Escaping
+
+   Illustrates context-specific escaping and CDATA boundaries.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Document>
+
+   <Text>5 &lt; 10 &amp; 10 &gt; 5</Text>
+   <Label value="A &quot;quoted&quot; &amp; escaped value"/>
+   <Text>Literal ending: ]]&gt;</Text>
+
+   <Source><![CDATA[<item>Raw & text</item>]]></Source>
+   <Source><![CDATA[Part containing ]]]]><![CDATA[> inside text.]]></Source>
+
+</Document>

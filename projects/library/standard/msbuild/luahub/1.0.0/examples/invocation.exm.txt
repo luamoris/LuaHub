@@ -1,0 +1,17 @@
+MSBuild invocation examples
+
+Examples assume a compatible installed toolchain, adapted project names and authorized execution. They are illustrative commands, not commands to run automatically.
+
+Native C++ (Visual Studio Developer Command Prompt):
+   MSBuild.exe NativeExample.vcxproj /t:Build /p:Configuration=Debug /p:Platform=x64 /m
+
+Managed SDK project (restore and build):
+   dotnet msbuild ManagedExample.csproj -restore -t:Build -p:Configuration=Release -p:BuildProfile=Store
+
+Managed SDK project (diagnostics, potentially confidential):
+   dotnet msbuild ManagedExample.csproj -t:Build -p:Configuration=Release -bl:build.binlog
+
+Evaluation inspection (not execution verification):
+   MSBuild.exe NativeExample.vcxproj /pp:expanded.xml /p:Configuration=Release /p:Platform=x64
+
+Before use, adapt paths, configuration names and output locations to the actual project. The diagnostic files belong in the established protected diagnostic area. Inspect logs before sharing. Propagate the exit code through any wrapper. Do not execute builds, restore, evaluation or cleanup without corresponding permission.

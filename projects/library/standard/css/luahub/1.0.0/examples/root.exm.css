@@ -1,0 +1,113 @@
+/* =================================
+   ROOT
+==================================== */
+
+:root {
+
+   /* TYPOGRAPHY */
+   --app-font-sans: "Inter", Arial, sans-serif;
+   --app-font-mono: monospace;
+   --app-font-size: 1rem;
+   --app-font-weight: 400;
+   --app-line-height: 1.5;
+
+   /* SURFACES */
+   --app-background: #0f0f0f;
+   --app-surface: #191919;
+   --app-surface-hover: #303030;
+   --app-surface-pressed: #383838;
+
+   /* TEXT */
+   --app-text-primary: #e5e5e5;
+   --app-text-secondary: #a3a3a3;
+   --app-text-on-accent: #0f0f0f;
+   --app-text-link: #8ec5fc;
+
+   /* BORDERS */
+   --app-border: #707070;
+
+   /* ACCENTS */
+   --app-accent: #00ff66;
+
+   /* STATUS */
+   --app-success: #00ff66;
+   --app-warning: #ffcc66;
+   --app-danger: #ff6666;
+
+   /* SPACING */
+   --app-space-xs: 0.25rem;
+   --app-space-sm: 0.5rem;
+   --app-space-md: 1rem;
+   --app-space-lg: 1.5rem;
+   --app-space-xl: 2rem;
+   --app-global-padding: var(--app-space-lg);
+
+   /* GEOMETRY */
+   --app-min-width: 320px;
+   --app-content-width: 1080px;
+   --app-radius-sm: 4px;
+   --app-radius-md: 8px;
+   --app-radius-lg: 12px;
+   --app-control-size: 44px;
+
+   /* FOCUS */
+   --app-focus-color: var(--app-accent);
+   --app-focus-width: 2px;
+   --app-focus-offset: 3px;
+
+   /* ELEVATION */
+   --app-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+
+   /* MOTION */
+   --app-duration-fast: 150ms;
+   --app-duration-normal: 250ms;
+   --app-easing-default: ease;
+
+   /* LAYERS */
+   --app-z-header: 100;
+   --app-z-overlay: 200;
+
+   /* OVERLAYS */
+   --app-selection-background: var(--app-accent);
+   --app-selection-text: var(--app-text-on-accent);
+   --app-scroll-thumb: #858585;
+   --app-scroll-track: var(--app-background);
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+   :root {
+
+      --app-global-padding: var(--app-space-md);
+
+   }
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

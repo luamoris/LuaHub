@@ -1,0 +1,50 @@
+DesktopApp/
+├── build/                         # Generated, local artifacts
+│   ├── profiles/
+│   │   ├── Dev/x64/Debug/
+│   │   └── Test/x64/Release/
+│   ├── packages/
+│   ├── test/
+│   ├── diagnostics/
+│   ├── metadata/
+│   ├── dependencies/
+│   ├── logs/
+│   ├── locks/
+│   └── tmp/
+├── commands/
+│   ├── dev
+│   ├── build
+│   ├── test
+│   └── COMMANDS.md
+├── config/
+│   ├── version.json
+│   └── build/
+├── packaging/
+│   └── installers/
+├── projects/
+│   ├── application/
+│   └── libraries/
+├── release/
+├── resources/
+│   ├── icons/
+│   ├── strings/
+│   └── licenses/
+├── scripts/
+│   ├── SCRIPTS.md
+│   ├── build/
+│   ├── packaging/
+│   └── generators/
+├── src/
+│   ├── application/
+│   ├── settings/
+│   ├── platform/
+│   ├── theme/
+│   └── ui/
+│       ├── components/
+│       ├── views/
+│       └── windows/
+└── tests/
+    ├── unit/
+    └── integration/
+
+Illustrative layout; create only applicable directories. Command extensions and build definitions depend on the target environment.

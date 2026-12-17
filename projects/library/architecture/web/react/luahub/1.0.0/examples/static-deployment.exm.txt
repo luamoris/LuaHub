@@ -1,0 +1,20 @@
+Deployment contract — illustrative Vite SPA
+
+Artifact: dist/ (production output, not the repository root).
+Public base: / (adapt Vite base and router basename together for subpaths).
+Host behavior:
+   Serve existing files directly.
+   For recognized application navigation paths, serve index.html.
+   Missing asset requests retain HTTP 404.
+   API paths are handled by the configured API service or return HTTP 404.
+   Other unknown URLs follow the host's defined not-found policy.
+   A client-side not-found view does not change the HTTP status already sent.
+Cache behavior:
+   HTML: revalidate according to the release policy.
+   Content-hashed assets: long-lived immutable cache when identities are immutable.
+   Unhashed public files: explicit freshness policy.
+   Retain assets needed by clients of the previous release during transition.
+Verification:
+   Direct navigation, refresh, back/forward, subpath URLs, missing assets,
+   API failures, public configuration, cache updates and rollback.
+No deployment or test execution is implied by this example.

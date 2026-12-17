@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   SCHEMA: Catalog
+
+   Illustrates a closed XSD 1.0 contract with repeated records and unique IDs.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:cat="urn:example:catalog:1" targetNamespace="urn:example:catalog:1" elementFormDefault="qualified">
+
+   <xs:simpleType name="TitleType">
+      <xs:restriction base="xs:token">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="200"/>
+      </xs:restriction>
+   </xs:simpleType>
+
+   <xs:complexType name="ItemType">
+
+      <xs:sequence>
+         <xs:element name="Title" type="cat:TitleType"/>
+      </xs:sequence>
+
+      <xs:attribute name="id" type="xs:ID" use="required"/>
+      <xs:attribute name="isEnabled" type="xs:boolean" use="required"/>
+
+   </xs:complexType>
+
+   <xs:element name="Catalog">
+
+      <xs:complexType>
+         <xs:sequence>
+            <xs:element name="Item" type="cat:ItemType" minOccurs="1" maxOccurs="unbounded"/>
+         </xs:sequence>
+         <xs:attribute name="version" type="xs:positiveInteger" use="required"/>
+      </xs:complexType>
+
+   </xs:element>
+
+</xs:schema>

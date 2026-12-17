@@ -1,0 +1,686 @@
+/* =================================
+   NORMALIZE
+==================================== */
+
+
+/* =================================
+   BOX MODEL
+==================================== */
+
+*,
+*::before,
+*::after {
+
+   box-sizing: border-box;
+
+}
+
+
+/* =================================
+   RESET
+==================================== */
+
+html,
+body,
+div,
+span,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+address,
+code,
+del,
+dfn,
+em,
+img,
+q,
+s,
+samp,
+small,
+strong,
+sub,
+sup,
+var,
+b,
+u,
+i,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+main,
+nav,
+output,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+
+   margin: 0;
+   padding: 0;
+
+   border: 0;
+
+}
+
+
+/* =================================
+   DOCUMENT
+==================================== */
+
+html {
+
+   min-width: var(--app-min-width);
+
+   font-family: var(--app-font-sans);
+   font-size: var(--app-font-size);
+   font-style: var(--app-font-style, normal);
+   font-weight: var(--app-font-weight);
+   line-height: var(--app-line-height);
+   color: var(--app-text-primary);
+
+   -webkit-text-size-adjust: 100%;
+   text-size-adjust: 100%;
+
+}
+
+body {
+
+   min-width: var(--app-min-width);
+   min-height: 100vh;
+
+}
+
+
+/* =================================
+   TYPOGRAPHY
+==================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+   font-weight: var(--app-font-weight-heading, 600);
+   line-height: var(--app-line-height-heading, 1.2);
+   color: var(--app-text-heading, var(--app-text-primary));
+
+   overflow-wrap: break-word;
+
+}
+
+h1 {
+
+   font-size: 2em;
+
+}
+
+h2 {
+
+   font-size: 1.5em;
+
+}
+
+h3 {
+
+   font-size: 1.25em;
+
+}
+
+h4 {
+
+   font-size: 1.125em;
+
+}
+
+h5 {
+
+   font-size: 1em;
+
+}
+
+h6 {
+
+   font-size: 0.875em;
+
+}
+
+p {
+
+   overflow-wrap: break-word;
+
+}
+
+b,
+strong {
+
+   font-weight: bolder;
+
+}
+
+i,
+em,
+dfn {
+
+   font-style: italic;
+
+}
+
+small {
+
+   font-size: 0.8em;
+
+}
+
+sub,
+sup {
+
+   position: relative;
+
+   font-size: 0.75em;
+   line-height: 0;
+
+   vertical-align: baseline;
+
+}
+
+sub {
+
+   bottom: -0.25em;
+
+}
+
+sup {
+
+   top: -0.5em;
+
+}
+
+code,
+kbd,
+samp,
+pre {
+
+   font-family: var(--app-font-mono, monospace);
+   font-size: 1em;
+
+}
+
+pre {
+
+   max-width: 100%;
+
+   overflow-x: auto;
+
+}
+
+abbr[title] {
+
+   text-decoration: underline dotted;
+
+   cursor: help;
+
+}
+
+address {
+
+   font-style: normal;
+
+}
+
+hr {
+
+   display: block;
+
+   height: 0;
+
+   margin: 1em 0;
+   padding: 0;
+
+   border: 0;
+   border-top: 1px solid var(--app-border);
+
+}
+
+
+/* =================================
+   LINKS
+==================================== */
+
+a {
+
+   background-color: transparent;
+
+   color: var(--app-text-link, inherit);
+   text-decoration: none;
+   text-decoration-line: none;
+
+}
+
+a[href] {
+
+   cursor: pointer;
+
+}
+
+
+/* =================================
+   LISTS
+==================================== */
+
+ul,
+ol,
+menu {
+
+   margin: 0;
+   padding-inline-start: 1.5em;
+
+}
+
+ul {
+
+   list-style-type: disc;
+
+}
+
+ol {
+
+   list-style-type: decimal;
+
+}
+
+li {
+
+   overflow-wrap: break-word;
+
+}
+
+dl {
+
+   margin: 0;
+   padding: 0;
+
+}
+
+dt {
+
+   font-weight: bolder;
+
+}
+
+dd {
+
+   margin-inline-start: 1.5em;
+
+}
+
+
+/* =================================
+   TABLES
+==================================== */
+
+table {
+
+   border-collapse: collapse;
+   border-spacing: 0;
+
+}
+
+caption {
+
+   text-align: start;
+
+}
+
+th,
+td {
+
+   padding: 0;
+
+   vertical-align: top;
+
+}
+
+th {
+
+   font-weight: bolder;
+   text-align: start;
+
+}
+
+
+/* =================================
+   FORMS
+==================================== */
+
+button,
+input,
+select,
+textarea,
+optgroup {
+
+   margin: 0;
+
+   font: inherit;
+   color: inherit;
+
+}
+
+button,
+input,
+select,
+textarea {
+
+   max-width: 100%;
+
+}
+
+button,
+select {
+
+   text-transform: none;
+
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+
+   cursor: pointer;
+
+}
+
+button {
+
+   padding: 0;
+
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+
+   cursor: not-allowed;
+
+}
+
+fieldset {
+
+   min-width: 0;
+   min-inline-size: 0;
+
+   margin: 0;
+   padding: 0;
+
+   border: 0;
+
+}
+
+legend {
+
+   max-width: 100%;
+
+   padding: 0;
+
+   color: inherit;
+   white-space: normal;
+
+}
+
+textarea {
+
+   overflow: auto;
+
+   resize: vertical;
+
+}
+
+[type="search"] {
+
+   -webkit-appearance: textfield;
+
+}
+
+[type="search"]::-webkit-search-decoration {
+
+   -webkit-appearance: none;
+
+}
+
+::-webkit-file-upload-button {
+
+   -webkit-appearance: button;
+
+   font: inherit;
+
+}
+
+::file-selector-button {
+
+   font: inherit;
+
+}
+
+::placeholder {
+
+   color: var(--app-text-muted, currentColor);
+
+}
+
+progress {
+
+   vertical-align: baseline;
+
+}
+
+
+/* =================================
+   MEDIA ELEMENTS
+==================================== */
+
+img,
+picture,
+video,
+canvas {
+
+   display: block;
+
+   max-width: 100%;
+
+}
+
+img,
+video {
+
+   height: auto;
+
+}
+
+img {
+
+   border-style: none;
+
+}
+
+svg {
+
+   vertical-align: middle;
+
+}
+
+iframe,
+embed,
+object {
+
+   max-width: 100%;
+
+}
+
+iframe {
+
+   border: 0;
+
+}
+
+audio,
+video {
+
+   max-width: 100%;
+
+}
+
+audio:not([controls]) {
+
+   display: none;
+
+}
+
+figure {
+
+   margin: 0;
+   padding: 0;
+
+}
+
+figcaption {
+
+   overflow-wrap: break-word;
+
+}
+
+
+/* =================================
+   INTERACTIVE ELEMENTS
+==================================== */
+
+summary {
+
+   display: list-item;
+
+   cursor: pointer;
+
+}
+
+dialog {
+
+   max-width: 100%;
+
+}
+
+[hidden]:not([hidden="until-found"]) {
+
+   display: none;
+
+}
+
+template {
+
+   display: none;
+
+}
+
+
+/* =================================
+   SELECTION
+==================================== */
+
+::selection {
+
+   background-color: var(--app-selection-background, Highlight);
+
+   color: var(--app-selection-text, HighlightText);
+   text-shadow: none;
+
+}
+
+
+/* =================================
+   FOCUS
+==================================== */
+
+:focus-visible {
+
+   outline: var(--app-focus-width) solid var(--app-focus-color);
+   outline-offset: var(--app-focus-offset);
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+   html {
+
+      scroll-behavior: auto;
+
+   }
+
+}
+
+/* ============ END :) ============ */

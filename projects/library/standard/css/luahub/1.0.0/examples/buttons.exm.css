@@ -1,0 +1,104 @@
+/* =================================
+   BUTTONS
+==================================== */
+
+.button {
+
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   gap: var(--app-space-sm);
+
+   min-height: var(--app-control-size);
+
+   padding: var(--app-space-sm) var(--app-space-md);
+
+   border: 1px solid var(--app-border);
+   border-radius: var(--app-radius-md);
+   background-color: var(--app-surface);
+
+   color: var(--app-text-primary);
+
+   transition: background-color var(--app-duration-fast) var(--app-easing-default);
+
+}
+
+.button--primary {
+
+   border-color: var(--app-accent);
+   background-color: var(--app-accent);
+
+   color: var(--app-text-on-accent);
+
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+   .button:not(.button--primary, :disabled):hover {
+
+      background-color: var(--app-surface-hover);
+
+   }
+
+}
+
+.button:not(.button--primary, :disabled):active {
+
+   background-color: var(--app-surface-pressed);
+
+}
+
+.button--primary:not(:disabled):active {
+
+   background-color: color-mix(in srgb, var(--app-accent) 90%, var(--app-text-primary));
+
+}
+
+.button:disabled {
+
+   cursor: not-allowed;
+
+   opacity: 0.6;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+   .button {
+
+      transition: none;
+
+   }
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

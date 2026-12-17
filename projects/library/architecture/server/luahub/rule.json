@@ -1,0 +1,18 @@
+{
+   "id": "a63bee690e734e98bd2cbd5fc949be0f",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "architecture.server.luahub",
+   "name": "LuaHub Server Architecture",
+   "description": "Project organization, directory responsibilities, program boundaries and resource placement for server applications.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

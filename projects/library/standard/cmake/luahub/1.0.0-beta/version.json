@@ -1,0 +1,21 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "hash": null,
+   "description": "Initial metadata for this rule set; rule content is pending.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/CMakeLists.txt",
+      "**/*.cmake"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "CMake build configuration, targets, dependencies and project organization."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

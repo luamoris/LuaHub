@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   DOCUMENT: NamespacedDocument
+
+   Illustrates default namespaces, qualified attributes and multiline attributes.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Document
+   xmlns="urn:example:documents:1"
+   xmlns:meta="urn:example:metadata:1"
+   xmlns:ext="urn:example:extensions:1"
+   id="doc-01"
+   meta:version="1"
+   ext:category="guide"
+>
+
+   <Title>XML Guide</Title>
+   <meta:Author>Example Author</meta:Author>
+
+   <ext:Reference id="ref-01" meta:version="2"/>
+
+</Document>

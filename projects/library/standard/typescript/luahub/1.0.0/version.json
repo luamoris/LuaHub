@@ -1,0 +1,65 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "80f90f25e0a65d7873efad668dd49021fd5032b6a1643b577e63e3c6ffeec7b7",
+   "description": "Initial release of TypeScript organization, strict compiler configuration, type contracts, runtime validation and resource management requirements.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [
+      "**/*.ts",
+      "**/*.tsx",
+      "**/*.mts",
+      "**/*.cts"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "TypeScript formatting, compiler settings, type safety, documentation, modules, asynchronous operations, DOM and resource lifecycle requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/module.tmp.ts",
+         "description": "Typed module skeleton with a documented operation and final export section."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/module.exm.ts",
+         "description": "Document parsing, runtime structural validation and serialization through a typed facade."
+      },
+      {
+         "path": "./examples/types.exm.ts",
+         "description": "Reusable status union, discriminated operation result and callback type."
+      },
+      {
+         "path": "./examples/interfaces.exm.ts",
+         "description": "Document and configuration interfaces with documented fields."
+      },
+      {
+         "path": "./examples/constants.exm.ts",
+         "description": "Shared document input length constraint in UTF-16 code units."
+      },
+      {
+         "path": "./examples/config.exm.ts",
+         "description": "Document configuration using literal preservation and contract satisfaction."
+      },
+      {
+         "path": "./examples/class.exm.ts",
+         "description": "Typed document storage with private readonly collection ownership."
+      },
+      {
+         "path": "./examples/async.exm.ts",
+         "description": "Cancellable document fetch with response body cleanup on HTTP status errors."
+      },
+      {
+         "path": "./examples/dom.exm.ts",
+         "description": "Typed DOM view with caller-owned reinitialization and listener cleanup contract."
+      },
+      {
+         "path": "./examples/tsconfig.exm.json",
+         "description": "Strict no-emit configuration for checking the TypeScript examples."
+      }
+   ]
+}

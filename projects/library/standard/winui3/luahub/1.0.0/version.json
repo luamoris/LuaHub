@@ -1,0 +1,104 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "d57007b9822df0734b74c6617ac83a2d8b34b6b35c3ca85dad63c5ff3f8bca6e",
+   "description": "WinUI 3 control implementation, XAML formatting, binding, resources, lifecycle, threading and platform integration requirements.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "WinUI 3 visual entity contracts, XAML, controls, themes, bindings, window integration, localization, asynchronous ownership, deployment compatibility and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/component.tmp.xaml",
+         "description": "Compiled visual control markup template with namespace and class placeholders."
+      },
+      {
+         "path": "./templates/component.tmp.xaml.cpp",
+         "description": "C++/WinRT compiled control initialization template."
+      },
+      {
+         "path": "./templates/component.tmp.xaml.cs",
+         "description": "C# compiled control initialization template."
+      },
+      {
+         "path": "./templates/component.tmp.xaml.h",
+         "description": "C++/WinRT compiled control implementation and factory declarations."
+      },
+      {
+         "path": "./templates/dictionary.tmp.xaml",
+         "description": "Resource dictionary template for an independently owned resource group."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/adaptive.exm.xaml",
+         "description": "Window-width visual states controlling layout orientation."
+      },
+      {
+         "path": "./examples/architecture.exm.txt",
+         "description": "Local entity file relationships, alternative projections and resource integration guidance."
+      },
+      {
+         "path": "./examples/async.exm.cpp",
+         "description": "Dispatcher submission with a weak target, acceptance result and callback failure handling."
+      },
+      {
+         "path": "./examples/binding.exm.xaml",
+         "description": "Runtime two-way binding and compiled element binding in a Page."
+      },
+      {
+         "path": "./examples/component.exm.idl",
+         "description": "Projected runtime class declaration for the compiled InfoCard control."
+      },
+      {
+         "path": "./examples/component.exm.xaml",
+         "description": "Localized InfoCard markup consuming geometry tokens from its resource dictionary."
+      },
+      {
+         "path": "./examples/component.exm.xaml.cpp",
+         "description": "Compiled C++/WinRT InfoCard initialization."
+      },
+      {
+         "path": "./examples/component.exm.xaml.cs",
+         "description": "Alternative C# InfoCard initialization."
+      },
+      {
+         "path": "./examples/component.exm.xaml.h",
+         "description": "C++/WinRT InfoCard implementation and factory declarations."
+      },
+      {
+         "path": "./examples/lifecycle.exm.cpp",
+         "description": "Event subscription ownership with repeatable attachment and cleanup."
+      },
+      {
+         "path": "./examples/localization.exm.resw",
+         "description": "Localized control text and input header resource entries."
+      },
+      {
+         "path": "./examples/runtime.exm.cpp",
+         "description": "Trusted runtime markup loading and checked named-element resolution."
+      },
+      {
+         "path": "./examples/styles.exm.xaml",
+         "description": "Native Button styling without replacing the interaction template."
+      },
+      {
+         "path": "./examples/template.exm.xaml",
+         "description": "Non-interactive ContentControl template with compatible template bindings."
+      },
+      {
+         "path": "./examples/theme.exm.xaml",
+         "description": "Semantic brushes for Light, Dark and system high-contrast themes."
+      },
+      {
+         "path": "./examples/tokens.exm.xaml",
+         "description": "Shared InfoCard spacing and geometry resource values."
+      }
+   ]
+}

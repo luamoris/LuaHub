@@ -1,0 +1,38 @@
+Local WinUI 3 entity organization (illustrative, not a project root contract)
+
+Compiled C++/WinRT:
+InfoCard/
+   InfoCard.xaml
+   InfoCard.xaml.h
+   InfoCard.xaml.cpp
+   InfoCard.idl
+
+Alternative C# projection:
+InfoCard/
+   InfoCard.xaml
+   InfoCard.xaml.cs
+
+Runtime XAML (only when justified):
+InfoCard/
+   InfoCard.xaml
+   InfoCard.hpp
+   InfoCard.cpp
+
+Shared theme resources (location follows project architecture):
+ThemeResources.xaml
+colors/
+   Colors.Light.xaml
+   Colors.Dark.xaml
+   Colors.HighContrast.xaml
+styles/
+   ButtonStyles.xaml
+
+The examples are independent fragments. Rename resource filenames to actual
+entity names and configure the required project items before integration.
+InfoCard.xaml loads the colocated tokens.exm.xaml dictionary for its geometry.
+When renaming or relocating that dictionary, update its Source URI accordingly.
+BindingView needs a compiled Page and a DataContext exposing observable Name.
+AdaptiveView demonstrates a window-width trigger; choose actual breakpoints.
+The runtime example returns a root containing a validated named child.
+The async example shows one dispatch operation, not a full cancellable task.
+The localization example illustrates en-US/Resources.resw entries.

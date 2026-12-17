@@ -1,0 +1,20 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "desktop",
+   "description": "Architecture organization of desktop application projects.",
+   "items": [
+      {
+         "type": "category",
+         "name": "windows",
+         "path": "./windows/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./windows/luahub/rule.json"
+            }
+         ]
+      }
+   ]
+}

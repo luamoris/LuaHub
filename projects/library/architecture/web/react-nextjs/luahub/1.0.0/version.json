@@ -1,0 +1,80 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "629d59d7b26f53dd8e22104b039aaa04a58bf9cb57ae29d32b991d51fef78b40",
+   "description": "React Next.js App Router architecture, execution boundaries, rendering, caching and deployment contracts.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project structure, routing, server and client boundaries, data ownership, caching, commands, verification and deployment requirements for React Next.js applications."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/COMMANDS.tmp.md",
+         "description": "Template for public project command contracts."
+      },
+      {
+         "path": "./templates/SCRIPTS.tmp.md",
+         "description": "Template for internal automation tool contracts."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/architecture.exm.txt",
+         "description": "Illustrative App Router project structure and responsibility boundaries."
+      },
+      {
+         "path": "./examples/static-export.exm.txt",
+         "description": "Static export project and generated deployment output organization."
+      },
+      {
+         "path": "./examples/server-deployment.exm.txt",
+         "description": "Server and standalone deployment organization and runtime requirements."
+      },
+      {
+         "path": "./examples/route.exm.tsx",
+         "description": "Thin home route adapter delegating presentation to its View."
+      },
+      {
+         "path": "./examples/view.exm.tsx",
+         "description": "Home View composing presentation and an interactive client component."
+      },
+      {
+         "path": "./examples/view.exm.css",
+         "description": "Home View stylesheet with scoped BEM classes and baseline media queries."
+      },
+      {
+         "path": "./examples/client-component.exm.tsx",
+         "description": "Client boundary implementing local interactive counter state."
+      },
+      {
+         "path": "./examples/layout.exm.tsx",
+         "description": "Root layout with document shell, global styles and shared metadata."
+      },
+      {
+         "path": "./examples/route-handler.exm.ts",
+         "description": "Public HTTP status endpoint without private response data."
+      },
+      {
+         "path": "./examples/next-static.exm.mjs",
+         "description": "Next.js configuration selecting static export output."
+      },
+      {
+         "path": "./examples/next-standalone.exm.mjs",
+         "description": "Next.js configuration selecting standalone server output."
+      },
+      {
+         "path": "./examples/COMMANDS.exm.md",
+         "description": "Illustrative package command interface and deployment constraints."
+      },
+      {
+         "path": "./examples/SCRIPTS.exm.md",
+         "description": "Illustrative content validation tool contract."
+      }
+   ]
+}

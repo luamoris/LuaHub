@@ -1,0 +1,96 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "756e985eeae539dd0e229dd76b8e1cc994f705be5e65d2a432ff536dc3096088",
+   "description": "Qt implementation requirements for Widgets, Quick, object ownership, properties, models, threading, resources and deployment compatibility.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Qt local entities, C++ and QML organization, object lifecycles, signals, binding, models, thread affinity, localization, resources, licensing review and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/component.tmp.qml",
+         "description": "QML component skeleton with an explicit root identity."
+      },
+      {
+         "path": "./templates/widget.tmp.hpp",
+         "description": "QWidget declaration template with documented parent ownership."
+      },
+      {
+         "path": "./templates/widget.tmp.cpp",
+         "description": "QWidget implementation template using its corresponding header."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/component.exm.qml",
+         "description": "QML information card with a required title and activation signal."
+      },
+      {
+         "path": "./examples/widget.exm.hpp",
+         "description": "Information card public declaration with parent ownership and activation contract."
+      },
+      {
+         "path": "./examples/widget.exm.cpp",
+         "description": "Information card composition using parent-owned widgets and typed signal connections."
+      },
+      {
+         "path": "./examples/property.exm.hpp",
+         "description": "Observable title property with change notification and QML registration."
+      },
+      {
+         "path": "./examples/model.exm.hpp",
+         "description": "List model with checked indexes, stable roles and insertion notifications."
+      },
+      {
+         "path": "./examples/delegate.exm.qml",
+         "description": "ListView consuming externally owned model data through a typed title role."
+      },
+      {
+         "path": "./examples/threading.exm.cpp",
+         "description": "Bounded worker with cooperative interruption and joining before thread destruction."
+      },
+      {
+         "path": "./examples/worker-object.exm.txt",
+         "description": "Event-driven worker ownership, affinity and shutdown guidance."
+      },
+      {
+         "path": "./examples/widgets-cmake.exm.txt",
+         "description": "Illustrative CMake Widgets integration requiring Qt 6.3 or later."
+      },
+      {
+         "path": "./examples/quick-cmake.exm.txt",
+         "description": "Illustrative Qt 6.8 QML module and CMake integration."
+      },
+      {
+         "path": "./examples/resources.exm.qrc",
+         "description": "Resource collection preserving the public icon alias independently of the source filename."
+      },
+      {
+         "path": "./examples/localization.exm.ts",
+         "description": "Qt Linguist XML translation source for the InfoCard context; not TypeScript."
+      },
+      {
+         "path": "./examples/theme.exm.qml",
+         "description": "QML object defining semantic color and geometry values."
+      },
+      {
+         "path": "./examples/style.exm.qss",
+         "description": "Widget stylesheet using palette-based colors and focus and disabled states."
+      },
+      {
+         "path": "./examples/deployment.exm.txt",
+         "description": "Deployment and distribution checklist requiring separately authorized execution."
+      },
+      {
+         "path": "./examples/icons/open.exm.svg",
+         "description": "Illustrative scalable icon referenced by the resource collection."
+      }
+   ]
+}

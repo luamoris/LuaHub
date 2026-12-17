@@ -1,0 +1,36 @@
+DesktopApp/
+├── CMakeLists.txt
+├── CMakePresets.json
+├── commands/
+│   └── COMMANDS.md
+├── config/
+├── packaging/
+│   ├── windows/
+│   ├── linux/
+│   └── macos/
+├── resources/
+│   ├── icons/
+│   └── strings/
+├── scripts/
+│   ├── SCRIPTS.md
+│   └── packaging/
+├── src/
+│   ├── Main.cpp
+│   ├── application/
+│   ├── core/
+│   ├── platform/
+│   │   ├── windows/
+│   │   ├── linux/
+│   │   └── macos/
+│   ├── theme/
+│   └── ui/
+└── tests/
+    ├── unit/
+    └── integration/
+
+Example generated output isolation:
+build/profiles/Test/windows-x64-msvc/Release/
+build/profiles/Test/linux-x64-gcc/Release/
+build/profiles/Test/macos-arm64-clang/Release/
+
+Target platform and toolchain must be distinguishable when their artifacts are incompatible. Platform-specific distribution formats are selected by product requirements.

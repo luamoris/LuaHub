@@ -1,0 +1,24 @@
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   VIEW: BindingView
+
+   Illustrates runtime binding and compiled element binding in compiled XAML.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="SampleApp.BindingView">
+
+   <StackPanel Spacing="8">
+
+      <TextBox x:Name="NameInput" x:Uid="NameInput" Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+      <TextBlock Text="{x:Bind NameInput.Text, Mode=OneWay}"/>
+
+   </StackPanel>
+
+</Page>

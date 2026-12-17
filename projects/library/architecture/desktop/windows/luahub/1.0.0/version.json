@@ -1,0 +1,48 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "fb33af8941fab244e165884b7e9e01357d24971027887c2d352b47acefbd3bf7",
+   "description": "Initial desktop architecture requirements for project organization, UI boundaries, development workflows, build isolation, packaging and releases.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Language-independent desktop project responsibilities, commands, scripts, build profiles, resource lifecycles, version management and distribution boundaries."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/COMMANDS.tmp.md",
+         "description": "Public command documentation template covering inputs, actions, outputs, version effects and failures."
+      },
+      {
+         "path": "./templates/SCRIPTS.tmp.md",
+         "description": "Internal automation documentation template covering implementation paths, contracts, consumers and lifecycle behavior."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/architecture.exm.txt",
+         "description": "Illustrative language-independent desktop project responsibility layout."
+      },
+      {
+         "path": "./examples/windows.exm.txt",
+         "description": "Illustrative Windows desktop source, build target, packaging and automation layout."
+      },
+      {
+         "path": "./examples/cross-platform.exm.txt",
+         "description": "Illustrative cross-platform desktop layout with isolated platform and toolchain outputs."
+      },
+      {
+         "path": "./examples/COMMANDS.exm.md",
+         "description": "Illustrative Windows command registry with development, versioned build, release, test and cleanup operations."
+      },
+      {
+         "path": "./examples/SCRIPTS.exm.md",
+         "description": "Illustrative internal automation registry including dispatcher, build, versioning, packaging and signing contracts."
+      }
+   ]
+}

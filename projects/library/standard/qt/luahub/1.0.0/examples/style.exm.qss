@@ -1,0 +1,22 @@
+/* =================================
+   INFO CARD
+==================================== */
+
+QFrame#infoCard {
+
+   border: 1px solid palette(mid);
+   background-color: palette(window);
+
+}
+
+QPushButton:focus {
+
+   border: 2px solid palette(highlight);
+
+}
+
+QPushButton:disabled {
+
+   color: palette(mid);
+
+}

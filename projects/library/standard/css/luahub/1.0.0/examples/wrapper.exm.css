@@ -1,0 +1,49 @@
+/* =================================
+   WRAPPER
+==================================== */
+
+body {
+
+   background-color: var(--app-background);
+
+}
+
+.wrapper {
+
+   position: relative;
+
+   width: 100%;
+   min-height: 100dvh;
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

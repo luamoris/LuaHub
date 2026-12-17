@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   TARGETS: Operations
+
+   Complete the target name, condition and operation before importing.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project>
+
+   <Target Name="ProductOperation" Condition="'$(DesignTimeBuild)' != 'true'">
+
+      <!-- Insert the actual tasks and dependency contract. -->
+      <Error Text="The target template has not been completed."/>
+
+   </Target>
+
+</Project>

@@ -1,0 +1,62 @@
+/* =================================
+   IMPORT
+==================================== */
+
+/* Optional fonts: add the import here when the file exists. */
+
+/* Root */
+
+@import url("./root.css");
+
+/* Optional color schemes: add the import here when the file exists. */
+
+/* Optional icons: add the import here when the file exists. */
+
+/* Animations */
+
+@import url("./animation.css");
+
+/* Normalize */
+
+@import url("./normalize.css");
+
+/* Optional shared button styles: add the import here when the file exists. */
+
+/* Wrapper */
+
+@import url("./wrapper.css");
+
+/* Optional scrollbars: add the import here when the file exists. */
+
+/* Optional app: add the import here when the file exists. */
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

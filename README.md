@@ -1,10 +1,3 @@
----
-created: "2026-12-14"
-updated: "2026-12-14"
-version: 1
-language: en
----
-
 # LuaHub
 
 A file-based system for organizing projects, documentation and reusable rules for AI-assisted development.
@@ -34,9 +27,14 @@ Start with the [library index][library-index]. Its collections organize the avai
 | -------------------- | ------------------------------------------------------------- |
 | [META][meta]         | Library organization and metadata contracts.                  |
 | [SYSTEM][system]     | Agent workflows, entry points and project document contracts. |
-| [STANDARD][standard] | Reusable development and documentation standards.             |
+| [STANDARD][standard] | Language, technology, format and methodology standards.       |
+| [ARCHITECTURE][architecture] | Project organization and architectural responsibility boundaries. |
 
 Each rule set has its own metadata and versioned instructions, with schemas, templates and examples where applicable. Read the selected version's `RULES.md` and resource registry before applying it.
+
+The four-collection contract uses library schema 1 and is documented in [META 1.0.0][meta-rules]. The library is still preparing its first release; the existing 1.0.0 edition is updated in place during this development phase. Architecture contains six product-type categories: desktop, web, server, library, ui-library and cli. Specialized categories are desktop/windows, web/react and web/react-nextjs, each containing a luahub rule set. Windows desktop, React and React Next.js architectures are prepared as 1.0.0 with rules, templates and examples. Server, library, ui-library and cli retain their existing direct luahub beta scaffolds without specialized subcategories. Rule sets use the existing metadata and project binding mechanisms, without implicit dependencies on language or technology standards.
+
+XML is prepared as 1.0.0 with one template and six examples, including an illustrative XSD contract. MSBuild is prepared as 1.0.0 with three templates and eight examples covering native and managed projects, shared configuration and incremental operations. The empty Rust scaffold has been removed from the current development scope. WinUI 3 is prepared as 1.0.0 with five templates and sixteen examples. Qt is prepared as 1.0.0 with three templates and sixteen example resources. Win32 is prepared as 1.0.0 with two templates and seven examples. A global consistency review is planned after all standard and architecture rule sets have been populated.
 
 ## License
 
@@ -53,4 +51,6 @@ LuaHub is distributed under the [MIT License][license-file].
 [meta]: ./projects/library/meta/collection.json
 [system]: ./projects/library/system/collection.json
 [standard]: ./projects/library/standard/collection.json
+[architecture]: ./projects/library/architecture/collection.json
+[meta-rules]: ./projects/library/meta/library/1.0.0/RULES.md
 [license-file]: ./LICENSE

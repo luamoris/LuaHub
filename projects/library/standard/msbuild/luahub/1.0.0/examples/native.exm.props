@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONFIGURATION: Native
+
+   Native property sheet. Assumes the project and sheet reside at the example project root.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+   <PropertyGroup>
+      <OutDir>$(MSBuildThisFileDirectory)build\bin\$(MSBuildProjectName)\$(Platform)\$(Configuration)\</OutDir>
+      <IntDir>$(MSBuildThisFileDirectory)build\obj\$(MSBuildProjectName)\$(Platform)\$(Configuration)\</IntDir>
+   </PropertyGroup>
+
+   <ItemDefinitionGroup>
+      <ClCompile>
+         <LanguageStandard>stdcpp20</LanguageStandard>
+         <WarningLevel>Level4</WarningLevel>
+         <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      </ClCompile>
+   </ItemDefinitionGroup>
+
+</Project>

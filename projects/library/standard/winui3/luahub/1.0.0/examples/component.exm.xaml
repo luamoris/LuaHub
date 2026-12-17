@@ -1,0 +1,24 @@
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONTROL: InfoCard
+
+   Displays a localized informational message.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<UserControl xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="SampleApp.InfoCard">
+
+   <UserControl.Resources>
+      <ResourceDictionary Source="tokens.exm.xaml"/>
+   </UserControl.Resources>
+
+   <Border Padding="{StaticResource InfoCardPadding}" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" CornerRadius="{StaticResource InfoCardRadius}">
+      <TextBlock x:Uid="InfoCardMessage" TextWrapping="Wrap"/>
+   </Border>
+
+</UserControl>

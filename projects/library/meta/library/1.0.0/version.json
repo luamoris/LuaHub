@@ -2,9 +2,9 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "a8fae9b604d0cceccad8efde20d80ef507b1dcd520c8c15bd669580a2700500b",
-   "description": "Initial library organization rules and metadata contracts, with schemas, templates and examples.",
-   "date": "2026-12-07",
+   "hash": "783a1d6bfc5c09576c5ae98e3208ff714a25de0180a1e8656c833aa07220d257",
+   "description": "Initial library organization with meta, system, standard and architecture collections and metadata contracts.",
+   "date": "2026-12-16",
    "language": "en",
    "include": [
       "**/library.json",
@@ -16,7 +16,7 @@
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "Library organization, metadata contracts, artifact numbering and library versioning."
+      "description": "Library organization, existing metadata contracts and independent architecture rule collections."
    },
    "schemas": [
       {

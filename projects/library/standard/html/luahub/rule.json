@@ -2,17 +2,17 @@
    "id": "54ef0b715ed74df383f60f7f4e260eee",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": "1.0.0",
    "key": "standard.html.luahub",
    "name": "LuaHub HTML",
-   "description": "HTML semantics, document structure and accessibility.",
+   "description": "HTML document, template and fragment structure, formatting, semantics and accessibility; excludes JSX, TSX and similar formats.",
    "author": "LUAMORIS",
    "protected": false,
    "required": false,
    "versions": [
       {
-         "version": "1.0.0-beta",
-         "path": "./1.0.0-beta/version.json"
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
       }
    ]
 }

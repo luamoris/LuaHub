@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   DOCUMENT: Article
+
+   Illustrates preservation of mixed text and significant whitespace.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Article>
+
+   <Paragraph>Read <Emphasis>this section</Emphasis> before continuing.</Paragraph>
+   <Literal xml:space="preserve">  Keep both leading spaces.
+Keep this line break.  </Literal>
+
+</Article>

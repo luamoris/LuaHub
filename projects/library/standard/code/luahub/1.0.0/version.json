@@ -1,0 +1,18 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5139c8cd512957133c947decffe2c49a97156fdc57d57e6ebcdf2ac2be3e54a9",
+   "description": "Initial release of general code organization, formatting, documentation, contracts and maintainability requirements.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "General code responsibilities, organization, formatting, documentation, safety and maintenance requirements."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

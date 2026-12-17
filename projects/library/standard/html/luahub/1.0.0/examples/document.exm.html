@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   PAGE: Home
+
+   Illustrative LuaHub landing page with navigation, product information,
+   a feature overview and search form. URLs and assets are illustrative.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<html lang="en">
+
+<head>
+
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+   <title>LuaHub — AI-assisted development workspace</title>
+   <meta name="description" content="Organize project rules, documentation and development workflows with LuaHub.">
+
+   <link href="https://example.com/en/" rel="canonical">
+
+   <link href="https://example.com/en/" rel="alternate" hreflang="en">
+   <link href="https://example.com/de/" rel="alternate" hreflang="de">
+   <link href="https://example.com/" rel="alternate" hreflang="x-default">
+
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="LuaHub">
+   <meta property="og:title" content="LuaHub — AI-assisted development workspace">
+   <meta property="og:description"
+      content="Organize project rules, documentation and development workflows with LuaHub.">
+   <meta property="og:url" content="https://example.com/en/">
+   <meta property="og:locale" content="en_US">
+   <meta property="og:locale:alternate" content="de_DE">
+   <meta property="og:image" content="https://example.com/assets/preview.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="LuaHub development workspace">
+
+   <meta name="twitter:card" content="summary_large_image">
+
+   <link href="/assets/favicon.svg" rel="icon">
+   <link href="/styles/Home.css" rel="stylesheet">
+
+   <script type="application/ld+json">
+         {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "LuaHub — AI-assisted development workspace",
+            "description": "Organize project rules, documentation and development workflows with LuaHub.",
+            "url": "https://example.com/en/",
+            "inLanguage": "en"
+         }
+      </script>
+
+</head>
+
+<body>
+
+   <a class="skip-link" href="#main-content">Skip to content</a>
+
+   <header class="header">
+
+      <a class="header__logo" href="https://example.com/en/">LuaHub</a>
+
+      <nav class="navigation" aria-label="Main navigation">
+
+         <a class="navigation__link" href="https://example.com/en/" aria-current="page">Home</a>
+         <a class="navigation__link" href="#features">Features</a>
+         <a class="navigation__link" href="#documentation">Documentation</a>
+
+      </nav>
+
+   </header>
+
+   <main id="main-content" class="home">
+
+      <section class="hero">
+
+         <h1 class="hero__title">Build with structure.</h1>
+         <p class="hero__description">Organize project rules, documentation and development workflows with LuaHub.</p>
+
+         <div class="hero__actions">
+
+            <a class="button button--primary" href="#documentation">Get Started</a>
+            <a class="button button--secondary" href="#features">Learn More</a>
+
+         </div>
+
+      </section>
+
+      <section id="features" class="features">
+
+         <h2 class="features__title">Features</h2>
+
+         <div class="features__list">
+
+            <article class="feature-card">
+
+               <h3 class="feature-card__title">Rules</h3>
+               <p class="feature-card__description">Consistent development standards.</p>
+
+            </article>
+
+            <article class="feature-card">
+
+               <h3 class="feature-card__title">Documentation</h3>
+               <p class="feature-card__description">Structured project knowledge.</p>
+
+            </article>
+
+            <article class="feature-card">
+
+               <h3 class="feature-card__title">Registry</h3>
+               <p class="feature-card__description">Organized modules and components.</p>
+
+            </article>
+
+         </div>
+
+      </section>
+
+      <section id="documentation" class="documentation">
+
+         <h2 class="documentation__title">Documentation</h2>
+         <p class="documentation__description">Find information about project organization and development standards.
+         </p>
+
+         <form class="search-form" method="get" action="/en/search/">
+
+            <label class="search-form__label" for="search-query">Search documentation</label>
+
+            <input id="search-query" class="search-form__input" type="search" name="q" autocomplete="off" required>
+
+            <button class="search-form__submit button button--primary" type="submit">Search</button>
+
+         </form>
+
+      </section>
+
+   </main>
+
+   <footer class="footer">
+      <p class="footer__copyright">LuaHub</p>
+   </footer>
+
+</body>
+
+</html>

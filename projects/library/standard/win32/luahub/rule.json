@@ -1,0 +1,18 @@
+{
+   "id": "529cf0ee04ae4d3caf3abbb106d1f14a",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.win32.luahub",
+   "name": "LuaHub Win32",
+   "description": "Win32 application organization, native interfaces and resource management.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

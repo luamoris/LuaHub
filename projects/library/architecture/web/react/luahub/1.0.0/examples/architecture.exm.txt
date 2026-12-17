@@ -1,0 +1,46 @@
+project/
+├── public/
+│   └── robots.txt
+├── scripts/
+│   ├── SCRIPTS.md
+│   └── CheckContent.mjs
+├── src/
+│   ├── app/
+│   │   ├── App.tsx
+│   │   └── routing/
+│   │       └── Routes.tsx
+│   ├── assets/
+│   │   └── styles/
+│   │       └── _style.css
+│   ├── components/
+│   │   └── InfoCard/
+│   │       ├── InfoCard.tsx
+│   │       └── InfoCardStyle.css
+│   ├── content/
+│   │   └── site.json
+│   ├── modules/
+│   │   └── Documents/
+│   │       └── DocumentsModule.ts
+│   ├── shared/
+│   │   └── types/
+│   │       └── DocumentTypes.ts
+│   ├── views/
+│   │   ├── home/
+│   │   │   ├── HomeView.tsx
+│   │   │   └── HomeViewStyle.css
+│   │   └── not-found/
+│   │       ├── NotFoundView.tsx
+│   │       └── NotFoundViewStyle.css
+│   └── main.tsx
+├── tests/
+│   └── unit/
+│       └── Documents.test.ts
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── vite.config.ts
+
+Illustrative Vite + React Router structure; omit unused areas.
+Generated dist/, node_modules/ and reports are not authored sources.
+The included excerpts demonstrate selected files, not this entire application.

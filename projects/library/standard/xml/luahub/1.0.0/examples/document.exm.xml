@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONFIGURATION: DocumentSettings
+
+   Illustrates element groups and scalar attributes.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<DocumentSettings version="1">
+
+   <General>
+      <Language>en</Language>
+      <AutoSave isEnabled="true" intervalSeconds="60"/>
+   </General>
+
+   <Formats>
+      <Format id="plain-text" extension=".txt"/>
+      <Format id="markdown" extension=".md"/>
+   </Formats>
+
+</DocumentSettings>

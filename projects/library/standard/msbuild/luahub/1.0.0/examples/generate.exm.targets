@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   TARGETS: Generate
+
+   Managed example copying a fixed input to an owned generated output. Import explicitly into a project with Resources/Settings.xml.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project>
+
+   <PropertyGroup>
+      <ProductSettingsInput>$(MSBuildProjectDirectory)/Resources/Settings.xml</ProductSettingsInput>
+   </PropertyGroup>
+
+   <Target
+      Name="ProductGenerateSettings"
+      BeforeTargets="CoreCompile"
+      Condition="'$(DesignTimeBuild)' != 'true' And '$(IsCrossTargetingBuild)' != 'true'"
+      Inputs="$(ProductSettingsInput);$(MSBuildAllProjects)"
+      Outputs="$(IntermediateOutputPath)generated/Settings.xml"
+   >
+
+      <MakeDir Directories="$(IntermediateOutputPath)generated"/>
+      <Copy SourceFiles="$(ProductSettingsInput)" DestinationFiles="$(IntermediateOutputPath)generated/Settings.xml"/>
+
+   </Target>
+
+   <Target Name="ProductRegisterGeneratedSettings" BeforeTargets="CoreCompile" DependsOnTargets="ProductGenerateSettings" Condition="'$(DesignTimeBuild)' != 'true' And '$(IsCrossTargetingBuild)' != 'true'">
+      <ItemGroup>
+         <FileWrites Include="$(IntermediateOutputPath)generated/Settings.xml"/>
+      </ItemGroup>
+   </Target>
+
+</Project>

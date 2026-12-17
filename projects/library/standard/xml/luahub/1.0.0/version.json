@@ -1,0 +1,50 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5bbaf971d52aeb15cd522923f466dff171a0539a60f9d15131575dad0fab2b59",
+   "description": "XML document organization, formatting, namespaces, data contracts, schema validation and secure processing requirements.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.xml"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "XML syntax, authored formatting, namespace identity, escaping, whitespace, schema contracts, parsing, serialization, security and compatibility requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/document.tmp.xml",
+         "description": "XML document template with declaration, maintenance header and illustrative metadata and item groups."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/document.exm.xml",
+         "description": "Document settings with grouped configuration values and scalar attributes."
+      },
+      {
+         "path": "./examples/namespaces.exm.xml",
+         "description": "Default and prefixed namespaces, qualified attributes and multiline attribute formatting."
+      },
+      {
+         "path": "./examples/mixed-content.exm.xml",
+         "description": "Mixed text and inline elements with significant whitespace preservation."
+      },
+      {
+         "path": "./examples/catalog.exm.xsd",
+         "description": "Illustrative XSD 1.0 catalog contract with constrained titles, required attributes and unique IDs."
+      },
+      {
+         "path": "./examples/catalog.exm.xml",
+         "description": "Catalog instance illustrating the associated XSD example contract."
+      },
+      {
+         "path": "./examples/escaping.exm.xml",
+         "description": "Context-aware character escaping and correctly split CDATA boundaries."
+      }
+   ]
+}

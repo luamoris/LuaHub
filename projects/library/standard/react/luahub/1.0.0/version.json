@@ -1,0 +1,81 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "4b0936ab75ac9da3127f35acd7f1313a60c6d561bd655336bcacf866cb41c885",
+   "description": "React implementation requirements for component contracts, JSX formatting, hooks, state, lifecycle and accessibility.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.js",
+      "**/*.jsx",
+      "**/*.ts",
+      "**/*.tsx"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "React components, Props, JSX formatting, hooks, context, state, lifecycle, styling, accessibility, security and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/component.tmp.tsx",
+         "description": "Typed component template with a local input interface and stylesheet import."
+      },
+      {
+         "path": "./templates/component.tmp.css",
+         "description": "Component stylesheet skeleton with the required media section and final marker."
+      },
+      {
+         "path": "./templates/hook.tmp.ts",
+         "description": "Custom hook template with an explicit return contract."
+      },
+      {
+         "path": "./templates/provider.tmp.tsx",
+         "description": "Context and provider template with typed input and context interfaces."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/component.exm.tsx",
+         "description": "Selectable information card with a typed Props interface and internal subcomponent."
+      },
+      {
+         "path": "./examples/subcomponent.exm.tsx",
+         "description": "Internal information card description sharing the primary component stylesheet."
+      },
+      {
+         "path": "./examples/component.exm.css",
+         "description": "Information card styling with the required baseline media queries."
+      },
+      {
+         "path": "./examples/controlled.exm.tsx",
+         "description": "Controlled checkbox behavior snippet with an explicit value and update contract."
+      },
+      {
+         "path": "./examples/hook.exm.ts",
+         "description": "Browser connectivity subscription hook with cleanup and a stable server snapshot."
+      },
+      {
+         "path": "./examples/context.exm.ts",
+         "description": "Shared theme context with an explicit absent-provider sentinel."
+      },
+      {
+         "path": "./examples/provider.exm.tsx",
+         "description": "Theme state provider for descendant components."
+      },
+      {
+         "path": "./examples/use-context.exm.ts",
+         "description": "Typed context access hook that reports a missing provider."
+      },
+      {
+         "path": "./examples/module.exm.ts",
+         "description": "Title validation and normalization module with a public facade."
+      },
+      {
+         "path": "./examples/form.exm.tsx",
+         "description": "Controlled title form behavior snippet with validation and accessible feedback."
+      }
+   ]
+}

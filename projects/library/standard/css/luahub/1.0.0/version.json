@@ -1,0 +1,78 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "7290a7565e3bbb30727a1b216baff8771b4a2fc284fde4116a5054358c2c9ea0",
+   "description": "Initial release of CSS architecture, formatting, global styles, responsive design, interaction and accessibility requirements.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [
+      "**/*.css"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "CSS organization, headers, spacing, global style responsibilities, selectors, tokens, responsive behavior and accessibility requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/stylesheet.tmp.css",
+         "description": "Stylesheet skeleton with the required header, baseline media queries and final marker."
+      },
+      {
+         "path": "./templates/_style.tmp.css",
+         "description": "Global stylesheet entry point template with required imports and optional inclusion guidance."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/_style.exm.css",
+         "description": "Global entry point importing the example global stylesheets in cascade order."
+      },
+      {
+         "path": "./examples/fonts.exm.css",
+         "description": "Illustrative local font declarations with weight ranges and character subsets."
+      },
+      {
+         "path": "./examples/root.exm.css",
+         "description": "Shared design tokens for typography, colors, geometry, spacing, focus and motion."
+      },
+      {
+         "path": "./examples/themes.exm.css",
+         "description": "Automatic and explicit light and dark theme parameter selection."
+      },
+      {
+         "path": "./examples/icons.exm.css",
+         "description": "Shared icon system with model, size and color modifiers."
+      },
+      {
+         "path": "./examples/animation.exm.css",
+         "description": "Shared fade and slide keyframe definitions."
+      },
+      {
+         "path": "./examples/normalize.exm.css",
+         "description": "Base element presentation, shared typography, visibility, selection and focus handling."
+      },
+      {
+         "path": "./examples/wrapper.exm.css",
+         "description": "Outer application shell and shared page background."
+      },
+      {
+         "path": "./examples/scrollbars.exm.css",
+         "description": "Shared scrollbar presentation using standard CSS properties."
+      },
+      {
+         "path": "./examples/app.exm.css",
+         "description": "Internal application layout and shared content area."
+      },
+      {
+         "path": "./examples/buttons.exm.css",
+         "description": "Shared button variants, input-dependent interaction states and reduced-motion behavior."
+      },
+      {
+         "path": "./examples/component.exm.css",
+         "description": "Independent info-card component with a responsive layout."
+      }
+   ]
+}

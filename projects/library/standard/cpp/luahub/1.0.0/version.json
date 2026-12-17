@@ -1,0 +1,81 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "4109088df5d287cc8f50c6e783683263f534a28035ecfcd06bb3b8bd79bab893",
+   "description": "C++ source organization, formatting, type contracts, ownership, exception safety and concurrency requirements within the established project architecture.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.cpp",
+      "**/*.cc",
+      "**/*.cxx",
+      "**/*.h",
+      "**/*.hpp",
+      "**/*.inl",
+      "**/*.ixx",
+      "**/*.cppm"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "C++ source organization, headers, formatting, interfaces, RAII, lifetimes, errors, concurrency, security and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/module.tmp.hpp",
+         "description": "Self-contained module header skeleton with namespace and documented operation declaration."
+      },
+      {
+         "path": "./templates/module.tmp.cpp",
+         "description": "Module implementation skeleton including its corresponding header."
+      },
+      {
+         "path": "./templates/clang-format.tmp.yaml",
+         "description": "Adaptable Clang-Format configuration template for Allman braces and three-space indentation."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/module.exm.hpp",
+         "description": "Document validation public declaration and input contract."
+      },
+      {
+         "path": "./examples/module.exm.cpp",
+         "description": "Document validation implementation using shared field and size contracts."
+      },
+      {
+         "path": "./examples/types.exm.hpp",
+         "description": "Document data structure with individually documented fields."
+      },
+      {
+         "path": "./examples/constants.exm.hpp",
+         "description": "Shared maximum document title size in bytes."
+      },
+      {
+         "path": "./examples/class.exm.hpp",
+         "description": "Document storage interface with documented acquisition and count operations."
+      },
+      {
+         "path": "./examples/class.exm.cpp",
+         "description": "Document storage implementation with validation and value ownership."
+      },
+      {
+         "path": "./examples/resource.exm.hpp",
+         "description": "Exclusive C file ownership contract and custom cleanup policy."
+      },
+      {
+         "path": "./examples/resource.exm.cpp",
+         "description": "Platform-specific file acquisition and automatic cleanup implementation."
+      },
+      {
+         "path": "./examples/threading.exm.cpp",
+         "description": "Scoped cooperative cancellation with a jthread and stop-aware condition wait."
+      },
+      {
+         "path": "./examples/clang-format.exm.yaml",
+         "description": "Illustrative formatter configuration requiring adaptation to the installed version."
+      }
+   ]
+}

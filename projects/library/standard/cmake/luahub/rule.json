@@ -1,0 +1,18 @@
+{
+   "id": "09d02ea8b9304c0e8b76dc2ee5d03d02",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.cmake.luahub",
+   "name": "LuaHub CMake",
+   "description": "CMake build configuration, targets, dependencies and project organization.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

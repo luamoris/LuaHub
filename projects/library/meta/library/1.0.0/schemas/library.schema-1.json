@@ -36,14 +36,20 @@
       },
       "collections": {
          "type": "array",
-         "description": "Registered collections.",
+         "description": "Exactly the meta, system, standard and architecture collections.",
          "items": {
             "type": "object",
             "properties": {
                "name": {
                   "type": "string",
                   "description": "Collection directory name.",
-                  "pattern": "^[a-z0-9-]+$"
+                  "pattern": "^[a-z0-9-]+$",
+                  "enum": [
+                     "meta",
+                     "system",
+                     "standard",
+                     "architecture"
+                  ]
                },
                "path": {
                   "type": "string",
@@ -102,8 +108,23 @@
                      "name"
                   ]
                }
+            },
+            {
+               "contains": {
+                  "type": "object",
+                  "properties": {
+                     "name": {
+                        "const": "architecture"
+                     }
+                  },
+                  "required": [
+                     "name"
+                  ]
+               }
             }
-         ]
+         ],
+         "minItems": 4,
+         "maxItems": 4
       }
    },
    "required": [

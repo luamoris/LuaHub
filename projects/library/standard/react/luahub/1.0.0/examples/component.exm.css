@@ -1,0 +1,69 @@
+/* =================================
+   INFO CARD
+==================================== */
+
+.info-card {
+
+   display: flex;
+   flex-direction: column;
+   gap: 12px;
+
+   padding: 16px;
+
+   border: 1px solid currentColor;
+   border-radius: 8px;
+
+}
+
+.info-card__title {
+
+   margin: 0;
+
+   font-size: 1.25rem;
+
+}
+
+.info-card__description {
+
+   margin: 0;
+
+}
+
+.info-card__button {
+
+   align-self: flex-start;
+
+   padding: 8px 12px;
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

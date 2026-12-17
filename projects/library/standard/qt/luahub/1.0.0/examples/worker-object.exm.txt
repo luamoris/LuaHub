@@ -1,0 +1,18 @@
+Worker-object lifecycle (event-driven work)
+
+1. Construct QThread in the controlling thread.
+2. Construct a parentless worker QObject and move it to the worker thread.
+3. Connect thread.started to worker initialization; create affinity-sensitive
+   timers and other children on the worker thread.
+4. Queue work and cancellation requests to the worker. Long work must be
+   divided into bounded steps, or use an interruption mechanism that does not
+   depend on processing a queued cancellation slot during a blocking call.
+5. Connect worker completion to thread.quit; connect thread.finished to
+   worker.deleteLater using the supported Qt shutdown pattern.
+6. Stop accepting requests, request cooperative cancellation, allow completion,
+   then join the thread before destroying the thread owner. Do not block a
+   controlling event loop if completion still depends on that loop.
+7. Reject obsolete results and disconnect shorter-lived consumers.
+
+The exact connection and shutdown sequence depends on the worker contract.
+A QThread object lives in its creating thread, not in its managed thread.

@@ -1,0 +1,95 @@
+/* =================================
+   ICONS
+==================================== */
+
+.icon {
+
+   --icon-size: 1em;
+   --icon-color: currentColor;
+
+   display: inline-block;
+   flex: 0 0 auto;
+
+   width: var(--icon-size);
+   height: var(--icon-size);
+
+   background-color: var(--icon-color);
+
+   vertical-align: -0.125em;
+
+   mask-repeat: no-repeat;
+   mask-position: center;
+   mask-size: contain;
+
+}
+
+
+/* =================================
+   MODELS
+==================================== */
+
+/* Illustrative paths to locally hosted SVG resources. */
+.icon--search {
+
+   mask-image: url("../icons/search.svg");
+
+}
+
+.icon--close {
+
+   mask-image: url("../icons/close.svg");
+
+}
+
+
+/* =================================
+   SIZES
+==================================== */
+
+.icon--size-md {
+
+   --icon-size: 24px;
+
+}
+
+
+/* =================================
+   COLORS
+==================================== */
+
+.icon--accent {
+
+   --icon-color: var(--app-accent);
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

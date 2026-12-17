@@ -1,0 +1,25 @@
+/*
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONTROL: InfoCard
+
+   Declares the projected runtime class for the compiled C++/WinRT control.
+
+   PUBLIC
+
+   InfoCard(); — Constructs the informational control.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+*/
+
+
+namespace SampleApp
+{
+   [default_interface]
+   runtimeclass InfoCard : Microsoft.UI.Xaml.Controls.UserControl
+   {
+      InfoCard();
+   }
+}

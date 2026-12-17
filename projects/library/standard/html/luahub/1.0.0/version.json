@@ -1,0 +1,31 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "82589508334b1b07ccf450df05a4255a01eae8efeef3d9048c4c97aae0166b37",
+   "description": "Initial release of HTML document, template and fragment requirements, excluding JSX, TSX and similar source formats.",
+   "date": "2026-12-15",
+   "language": "en",
+   "include": [
+      "**/*.html",
+      "**/*.htm"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "HTML structure, formatting, semantics, BEM naming, accessibility, metadata, performance and security requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/document.tmp.html",
+         "description": "HTML document template with replaceable placeholders and optional metadata."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/document.exm.html",
+         "description": "Illustrative public HTML page with semantic structure, accessible form and publication metadata."
+      }
+   ]
+}

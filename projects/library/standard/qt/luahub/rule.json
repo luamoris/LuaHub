@@ -1,0 +1,18 @@
+{
+   "id": "5ad3216a805846f781d530d175d91042",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.qt.luahub",
+   "name": "LuaHub Qt",
+   "description": "Qt application organization, interfaces, object lifecycles and platform integration.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

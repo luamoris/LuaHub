@@ -1,0 +1,16 @@
+project/
+├── next.config.mjs         # output: "export"
+├── package.json
+├── public/
+├── src/
+│   ├── app/
+│   │   └── [lang]/
+│   │       ├── layout.tsx  # Root layout; enumerate supported locales
+│   │       ├── page.tsx
+│   │       └── portfolio/[slug]/page.tsx # enumerate supported slugs
+│   ├── content/translations/
+│   └── views/
+├── tests/
+└── out/                   # Generated deployable files; not authored
+
+Deploy the generated out directory. No request-time Next.js server is required. Do not configure runtime-only features. Verify locale and route combinations, static-host URL handling and asset paths.

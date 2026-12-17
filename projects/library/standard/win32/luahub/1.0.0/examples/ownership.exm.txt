@@ -1,0 +1,12 @@
+Resource ownership example
+
+CreateFileW -> INVALID_HANDLE_VALUE on failure -> CloseHandle on success.
+FindFirstFileW -> INVALID_HANDLE_VALUE on failure -> FindClose on success.
+GetModuleHandleW -> borrowed module -> no FreeLibrary for this reference.
+LoadLibraryExW -> owned module reference -> FreeLibrary.
+GetDC -> ReleaseDC where required by the acquisition contract.
+BeginPaint -> EndPaint with the corresponding PAINTSTRUCT.
+CreateCompatibleDC -> DeleteDC.
+RegisterHotKey -> UnregisterHotKey with matching window and identifier.
+
+The actual API documentation determines the release contract.

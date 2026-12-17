@@ -1,0 +1,18 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0-beta",
+   "hash": null,
+   "description": "Initial architecture rule set metadata; rule content is pending.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project organization, directory responsibilities, program boundaries and resource placement for user interface libraries."
+   },
+   "schemas": [],
+   "templates": [],
+   "examples": []
+}

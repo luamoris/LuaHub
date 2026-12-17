@@ -18,6 +18,7 @@ language: en
 - [KISS][kiss]
 - [Library Structure][library-structure]
    - [Collections][collections]
+   - [Architectural Rule Sets][architectural-rule-sets]
    - [Categories][categories]
    - [Rule Sets][rule-sets]
    - [Version Structure][version-structure]
@@ -55,7 +56,7 @@ language: en
 | SHA-256           | A cryptographic hash algorithm.                                                    |
 | Protected         | Restricted from unauthorized modification.                                         |
 | Required          | Mandatory in the applicable context.                                               |
-| Published Version | A completed, registered and immutable rule set version without the `-beta` suffix. |
+| Published Version | An explicitly released, completed and immutable rule set version without the `-beta` suffix. |
 | Source of Truth   | The authoritative source of data or requirements.                                  |
 | Derived Data      | Data generated from authoritative sources.                                         |
 
@@ -90,7 +91,8 @@ File: `library.json`. Root library metadata.
 | name  | string | Yes      | Unique collection name.             |
 | path  | string | Yes      | Relative path to `collection.json`. |
 
-- The library MUST register `meta`, `system` and `standard`.
+- The library MUST register exactly four collections: `meta`, `system`, `standard` and `architecture`.
+- `library.json` MUST use schema `1` for the initial four-collection contract.
 - Collection names MUST be unique.
 - Paths MUST comply with [Relative Paths][paths].
 - Versions MUST comply with [Versioning][versioning].
@@ -356,16 +358,48 @@ Angle-bracket names represent actual directory names; wildcard resource names il
 
 ### Collections
 
-| Collection | Responsibility                                       |
-| ---------- | ---------------------------------------------------- |
-| meta       | Library organization and metadata.                   |
-| system     | LuaHub project organization and system requirements. |
-| standard   | Universal development and documentation rules.       |
+| Collection   | Responsibility                                                        |
+| ------------ | --------------------------------------------------------------------- |
+| meta         | Library organization, maintenance and metadata contracts.             |
+| system       | Project, agent, documentation and development workflow requirements. |
+| standard     | Language, technology, format and methodology requirements.            |
+| architecture | Language-independent project organization and responsibility boundaries. |
 
 - Each collection MUST contain `collection.json` and organize categories or rule sets.
 - Collections MUST NOT contain rule versions directly.
 - The `meta` and `system` collections MUST be protected.
-- The `standard` collection MUST support independent standards and versions.
+- The `standard` and `architecture` collections MUST support independent rule sets and versions.
+
+### Architectural Rule Sets
+
+The initial `architecture` collection MUST use the following categories.
+
+| Category   | Project Type            |
+| ---------- | ----------------------- |
+| desktop    | Desktop application.    |
+| web        | Web application.        |
+| server     | Server application.     |
+| library    | Software library.       |
+| ui-library | User interface library. |
+| cli        | Command-line application. |
+
+- Architecture categories and rule sets MUST use the existing collection, category, rule and version metadata contracts.
+- Product-type categories MUST support nested architecture-type categories through the existing recursive category contract.
+- The initial specialized categories MUST be `desktop/windows`, `web/react` and `web/react-nextjs`.
+- Specialized rule set keys MUST follow `architecture.<product-type>.<architecture-type>.<rule-name>` and match their actual locations.
+- LuaHub-authored rule sets MUST use the directory name `luahub`.
+- Existing `server`, `library`, `ui-library` and `cli` categories MUST retain their current rule sets without introducing specialized subcategories in advance.
+- Empty categories MUST retain `items: []` until actual child categories or rule sets are registered.
+- Architectural rules MUST define project organization, directory responsibilities, program area boundaries and resource placement.
+- Architecture-type categories MUST identify actual project organization differences, including platform or framework constraints when those affect architecture.
+- Architectural rules MUST NOT replace language or technology implementation requirements defined in `standard`.
+- JavaScript and TypeScript MUST NOT form separate architecture categories without substantial architectural differences.
+- Language and technology rules MUST define implementation requirements for program entities according to their responsibilities in `standard`.
+- Architectural and technological rules MUST use the existing project rule binding mechanism.
+- Collection membership MUST NOT introduce hidden mandatory dependencies between rule sets.
+- Architecture metadata MUST NOT introduce a separate format, dependency registry or architecture management mechanism.
+- Additional architecture categories, including a general `architecture.project` category, MUST NOT be introduced without separate approval.
+- Categories MUST NOT register rule sets, versions or resources that do not exist.
 
 ### Categories
 
@@ -644,6 +678,14 @@ A stable reference to a specific revision consists of the rule set ID and versio
 
 The three versioning levels are independent.
 
+### Initial Library Development
+
+- Before the first library release, current rule sets MUST remain within initial major version `1` and metadata contracts MUST retain schema `1`.
+- A prepared rule set stored as `1.0.0` MUST NOT be treated as published solely because the `-beta` suffix is absent.
+- Publication MUST require an explicit release decision.
+- Before publication, authorized changes MUST update the existing initial edition and recalculate affected version hashes.
+- New rule set or schema numbers MUST NOT be introduced solely for changes made during initial unpublished development.
+
 ### Library Version
 
 - The library version MUST be stored in `library.json` and updated for new library releases.
@@ -667,7 +709,7 @@ The three versioning levels are independent.
 
 - JSON Schema numbers MUST start at `1` and be positive integers.
 - Metadata `schema` MUST identify the applicable contract version.
-- Changes to existing contract structures or constraints MUST create the next schema number.
+- Changes to published contract structures or constraints MUST create the next schema number.
 - Previous published schemas MUST be retained and MUST NOT be modified under the existing number.
 - Associated templates and examples MUST follow [Naming][naming].
 - A rule set version change MUST NOT automatically increment schema numbers.
@@ -883,6 +925,7 @@ Result: derived trees consistent with their authoritative sources.
 [kiss]: #kiss
 [library-structure]: #library-structure
 [collections]: #collections
+[architectural-rule-sets]: #architectural-rule-sets
 [categories]: #categories
 [rule-sets]: #rule-sets
 [version-structure]: #version-structure

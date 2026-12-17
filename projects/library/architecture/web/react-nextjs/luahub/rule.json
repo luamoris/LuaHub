@@ -1,0 +1,18 @@
+{
+   "id": "8371ebe437504cb1b2206d5de1f5738a",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "architecture.web.react-nextjs.luahub",
+   "name": "LuaHub React Next.js Web Architecture",
+   "description": "Project organization, directory responsibilities, program boundaries and resource placement for React Next.js web applications.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

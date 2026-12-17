@@ -1,0 +1,18 @@
+{
+   "id": "09426304a2264a48ae662ac2ce90c527",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.msbuild.luahub",
+   "name": "LuaHub MSBuild",
+   "description": "MSBuild project files, properties, items, targets and build configuration.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

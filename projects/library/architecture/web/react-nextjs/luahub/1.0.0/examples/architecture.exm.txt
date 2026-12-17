@@ -1,0 +1,37 @@
+project/
+├── package.json
+├── package-lock.json
+├── next.config.mjs
+├── tsconfig.json
+├── public/
+│   └── robots.txt
+├── scripts/
+│   ├── SCRIPTS.md
+│   └── CheckContent.mjs
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── not-found.tsx
+│   │   ├── portfolio/
+│   │   │   ├── page.tsx
+│   │   │   └── [slug]/page.tsx
+│   │   └── api/status/route.ts
+│   ├── assets/styles/_style.css
+│   ├── components/InfoCard/InfoCard.tsx
+│   ├── content/portfolio.json
+│   ├── modules/Documents/DocumentsModule.ts
+│   ├── server/data/Documents.ts
+│   ├── shared/types/DocumentTypes.ts
+│   ├── store/Theme/ThemeProvider.tsx
+│   └── views/
+│       ├── home/
+│       │   ├── HomeView.tsx
+│       │   ├── HomeViewStyle.css
+│       │   └── HomeCounter.tsx
+│       └── portfolio/PortfolioView.tsx
+└── tests/
+    ├── unit/
+    └── e2e/
+
+Illustrative tree: only directories with actual contents are created. The server endpoint requires a compatible runtime if request-dependent.

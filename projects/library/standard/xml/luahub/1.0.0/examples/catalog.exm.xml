@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   DOCUMENT: Catalog
+
+   Illustrates data conforming to catalog.exm.xsd.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Catalog xmlns="urn:example:catalog:1" version="1">
+
+   <Item id="item-01" isEnabled="true">
+      <Title>XML Guide</Title>
+   </Item>
+   <Item id="item-02" isEnabled="false">
+      <Title>Namespace Reference</Title>
+   </Item>
+
+</Catalog>

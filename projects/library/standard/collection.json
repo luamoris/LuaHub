@@ -2,9 +2,21 @@
    "type": "collection",
    "schema": 1,
    "name": "standard",
-   "description": "Universal development standards.",
+   "description": "Language, technology, format and methodology standards.",
    "protected": false,
    "items": [
+      {
+         "type": "category",
+         "name": "cmake",
+         "path": "./cmake/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./cmake/luahub/rule.json"
+            }
+         ]
+      },
       {
          "type": "category",
          "name": "code",
@@ -115,6 +127,66 @@
       },
       {
          "type": "category",
+         "name": "msbuild",
+         "path": "./msbuild/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./msbuild/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "oop",
+         "path": "./oop/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./oop/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "powershell",
+         "path": "./powershell/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./powershell/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "python",
+         "path": "./python/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./python/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "qt",
+         "path": "./qt/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./qt/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
          "name": "react",
          "path": "./react/category.json",
          "items": [
@@ -134,18 +206,6 @@
                "type": "rule",
                "name": "luahub",
                "path": "./report/luahub/rule.json"
-            }
-         ]
-      },
-      {
-         "type": "category",
-         "name": "rust",
-         "path": "./rust/category.json",
-         "items": [
-            {
-               "type": "rule",
-               "name": "luahub",
-               "path": "./rust/luahub/rule.json"
             }
          ]
       },
@@ -182,6 +242,42 @@
                "type": "rule",
                "name": "luahub",
                "path": "./typescript/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "win32",
+         "path": "./win32/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./win32/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "winui3",
+         "path": "./winui3/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./winui3/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "xml",
+         "path": "./xml/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./xml/luahub/rule.json"
             }
          ]
       }

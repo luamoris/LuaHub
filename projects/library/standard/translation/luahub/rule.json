@@ -2,7 +2,7 @@
    "id": "9ed058e6f4614a63bcca9f6650d646c4",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": "1.0.0",
    "key": "standard.translation.luahub",
    "name": "LuaHub Translation",
    "description": "Complete and technically accurate translations with preserved identifiers and contracts.",
@@ -11,8 +11,8 @@
    "required": false,
    "versions": [
       {
-         "version": "1.0.0-beta",
-         "path": "./1.0.0-beta/version.json"
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
       }
    ]
 }

@@ -1,0 +1,18 @@
+{
+   "id": "07b5007e184341ad96dfad9e225e948e",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.powershell.luahub",
+   "name": "LuaHub PowerShell",
+   "description": "PowerShell scripts, modules, parameter contracts and error handling.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

@@ -1,0 +1,18 @@
+{
+   "id": "461a6d2d11aa4945aa85c66f62ab74f2",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.xml.luahub",
+   "name": "LuaHub XML",
+   "description": "XML document structure, syntax, namespaces and maintainable formatting.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

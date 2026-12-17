@@ -1,0 +1,18 @@
+{
+   "id": "66b84f98ed3f49eba4bc0217d5939be1",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "architecture.web.react.luahub",
+   "name": "LuaHub React Web Architecture",
+   "description": "Project organization, directory responsibilities, program boundaries and resource placement for React web applications.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

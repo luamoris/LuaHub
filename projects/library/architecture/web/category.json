@@ -1,0 +1,32 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "web",
+   "description": "Architecture organization of web application projects.",
+   "items": [
+      {
+         "type": "category",
+         "name": "react",
+         "path": "./react/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./react/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "react-nextjs",
+         "path": "./react-nextjs/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./react-nextjs/luahub/rule.json"
+            }
+         ]
+      }
+   ]
+}

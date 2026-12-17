@@ -1,0 +1,30 @@
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   RESOURCES: StatusContentStyle
+
+   Illustrates a template for a non-interactive ContentControl.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+   <Style x:Key="StatusContentStyle" TargetType="ContentControl">
+
+      <Setter Property="Template">
+         <Setter.Value>
+            <ControlTemplate TargetType="ContentControl">
+               <Border Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
+                  <ContentPresenter Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"/>
+               </Border>
+            </ControlTemplate>
+         </Setter.Value>
+      </Setter>
+
+   </Style>
+
+</ResourceDictionary>

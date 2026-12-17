@@ -2,7 +2,7 @@
    "id": "482e93be81d046cda78751ffe12d7b8c",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": "1.0.0",
    "key": "standard.typescript.luahub",
    "name": "LuaHub TypeScript",
    "description": "TypeScript type safety, language usage and maintainable implementation.",
@@ -11,8 +11,8 @@
    "required": false,
    "versions": [
       {
-         "version": "1.0.0-beta",
-         "path": "./1.0.0-beta/version.json"
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
       }
    ]
 }

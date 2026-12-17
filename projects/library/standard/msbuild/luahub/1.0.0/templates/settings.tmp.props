@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   CONFIGURATION: Settings
+
+   Replace the example property name and supply the actual default.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project>
+
+   <PropertyGroup>
+      <ProductSetting Condition="'$(ProductSetting)' == ''"/>
+   </PropertyGroup>
+
+</Project>

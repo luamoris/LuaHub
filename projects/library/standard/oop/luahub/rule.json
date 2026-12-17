@@ -1,0 +1,18 @@
+{
+   "id": "22ab2f45a0fc4dac9099131c08f91e1a",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0-beta",
+   "key": "standard.oop.luahub",
+   "name": "LuaHub OOP",
+   "description": "Object-oriented design, responsibilities, encapsulation and object contracts.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0-beta",
+         "path": "./1.0.0-beta/version.json"
+      }
+   ]
+}

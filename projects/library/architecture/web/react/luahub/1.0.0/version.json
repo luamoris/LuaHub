@@ -1,0 +1,80 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "982b15975c919961e849066b0dd2998b03578c6cc1e3947d2874510664c00fae",
+   "description": "React browser application architecture, source responsibilities, routing, public configuration and static deployment contracts.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project structure, application composition, routing, browser boundaries, data ownership, commands, verification and deployment requirements for React web applications."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/COMMANDS.tmp.md",
+         "description": "Template for public project command contracts."
+      },
+      {
+         "path": "./templates/SCRIPTS.tmp.md",
+         "description": "Template for internal automation tool contracts."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/architecture.exm.txt",
+         "description": "Illustrative Vite and React Router project structure and source responsibilities."
+      },
+      {
+         "path": "./examples/index.exm.html",
+         "description": "HTML document entry with metadata, root container and module script."
+      },
+      {
+         "path": "./examples/main.exm.tsx",
+         "description": "Browser root initialization with root element validation and StrictMode."
+      },
+      {
+         "path": "./examples/app.exm.tsx",
+         "description": "Application composition with a browser router using the configured public base path."
+      },
+      {
+         "path": "./examples/routes.exm.tsx",
+         "description": "Route definitions delegating presentation to independent Views."
+      },
+      {
+         "path": "./examples/view.exm.tsx",
+         "description": "Home View importing its local stylesheet."
+      },
+      {
+         "path": "./examples/view.exm.css",
+         "description": "Home View styles with BEM naming and baseline media queries."
+      },
+      {
+         "path": "./examples/not-found.exm.tsx",
+         "description": "Not-found View with navigation back to the home route."
+      },
+      {
+         "path": "./examples/not-found.exm.css",
+         "description": "Not-found View styles with scoped title styling and baseline media queries."
+      },
+      {
+         "path": "./examples/vite.exm.ts",
+         "description": "Vite configuration selecting the React plugin, public base path and production output."
+      },
+      {
+         "path": "./examples/COMMANDS.exm.md",
+         "description": "Illustrative development, build, preview and content validation commands."
+      },
+      {
+         "path": "./examples/SCRIPTS.exm.md",
+         "description": "Illustrative content validation tool contract."
+      },
+      {
+         "path": "./examples/static-deployment.exm.txt",
+         "description": "Static SPA deployment contract for routing, assets, caching and verification."
+      }
+   ]
+}

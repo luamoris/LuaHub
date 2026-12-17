@@ -1,0 +1,51 @@
+DesktopApp/
+├── commands/
+│   ├── dev.bat
+│   ├── patch.bat
+│   ├── build.bat
+│   ├── release.bat
+│   ├── test.bat
+│   ├── clean.bat
+│   └── COMMANDS.md
+├── config/
+│   ├── version.json
+│   ├── build/
+│   │   ├── Dev.props
+│   │   ├── Test.props
+│   │   └── Store.props
+│   └── signing/Test.json
+├── packaging/
+│   ├── msix/AppxManifest.xml.in
+│   ├── manifests/
+│   ├── certificates/DesktopApp-Test.cer
+│   └── installers/test/
+├── projects/
+│   ├── application/DesktopApp.vcxproj
+│   └── tests/DesktopAppTests.vcxproj
+├── scripts/
+│   ├── Run.ps1
+│   ├── SCRIPTS.md
+│   ├── build/Build.ps1
+│   ├── versioning/Version.ps1
+│   ├── packaging/Package.ps1
+│   └── signing/SignPackage.ps1
+├── resources/strings/en-US/Resources.resw
+├── src/
+│   ├── Main.cpp
+│   ├── application/
+│   ├── theme/
+│   └── ui/windows/MainWindow/
+├── tests/unit/
+├── Directory.Build.props
+├── Directory.Build.targets
+└── DesktopApp.sln
+
+Generated output (illustrative):
+build/profiles/Test/x64/Release/{bin,obj,generated,staging,metadata,logs}/
+build/profiles/Store/x64/Release/{bin,obj,generated,staging,metadata,logs}/
+release/DesktopApp_1.0.0/
+├── DesktopApp_1.0.0.msix
+├── DesktopApp_1.0.0_test.msix
+└── test-installer-1.0.0.zip
+
+Private signing keys remain outside the project. The three-artifact contract is product-specific.

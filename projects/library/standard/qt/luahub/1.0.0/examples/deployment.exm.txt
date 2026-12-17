@@ -1,0 +1,14 @@
+Deployment checklist (adapt to target and license)
+
+- Identify the exact Qt version, compiler, architecture and linked modules.
+- Build the intended release configuration through the authorized build process.
+- Stage the executable and use the supported Qt deployment mechanism for the
+  selected platform. Include platform plugins and required QML imports.
+- Check plugin search paths and remove unrelated development dependencies.
+- Include actual Qt and third-party license notices, and satisfy applicable
+  source and relinking obligations before distribution.
+- Verify startup, rendering, translations, network operations and shutdown
+  on a representative clean environment, only with authorization.
+- Preserve the verified staging set separately from intermediate build outputs.
+
+No command in this checklist is an instruction to run a build automatically.

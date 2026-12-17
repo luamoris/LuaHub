@@ -1,0 +1,56 @@
+/* =================================
+   APP
+==================================== */
+
+.app {
+
+   display: flex;
+   flex-direction: column;
+
+   width: 100%;
+   min-height: 100dvh;
+   max-width: var(--app-content-width);
+
+   margin-inline: auto;
+   padding: var(--app-global-padding);
+
+}
+
+.app__content {
+
+   flex: 1;
+
+   min-width: 0;
+
+}
+
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

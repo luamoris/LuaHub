@@ -1,0 +1,68 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "f3a8730b102c5c13c4dc833f5ae4d51b889125027d60015aa67631c183ae67d0",
+   "description": "MSBuild project organization, evaluation, imports, build dimensions, targets, incremental outputs and secure execution requirements.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.*proj",
+      "**/*.props",
+      "**/*.targets"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "MSBuild project files, properties, items, native and SDK-style project contracts, target scheduling, artifact isolation, incremental builds, diagnostics and execution permissions."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/project.tmp.csproj",
+         "description": "SDK-style managed project template requiring an actual target framework."
+      },
+      {
+         "path": "./templates/settings.tmp.props",
+         "description": "Property sheet template with a conditional configurable default."
+      },
+      {
+         "path": "./templates/operations.tmp.targets",
+         "description": "Custom operation target template with a design-time guard and explicit incomplete-template failure."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/Directory.Build.exm.props",
+         "description": "Early managed repository defaults and project-specific intermediate and output roots."
+      },
+      {
+         "path": "./examples/Directory.Build.exm.targets",
+         "description": "Managed repository profile validation before build preparation."
+      },
+      {
+         "path": "./examples/native.exm.vcxproj",
+         "description": "Native C++ project with explicit configurations, source input and ordered Visual C++ imports."
+      },
+      {
+         "path": "./examples/native.exm.props",
+         "description": "Native output isolation and compiler settings preserving inherited definitions."
+      },
+      {
+         "path": "./examples/managed.exm.csproj",
+         "description": "SDK-style library with default source discovery and an illustrative .NET target framework."
+      },
+      {
+         "path": "./examples/generate.exm.targets",
+         "description": "Incremental managed input copying with generated output registration for cleanup."
+      },
+      {
+         "path": "./examples/profiles.exm.props",
+         "description": "Native product profile defaults and private feature selection."
+      },
+      {
+         "path": "./examples/invocation.exm.txt",
+         "description": "Illustrative authorized build, restore and diagnostic command contracts."
+      }
+   ]
+}

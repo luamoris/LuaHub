@@ -1,0 +1,45 @@
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   VIEW: AdaptiveView
+
+   Uses window-width visual states without imposing fixed web breakpoints.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+   <VisualStateManager.VisualStateGroups>
+      <VisualStateGroup>
+
+         <VisualState x:Name="Narrow">
+            <VisualState.StateTriggers>
+               <AdaptiveTrigger MinWindowWidth="0"/>
+            </VisualState.StateTriggers>
+            <VisualState.Setters>
+               <Setter Target="Panel.Orientation" Value="Vertical"/>
+            </VisualState.Setters>
+         </VisualState>
+
+         <VisualState x:Name="Wide">
+            <VisualState.StateTriggers>
+               <AdaptiveTrigger MinWindowWidth="640"/>
+            </VisualState.StateTriggers>
+            <VisualState.Setters>
+               <Setter Target="Panel.Orientation" Value="Horizontal"/>
+            </VisualState.Setters>
+         </VisualState>
+
+      </VisualStateGroup>
+   </VisualStateManager.VisualStateGroups>
+
+   <StackPanel x:Name="Panel" Spacing="12">
+      <TextBlock Text="First"/>
+      <TextBlock Text="Second"/>
+   </StackPanel>
+
+</Grid>

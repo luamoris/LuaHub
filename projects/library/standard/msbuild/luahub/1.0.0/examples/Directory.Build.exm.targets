@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+   TARGETS: Directory.Build
+
+   Validate a managed repository profile before preparation. Rename to Directory.Build.targets.
+
+:::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
+
+-->
+
+
+<Project>
+
+   <Target Name="ProductValidateProfile" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+
+      <Error Condition="'$(BuildProfile)' != 'Dev' And '$(BuildProfile)' != 'Test' And '$(BuildProfile)' != 'Store'" Text="Unsupported BuildProfile."/>
+
+   </Target>
+
+</Project>

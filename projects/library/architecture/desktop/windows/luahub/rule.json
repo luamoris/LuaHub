@@ -1,0 +1,18 @@
+{
+   "id": "204650a1d57540ddaa7ae29b22e90cdb",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "architecture.desktop.windows.luahub",
+   "name": "LuaHub Windows Desktop Architecture",
+   "description": "Project organization, directory responsibilities, program boundaries and resource placement for Windows desktop applications.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

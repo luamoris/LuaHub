@@ -1,0 +1,56 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "4edd120034ee397230986eb623af4ddfb5ac66b150adfd9676334dde734ee7ca",
+   "description": "Win32 implementation requirements for native API contracts, resources, windows, DPI, input, COM, threading and platform integration.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Win32 local entities, native ownership, failure reporting, messages, geometry, input, graphics, COM, asynchronous operations, system integration, privileges and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/native-module.tmp.hpp",
+         "description": "Native module declaration template with an explicit operation result contract."
+      },
+      {
+         "path": "./templates/native-module.tmp.cpp",
+         "description": "Native module implementation skeleton using its corresponding header."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/message-loop.exm.cpp",
+         "description": "Message dispatch loop distinguishing WM_QUIT from failure and returning the native error separately."
+      },
+      {
+         "path": "./examples/handle.exm.cpp",
+         "description": "RAII-owned file size query preserving acquisition and query errors across handle cleanup."
+      },
+      {
+         "path": "./examples/com.exm.cpp",
+         "description": "STA initialization balancing successful HRESULT values on the same thread."
+      },
+      {
+         "path": "./examples/hotkey.exm.cpp",
+         "description": "Window-owned hotkey registration with caller-owned unregistration."
+      },
+      {
+         "path": "./examples/dpi.exm.cpp",
+         "description": "Applying a WM_DPICHANGED suggested rectangle on the window-owning thread."
+      },
+      {
+         "path": "./examples/application.exm.manifest",
+         "description": "Illustrative application identity, caller-level execution and per-monitor DPI declaration."
+      },
+      {
+         "path": "./examples/ownership.exm.txt",
+         "description": "API-specific ownership, failure sentinels and matching release mechanisms."
+      }
+   ]
+}
