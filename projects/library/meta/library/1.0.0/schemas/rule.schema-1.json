@@ -20,8 +20,11 @@
          "const": 1
       },
       "latest": {
-         "type": "string",
-         "description": "Highest published version by SemVer precedence.",
+         "type": [
+            "string",
+            "null"
+         ],
+         "description": "Highest eligible stable version, or null when only beta versions exist.",
          "pattern": "^[1-9][0-9]*\\.0\\.0$"
       },
       "key": {
@@ -54,14 +57,14 @@
       },
       "versions": {
          "type": "array",
-         "description": "Published versions.",
+         "description": "Registered available stable and beta versions.",
          "items": {
             "type": "object",
             "properties": {
                "version": {
                   "type": "string",
-                  "description": "Published rule set version.",
-                  "pattern": "^[1-9][0-9]*\\.0\\.0$"
+                  "description": "Registered stable or beta rule set version.",
+                  "pattern": "^[1-9][0-9]*\\.0\\.0(?:-beta)?$"
                },
                "path": {
                   "type": "string",
@@ -97,5 +100,39 @@
       "required",
       "versions"
    ],
-   "additionalProperties": false
+   "additionalProperties": false,
+   "allOf": [
+      {
+         "if": {
+            "properties": {
+               "versions": {
+                  "contains": {
+                     "properties": {
+                        "version": {
+                           "pattern": "^[1-9][0-9]*\\.0\\.0$"
+                        }
+                     },
+                     "required": [
+                        "version"
+                     ]
+                  }
+               }
+            }
+         },
+         "then": {
+            "properties": {
+               "latest": {
+                  "type": "string"
+               }
+            }
+         },
+         "else": {
+            "properties": {
+               "latest": {
+                  "type": "null"
+               }
+            }
+         }
+      }
+   ]
 }

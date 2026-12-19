@@ -2,7 +2,7 @@
    "id": "dfea083993a6492ca2535ced42af006b",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.reports",
    "name": "LuaHub Report Rules",
    "description": "Sprint reports and factual completion reports without duplicated source statuses.",

@@ -1,0 +1,60 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "fc374eab51832c39742161af114cade2dee52570a5f6404eb1b8141834df95f6",
+   "description": "Language-independent object-oriented design rules covering responsibilities, contracts, state, substitution, dependencies, patterns, ownership, lifecycle and verification.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Object-oriented design, responsibilities, encapsulation and object contracts."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/design-decision.tmp.md",
+         "description": "Language-neutral design decision template covering constraints, alternatives and verification."
+      },
+      {
+         "path": "./templates/object-contract.tmp.md",
+         "description": "Language-neutral object or capability contract template covering state, ownership and compatibility."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/dependencies.exm.md",
+         "description": "Explicit policy dependency selection without unnecessary object infrastructure."
+      },
+      {
+         "path": "./examples/entity-selection.exm.md",
+         "description": "Selection among functions, stateful objects and substitutable capabilities."
+      },
+      {
+         "path": "./examples/lifecycle.exm.md",
+         "description": "Asynchronous refresh ownership, stale-result prevention and session shutdown."
+      },
+      {
+         "path": "./examples/ownership.exm.md",
+         "description": "Borrowed stream ownership and explicit release and persistence boundaries."
+      },
+      {
+         "path": "./examples/pattern-selection.exm.md",
+         "description": "Context-dependent pattern selection with simpler direct alternatives."
+      },
+      {
+         "path": "./examples/refactoring.exm.md",
+         "description": "Responsibility-boundary correction preserving existing observable behavior."
+      },
+      {
+         "path": "./examples/state-contract.exm.md",
+         "description": "Language-neutral reservation capacity invariants, transitions and verification cases."
+      },
+      {
+         "path": "./examples/substitution.exm.md",
+         "description": "Behavioral substitution with shared success, failure and lifecycle contracts."
+      }
+   ]
+}

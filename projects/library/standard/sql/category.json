@@ -1,0 +1,13 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "sql",
+   "description": "SQL standards.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "luahub",
+         "path": "./luahub/rule.json"
+      }
+   ]
+}

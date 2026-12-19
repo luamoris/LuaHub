@@ -2,7 +2,7 @@
    "id": "6aacb3bc54924a63a7a2a610fe3faf70",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.faq",
    "name": "LuaHub FAQ Rules",
    "description": "Factual product questions, answers, limitations and troubleshooting.",

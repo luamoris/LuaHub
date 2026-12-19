@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "82589508334b1b07ccf450df05a4255a01eae8efeef3d9048c4c97aae0166b37",
+   "hash": "63a9f8dfad2fabb7e4b699e8a061c287acb85d9561b4f1b243e17b9f921a2b26",
    "description": "Initial release of HTML document, template and fragment requirements, excluding JSX, TSX and similar source formats.",
    "date": "2026-12-15",
    "language": "en",

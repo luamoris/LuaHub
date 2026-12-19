@@ -1,0 +1,5 @@
+# Rename to ExampleConfig.cmake.in; add find_dependency calls if required.
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/ExampleTargets.cmake")
+check_required_components(Example)

@@ -151,6 +151,18 @@
       },
       {
          "type": "category",
+         "name": "postgresql",
+         "path": "./postgresql/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./postgresql/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
          "name": "powershell",
          "path": "./powershell/category.json",
          "items": [
@@ -218,6 +230,30 @@
                "type": "rule",
                "name": "luahub",
                "path": "./security/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "sql",
+         "path": "./sql/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./sql/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "testing",
+         "path": "./testing/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./testing/luahub/rule.json"
             }
          ]
       },

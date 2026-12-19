@@ -1,0 +1,18 @@
+{
+   "id": "2248df34bdda4867a28661217eb30be6",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.sql.luahub",
+   "name": "LuaHub SQL",
+   "description": "SQL query design, data contracts, transactions and safe database interaction.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

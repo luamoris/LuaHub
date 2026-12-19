@@ -9,9 +9,9 @@ language: en
 
 ## Contents
 
-- [Commands][commands]
+- [Command Interface][commands]
 
-## Commands
+## Command Interface
 
 | Invocation | Purpose | Output | Version effect |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@ Prerequisites: compatible Node.js, installed locked dependencies and required pu
 
 <!-- LINKS -->
 
-[commands]: #commands
+[commands]: #command-interface

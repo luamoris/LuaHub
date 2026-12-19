@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "d57007b9822df0734b74c6617ac83a2d8b34b6b35c3ca85dad63c5ff3f8bca6e",
+   "hash": "7c71611eee5a8134cfcc9c8471c6b68da2e4f108e8f2a0c0a1418361d89b7734",
    "description": "WinUI 3 control implementation, XAML formatting, binding, resources, lifecycle, threading and platform integration requirements.",
    "date": "2026-12-16",
    "language": "en",

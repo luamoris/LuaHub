@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "80f90f25e0a65d7873efad668dd49021fd5032b6a1643b577e63e3c6ffeec7b7",
+   "hash": "9d1941bb3ad2cd841959eff5a53046feb516b7a548f70d0409fb45383742af8d",
    "description": "Initial release of TypeScript organization, strict compiler configuration, type contracts, runtime validation and resource management requirements.",
    "date": "2026-12-15",
    "language": "en",
@@ -27,7 +27,7 @@
    "examples": [
       {
          "path": "./examples/module.exm.ts",
-         "description": "Document parsing, runtime structural validation and serialization through a typed facade."
+         "description": "Bounded JSON parsing and runtime document structure validation with an explicit upstream unique-key prerequisite."
       },
       {
          "path": "./examples/types.exm.ts",
@@ -51,7 +51,7 @@
       },
       {
          "path": "./examples/async.exm.ts",
-         "description": "Cancellable document fetch with response body cleanup on HTTP status errors."
+         "description": "Cancellable streaming fetch with byte and text limits, UTF-8 validation and a controlled unique-key producer contract."
       },
       {
          "path": "./examples/dom.exm.ts",

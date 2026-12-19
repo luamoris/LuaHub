@@ -2,7 +2,7 @@
    "id": "89abb825011d4a57b72571bf5247a91e",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.registry.regist",
    "name": "LuaHub Entity Registry Rules",
    "description": "Distributed records of modules, components, functions, packages and their relationships.",

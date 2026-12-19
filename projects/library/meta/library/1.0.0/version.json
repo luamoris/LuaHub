@@ -2,8 +2,8 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "783a1d6bfc5c09576c5ae98e3208ff714a25de0180a1e8656c833aa07220d257",
-   "description": "Initial library organization with meta, system, standard and architecture collections and metadata contracts.",
+   "hash": "91f49d89c734240d277c40b35a8d9ecad38a7586ec5b4689c64767c1999d32bb",
+   "description": "Library organization and metadata contracts, including beta scaffolds and stable version integrity requirements.",
    "date": "2026-12-16",
    "language": "en",
    "include": [
@@ -16,7 +16,7 @@
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "Library organization, existing metadata contracts and independent architecture rule collections."
+      "description": "Library organization, metadata contracts, explicit beta states, resource storage and initial development rules."
    },
    "schemas": [
       {
@@ -36,12 +36,12 @@
       },
       {
          "path": "./schemas/rule.schema-1.json",
-         "description": "Rule metadata schema.",
+         "description": "Rule passport contract with registered beta versions and conditional stable latest selection.",
          "schema": 1
       },
       {
          "path": "./schemas/version.schema-1.json",
-         "description": "Version metadata schema.",
+         "description": "Version contract allowing null hashes only for unfinished beta versions.",
          "schema": 1
       }
    ],
@@ -63,12 +63,12 @@
       },
       {
          "path": "./templates/rule.tmp-1.json",
-         "description": "Rule metadata template.",
+         "description": "Rule passport template initialized with the beta-only latest null default.",
          "schema": 1
       },
       {
          "path": "./templates/version.tmp-1.json",
-         "description": "Version metadata template.",
+         "description": "Version metadata template initialized with an unfinished beta hash null default.",
          "schema": 1
       }
    ],
@@ -90,12 +90,12 @@
       },
       {
          "path": "./examples/rule.exm-1.json",
-         "description": "Rule metadata example.",
+         "description": "Illustrative beta-only rule passport with latest null and a registered beta version.",
          "schema": 1
       },
       {
          "path": "./examples/version.exm-1.json",
-         "description": "Version metadata example.",
+         "description": "Illustrative unfinished beta metadata with hash null, not a finalized release.",
          "schema": 1
       }
    ]

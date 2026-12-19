@@ -1,0 +1,79 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "94064773846c9ece9e7136aced2960f9caa3d11e290312182f72af9a59158bb7",
+   "description": "CMake target-based configuration, presets, toolchains, dependencies, generation, installation, packaging and verification requirements.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/CMakeLists.txt",
+      "**/*.cmake"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "CMake file organization, evaluation phases, target usage requirements, configuration isolation, dependency acquisition, incremental generation, package exports, CTest and execution permissions."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/project.tmp.cmake",
+         "description": "Root CMakeLists template with an explicit minimum version and target language requirements."
+      },
+      {
+         "path": "./templates/presets.tmp.json",
+         "description": "Native CMake presets template with configure, build and test operation contracts."
+      },
+      {
+         "path": "./templates/module.tmp.cmake",
+         "description": "Reusable target configuration helper template with target existence checking."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/target.exm.cmake",
+         "description": "Library and executable targets with explicit sources and propagated usage requirements."
+      },
+      {
+         "path": "./examples/presets.exm.json",
+         "description": "Single-config preset inheritance and development and production configurations."
+      },
+      {
+         "path": "./examples/multi-config.exm.json",
+         "description": "Multi-config configure, build and test presets with explicit active configurations."
+      },
+      {
+         "path": "./examples/toolchain.exm.cmake",
+         "description": "Illustrative Linux AArch64 toolchain with an externally supplied sysroot and controlled package search."
+      },
+      {
+         "path": "./examples/dependency.exm.cmake",
+         "description": "Installed ZLIB consumption through its imported target."
+      },
+      {
+         "path": "./examples/generation.exm.cmake",
+         "description": "Build-time resource header generation with tracked inputs and an owning consumer target."
+      },
+      {
+         "path": "./examples/install.exm.cmake",
+         "description": "Target installation, export and relocatable package configuration generation."
+      },
+      {
+         "path": "./examples/package-config.exm.cmake.in",
+         "description": "Installed package configuration template loading exported targets."
+      },
+      {
+         "path": "./examples/ctest.exm.cmake",
+         "description": "CTest registration for a CMake-built test executable."
+      },
+      {
+         "path": "./examples/ctest-external.exm.cmake",
+         "description": "Standalone CTest project validating the location of an externally built test executable."
+      },
+      {
+         "path": "./examples/cpack.exm.cmake",
+         "description": "Archive packaging configuration for existing project install rules."
+      }
+   ]
+}

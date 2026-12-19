@@ -1,0 +1,18 @@
+{
+   "id": "566d33e52dfd474999f7e552a3b21cf8",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.testing.luahub",
+   "name": "LuaHub Testing",
+   "description": "Test design, verification scope, isolation and meaningful behavior checks.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

@@ -2,7 +2,7 @@
    "id": "f167c8d334414874a138e0adcae15b27",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.spec",
    "name": "LuaHub Specification Rules",
    "description": "Requirements, agreed decisions, constraints and open questions in SPEC.md.",

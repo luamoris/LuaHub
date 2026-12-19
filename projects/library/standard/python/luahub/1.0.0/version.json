@@ -1,0 +1,148 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "ba34997ba56a9c8353247ec1dea1909bd40ab1f7284bec2ed8bd1bd02bd5b040",
+   "description": "Python implementation rules for modules and scripts, native formatting, type contracts, documentation, resource ownership, concurrency, data boundaries, packaging and security.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.py",
+      "**/*.pyi",
+      "**/*.pyw"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Python language organization, type contracts and maintainable implementation."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/class.tmp.py",
+         "description": "State-owning class template with a documented initialization contract."
+      },
+      {
+         "path": "./templates/editorconfig.tmp.ini",
+         "description": "EditorConfig fragments for four-space Python source formatting."
+      },
+      {
+         "path": "./templates/module.tmp.py",
+         "description": "Cohesive import-safe module template with a documented function contract."
+      },
+      {
+         "path": "./templates/pyproject.tmp.toml",
+         "description": "Installable project metadata and build backend template."
+      },
+      {
+         "path": "./templates/script.tmp.py",
+         "description": "Import-safe command-line script template with argument and exit contracts."
+      },
+      {
+         "path": "./templates/test.tmp.py",
+         "description": "Unittest template with a documented behavior placeholder."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/async-test.exm.py",
+         "description": "Isolated asynchronous tests for ordered results and grouped task failure."
+      },
+      {
+         "path": "./examples/async.exm.py",
+         "description": "Bounded concurrent reader operations with a documented concurrency limit."
+      },
+      {
+         "path": "./examples/atomic-write.exm.py",
+         "description": "Staged text replacement with explicit trust, cleanup and durability limits."
+      },
+      {
+         "path": "./examples/class.exm.py",
+         "description": "Single-owner counter with nonnegative integer invariants."
+      },
+      {
+         "path": "./examples/cli.exm.py",
+         "description": "Title normalization CLI with separate success and diagnostic streams."
+      },
+      {
+         "path": "./examples/config.exm.py",
+         "description": "Validated worker configuration from a caller-supplied environment mapping."
+      },
+      {
+         "path": "./examples/constants.exm.py",
+         "description": "Shared document constraints with immediate purpose and unit documentation."
+      },
+      {
+         "path": "./examples/context-manager.exm.py",
+         "description": "Owned UTF-8 stream acquisition and deterministic context-managed closure."
+      },
+      {
+         "path": "./examples/decorator.exm.py",
+         "description": "Typed synchronous timing decorator preserving callable metadata."
+      },
+      {
+         "path": "./examples/editorconfig.exm.ini",
+         "description": "Python editor configuration matching four-space indentation and LF text."
+      },
+      {
+         "path": "./examples/generic.exm.py",
+         "description": "Generic transformation preserving input and output type relationships."
+      },
+      {
+         "path": "./examples/iterator.exm.py",
+         "description": "Lazy single-pass batching with a documented deferred validation contract."
+      },
+      {
+         "path": "./examples/json-validation.exm.py",
+         "description": "Bounded JSON parsing with duplicate-key rejection and a documented input length limit."
+      },
+      {
+         "path": "./examples/logging.exm.py",
+         "description": "Module-specific diagnostics without global logging configuration."
+      },
+      {
+         "path": "./examples/module.exm.py",
+         "description": "Curated public title normalization interface with explicit failure behavior."
+      },
+      {
+         "path": "./examples/native-process.exm.py",
+         "description": "Trusted interpreter probe with checked exit status and bounded waiting."
+      },
+      {
+         "path": "./examples/package-init.exm.py",
+         "description": "Minimal curated package exports using native relative imports."
+      },
+      {
+         "path": "./examples/package-main.exm.py",
+         "description": "Protected package entry point delegating to an importable CLI."
+      },
+      {
+         "path": "./examples/path.exm.py",
+         "description": "Boundary-aware resource containment under a trusted stable directory."
+      },
+      {
+         "path": "./examples/protocol.exm.py",
+         "description": "Structural label-reader dependency contract and normalization."
+      },
+      {
+         "path": "./examples/pyproject.exm.toml",
+         "description": "Illustrative installable package metadata and console entry point."
+      },
+      {
+         "path": "./examples/sql.exm.py",
+         "description": "Parameterized title lookup with caller-owned connection and cursor cleanup."
+      },
+      {
+         "path": "./examples/test.exm.py",
+         "description": "Unittest examples for title normalization and length boundaries."
+      },
+      {
+         "path": "./examples/threading.exm.py",
+         "description": "Synchronized counter with shared read and mutation locking."
+      },
+      {
+         "path": "./examples/types.exm.py",
+         "description": "Typed dictionary, nominal identifier and immutable document value contracts."
+      }
+   ]
+}

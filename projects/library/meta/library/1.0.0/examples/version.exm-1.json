@@ -1,9 +1,9 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0",
-   "hash": "070e8bda4012604fe7c5800e4347d4fb4b85225053c23076324d449901432f9f",
-   "description": "Illustrative metadata for a rule set version; hash is illustrative only.",
+   "version": "1.0.0-beta",
+   "hash": null,
+   "description": "Illustrative unfinished beta version metadata; no verified hash is claimed.",
    "date": "2026-12-07",
    "language": "en",
    "include": [

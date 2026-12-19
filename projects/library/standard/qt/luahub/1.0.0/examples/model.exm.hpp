@@ -20,6 +20,11 @@
 
 #pragma once
 
+// ########## STANDARD
+#include <limits>
+#include <stdexcept>
+
+
 // ########## EXTERNAL
 #include <QAbstractListModel>
 #include <QStringList>
@@ -55,6 +60,7 @@ public:
     * Returns the number of root rows.
     * @param parent Parent index; valid parents have no children in this list.
     * @return Number of titles at the root, or zero for a valid parent.
+    * @note append limits storage to the representable int row count.
     */
    int rowCount(const QModelIndex &parent = {}) const override
    {
@@ -106,9 +112,15 @@ public:
    /**
     * Inserts a title on the owning thread.
     * @param title Title to append; an empty value is permitted.
+    * @throws std::length_error If another row would exceed the int row limit.
     */
    void append(const QString &title)
    {
+
+      if (titles_.size() >= std::numeric_limits<int>::max())
+      {
+         throw std::length_error("Model row limit exceeded.");
+      }
 
       const int row = rowCount();
 

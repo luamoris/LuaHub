@@ -1,0 +1,11 @@
+# For an installable project only. Complete values and choose a supported backend.
+[build-system]
+requires = ["<BuildBackendDependency>"]
+build-backend = "<BuildBackendImport>"
+
+[project]
+name = "<DistributionName>"
+version = "<Version>"
+description = "<Description>"
+requires-python = ">=3.11"
+dependencies = []

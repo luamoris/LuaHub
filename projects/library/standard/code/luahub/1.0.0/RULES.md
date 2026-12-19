@@ -88,6 +88,10 @@ language: en
 
 Code MUST comply with applicable KISS, Security and language-specific standards.
 
+- File headers, dependency markers, separators, indentation and blank-line requirements in this standard MUST serve as defaults where the applicable language or format standard does not define a specialized convention.
+- Explicit specialized conventions MUST take precedence over conflicting defaults for the same formatting responsibility, including optional headers and separators.
+- Formatting exceptions MUST NOT waive requirements for correctness, security, resource ownership or meaningful contract documentation.
+
 ## File Responsibility
 
 Each source file MUST have one defined and cohesive area of responsibility.
@@ -214,7 +218,7 @@ Major semantic sections MUST be separated by a single-line separator using the f
 | Trailing Whitespace | No insignificant trailing whitespace. |
 
 - Source files MUST comply with the established format.
-- Mandatory syntactic requirements of the language or format MUST take precedence over incompatible formatting requirements.
+- Mandatory syntactic requirements and explicit conventions of the applicable language or format standard MUST take precedence over incompatible formatting defaults.
 - Formatting MUST NOT alter program behavior or significant whitespace.
 - Automatic formatters MUST preserve applicable formatting requirements.
 

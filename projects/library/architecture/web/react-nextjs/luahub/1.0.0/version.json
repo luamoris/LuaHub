@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "629d59d7b26f53dd8e22104b039aaa04a58bf9cb57ae29d32b991d51fef78b40",
+   "hash": "5b6674f0a9730893dcbe0922ba49a302ab0eb0d0177c7aae216754879ee54144",
    "description": "React Next.js App Router architecture, execution boundaries, rendering, caching and deployment contracts.",
    "date": "2026-12-16",
    "language": "en",
@@ -54,7 +54,7 @@
       },
       {
          "path": "./examples/layout.exm.tsx",
-         "description": "Root layout with document shell, global styles and shared metadata."
+         "description": "Root layout with JSX.Element return contract, compact shared metadata and global stylesheet entry."
       },
       {
          "path": "./examples/route-handler.exm.ts",
@@ -70,7 +70,7 @@
       },
       {
          "path": "./examples/COMMANDS.exm.md",
-         "description": "Illustrative package command interface and deployment constraints."
+         "description": "Illustrative public command contracts with an unambiguous command interface navigation target."
       },
       {
          "path": "./examples/SCRIPTS.exm.md",

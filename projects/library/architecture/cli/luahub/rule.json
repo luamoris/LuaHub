@@ -2,7 +2,7 @@
    "id": "3fe0566770ac48e4838ef85258804324",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "architecture.cli.luahub",
    "name": "LuaHub CLI Architecture",
    "description": "Project organization, directory responsibilities, program boundaries and resource placement for command-line applications.",

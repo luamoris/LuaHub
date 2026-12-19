@@ -2,7 +2,7 @@
    "id": "b83543aeff1b401ca76089cf92642e7e",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.structure",
    "name": "LuaHub Source Structure Rules",
    "description": "Annotated source structure and maintenance of the project structure registry.",

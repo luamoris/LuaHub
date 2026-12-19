@@ -2,7 +2,7 @@
    "id": "6c6531d614134d9b8b7c5f9c0f74f212",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "architecture.library.luahub",
    "name": "LuaHub Library Architecture",
    "description": "Project organization, directory responsibilities, program boundaries and resource placement for software libraries.",

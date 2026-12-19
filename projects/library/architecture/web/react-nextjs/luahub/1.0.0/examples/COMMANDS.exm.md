@@ -9,9 +9,9 @@ language: en
 
 ## Contents
 
-- [Commands][commands]
+- [Command Interface][commands]
 
-## Commands
+## Command Interface
 
 | Command | Purpose | Output | Version effect |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@ Prerequisites: installed locked dependencies and the project's required configur
 
 <!-- LINKS -->
 
-[commands]: #commands
+[commands]: #command-interface

@@ -1,0 +1,54 @@
+{
+   "version": 6,
+   "cmakeMinimumRequired": {
+      "major": 3,
+      "minor": 25,
+      "patch": 0
+   },
+   "configurePresets": [
+      {
+         "name": "base",
+         "hidden": true,
+         "generator": "Ninja",
+         "binaryDir": "${sourceDir}/build/${presetName}"
+      },
+      {
+         "name": "dev",
+         "inherits": "base",
+         "cacheVariables": {
+            "CMAKE_BUILD_TYPE": "Debug",
+            "BUILD_TESTING": true
+         }
+      },
+      {
+         "name": "production",
+         "inherits": "base",
+         "cacheVariables": {
+            "CMAKE_BUILD_TYPE": "Release",
+            "BUILD_TESTING": false
+         }
+      }
+   ],
+   "buildPresets": [
+      {
+         "name": "dev",
+         "configurePreset": "dev"
+      },
+      {
+         "name": "production",
+         "configurePreset": "production"
+      }
+   ],
+   "testPresets": [
+      {
+         "name": "dev",
+         "configurePreset": "dev",
+         "output": {
+            "outputOnFailure": true
+         },
+         "execution": {
+            "noTestsAction": "error"
+         }
+      }
+   ]
+}

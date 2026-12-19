@@ -2,7 +2,7 @@
    "id": "0f9192235339484999e0ddba17c2fb5c",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.registry.docs",
    "name": "LuaHub Documentation Registry Rules",
    "description": "Product document versions, source hashes and translation synchronization metadata.",

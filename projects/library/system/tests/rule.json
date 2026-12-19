@@ -2,7 +2,7 @@
    "id": "6bb9b4b9594b4e42858052dfe07249be",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.tests",
    "name": "LuaHub Test Record Rules",
    "description": "Test scenarios, execution records, evidence and separation of execution from acceptance.",

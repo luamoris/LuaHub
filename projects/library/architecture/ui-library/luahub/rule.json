@@ -2,7 +2,7 @@
    "id": "f681fd60274e47739e58f738f0a4f27e",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "architecture.ui-library.luahub",
    "name": "LuaHub UI Library Architecture",
    "description": "Project organization, directory responsibilities, program boundaries and resource placement for user interface libraries.",

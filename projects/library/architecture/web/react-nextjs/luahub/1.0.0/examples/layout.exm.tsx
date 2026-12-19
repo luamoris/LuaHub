@@ -8,7 +8,7 @@
 
    PUBLIC
 
-   RootLayout(props: RootLayoutProps): ReactElement — Renders the document shell.
+   RootLayout(props: RootLayoutProps): JSX.Element — Renders the document shell.
    metadata: Metadata — Defines shared document metadata.
 
 :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
@@ -18,7 +18,7 @@
 
 // ########## TYPES
 import type { Metadata } from "next";
-import type { ReactElement, ReactNode } from "react";
+import type { JSX, ReactNode } from "react";
 
 
 // ########## STYLES
@@ -42,10 +42,8 @@ interface RootLayoutProps {
 
 /** Shared metadata. */
 const metadata: Metadata = {
-
    title: "Example Website",
    description: "An illustrative Next.js website."
-
 };
 
 
@@ -57,7 +55,7 @@ const metadata: Metadata = {
  * @param props - Nested route presentation.
  * @returns Document shell.
  */
-const RootLayout = ({ children }: RootLayoutProps): ReactElement => {
+const RootLayout = ({ children }: RootLayoutProps): JSX.Element => {
 
    return (
 

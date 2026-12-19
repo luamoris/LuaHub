@@ -1,0 +1,100 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5f4ed7c35efa72f79897105ea5200b87af0e5c2f520e9ac02930631a6afc74bf",
+   "description": "PowerShell implementation contracts, host compatibility and separate library storage and generated script encoding requirements.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [
+      "**/*.ps1",
+      "**/*.psm1",
+      "**/*.psd1"
+   ],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "PowerShell scripts, modules, parameter contracts and error handling."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/function.tmp.ps1",
+         "description": "Advanced function template with parameter, output, example and failure documentation."
+      },
+      {
+         "path": "./templates/manifest.tmp.psd1",
+         "description": "Module manifest template with explicit compatibility and exports."
+      },
+      {
+         "path": "./templates/module.tmp.psm1",
+         "description": "Module template with documented public command and explicit exports."
+      },
+      {
+         "path": "./templates/script.tmp.ps1",
+         "description": "Script entry-point template with parameter, error and process exit contracts."
+      },
+      {
+         "path": "./templates/test.tmp.ps1",
+         "description": "Pester 5 test template for an established project test environment."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/dispatcher.exm.ps1",
+         "description": "Named read-only diagnostic operations with explicit process exit handling."
+      },
+      {
+         "path": "./examples/encoding.exm.ps1",
+         "description": "Explicit UTF-8 encoding and byte-array pipeline output."
+      },
+      {
+         "path": "./examples/job.exm.ps1",
+         "description": "Bounded background job execution with owned-job cleanup."
+      },
+      {
+         "path": "./examples/json-read.exm.ps1",
+         "description": "Trusted UTF-8 JSON reading with semantic property validation."
+      },
+      {
+         "path": "./examples/launcher.exm.bat",
+         "description": "Windows batch launcher preserving the diagnostic script exit code."
+      },
+      {
+         "path": "./examples/manifest.exm.psd1",
+         "description": "Module manifest matching the ProjectLabel module exports."
+      },
+      {
+         "path": "./examples/module.exm.psm1",
+         "description": "Documented read-only module command with explicit exports."
+      },
+      {
+         "path": "./examples/native.exm.ps1",
+         "description": "Trusted native executable invocation with immediate exit-code capture."
+      },
+      {
+         "path": "./examples/parameters.exm.ps1",
+         "description": "Exclusive parameter sets and structured identifier output."
+      },
+      {
+         "path": "./examples/pipeline.exm.ps1",
+         "description": "Pipeline file input with structured metadata output."
+      },
+      {
+         "path": "./examples/preference-test.exm.ps1",
+         "description": "Pester 5 examples for mutation, preview and invalid parameter behavior."
+      },
+      {
+         "path": "./examples/resource.exm.ps1",
+         "description": "SHA-256 file digest with nested disposable resource ownership."
+      },
+      {
+         "path": "./examples/should-process.exm.ps1",
+         "description": "ShouldProcess guarding caller-owned dictionary mutation."
+      },
+      {
+         "path": "./examples/splatting.exm.ps1",
+         "description": "Named splatting with literal-path UTF-8 file reading."
+      }
+   ]
+}

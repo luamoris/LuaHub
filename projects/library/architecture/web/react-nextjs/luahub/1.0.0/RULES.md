@@ -235,7 +235,6 @@ The `assets/` directory MUST contain internal static resources and stylesheets.
 - Global styles MUST remain separate from individual component styles.
 - Identical resources MUST NOT be duplicated between directories without an established need.
 
-
 - Global CSS MUST use one authoritative entry stylesheet, such as `assets/styles/_style.css`, imported by the root layout.
 - Local CSS MUST be scoped by established class naming, regardless of stylesheet import location.
 - Global style imports MUST NOT be treated as isolated component styles.

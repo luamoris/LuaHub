@@ -1,0 +1,108 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "482dce313229a2b4dfa2d2b2fcf9fbef36e554c1a198ebe904cc9fb6ba5c6f11",
+   "description": "General SQL rules for relational modeling, integrity, statements, transactions, concurrency, indexes, migrations, security and database verification with explicit dialect boundaries.",
+   "date": "2026-12-19",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "SQL query design, data contracts, transactions and safe database interaction."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/migration.tmp.md",
+         "description": "Migration planning worksheet covering starting state, compatibility, recovery and verification."
+      },
+      {
+         "path": "./templates/query-review.tmp.md",
+         "description": "Query or mutation review worksheet covering contracts, correctness and execution context."
+      },
+      {
+         "path": "./templates/relational-model.tmp.md",
+         "description": "Relational model worksheet for grain, identity, ownership and integrity constraints."
+      },
+      {
+         "path": "./templates/select.tmp.sql",
+         "description": "SQL query template with explicit projection, bound filtering and required ordering."
+      },
+      {
+         "path": "./templates/table.tmp.sql",
+         "description": "SQL table template with explicit identity, required attributes and primary key."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/aggregation.exm.sql",
+         "description": "Active reservation counts and quantities with unmatched events preserved."
+      },
+      {
+         "path": "./examples/concurrency.exm.md",
+         "description": "Cross-row capacity invariant with explicit locking, visibility and retry requirements."
+      },
+      {
+         "path": "./examples/cte.exm.sql",
+         "description": "Pre-aggregated active reservations used to calculate remaining event capacity."
+      },
+      {
+         "path": "./examples/existence.exm.sql",
+         "description": "Customers without active reservations using a correlated NOT EXISTS predicate."
+      },
+      {
+         "path": "./examples/index-design.exm.md",
+         "description": "Workload-driven index evaluation without imposing engine-specific index DDL."
+      },
+      {
+         "path": "./examples/migration.exm.md",
+         "description": "Staged required-reference evolution across existing data and mixed client versions."
+      },
+      {
+         "path": "./examples/normalization.exm.md",
+         "description": "Authoritative current facts distinguished from intentional historical snapshots."
+      },
+      {
+         "path": "./examples/pagination.exm.sql",
+         "description": "Deterministic keyset pagination with a stable date and identifier ordering."
+      },
+      {
+         "path": "./examples/parameterization.exm.md",
+         "description": "Bound runtime values, controlled query structure and independent authorization."
+      },
+      {
+         "path": "./examples/relationships.exm.md",
+         "description": "Reservation model grain, keys, mandatory references and cross-row integrity limits."
+      },
+      {
+         "path": "./examples/schema.exm.sql",
+         "description": "Isolated reservation schema with explicit keys, references and row-local constraints."
+      },
+      {
+         "path": "./examples/seed.exm.sql",
+         "description": "Synthetic reservation fixtures with explicit identifiers and execution prerequisites."
+      },
+      {
+         "path": "./examples/select.exm.sql",
+         "description": "Explicit active reservation projection with qualified joins and final ordering."
+      },
+      {
+         "path": "./examples/transaction.exm.sql",
+         "description": "Illustrative quantity transfer with documented executor checks and coordination prerequisites."
+      },
+      {
+         "path": "./examples/verification.exm.md",
+         "description": "Prepared schema, query, rollback, migration and concurrent-invariant scenarios."
+      },
+      {
+         "path": "./examples/view.exm.sql",
+         "description": "Explicit active reservation view and a separately ordered consumer query."
+      },
+      {
+         "path": "./examples/window.exm.sql",
+         "description": "Ordered per-event running quantity with an explicit row frame."
+      }
+   ]
+}

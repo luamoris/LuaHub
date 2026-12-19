@@ -47,11 +47,9 @@ language: en
 
 ## Limitations
 
-KISS governs solution complexity rather than defining
-the structure of its implementation.
+KISS governs solution complexity rather than defining the structure of its implementation.
 
-KISS is the minimization of complexity, not the number
-of lines, files or components.
+KISS is the minimization of complexity, not the number of lines, files or components.
 
 The application of KISS principles MUST NOT:
 
@@ -64,11 +62,9 @@ The application of KISS principles MUST NOT:
 - remove necessary tests;
 - remove necessary documentation.
 
-All applicable requirements and standards MUST be
-followed when applying KISS.
+All applicable requirements and standards MUST be followed when applying KISS.
 
-Simplification MUST NOT be used to justify violations
-of other requirements.
+Simplification MUST NOT be used to justify violations of other requirements.
 
 ## Decision-Making Procedure
 
@@ -81,8 +77,7 @@ Prerequisite: the task and its requirements are defined.
 5. Verify compliance with [Limitations][limitations].
 6. Verify compliance with [Validation Criteria][validation].
 
-Result: the simplest solution that satisfies all
-applicable requirements.
+Result: the simplest solution that satisfies all applicable requirements.
 
 ## Validation Criteria
 

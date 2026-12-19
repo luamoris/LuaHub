@@ -147,7 +147,7 @@ Templates MUST be completed according to actual document contracts. Illustrative
 |     5 | Required trailing document-level nodes when prescribed.   |
 
 - Complete authored XML documents MUST contain exactly one document element.
-- Authored standalone documents MUST begin with an XML declaration unless their consumer contract requires its omission.
+- Authored standalone documents MUST begin with an XML declaration unless the applicable specialized format or consumer contract explicitly permits or requires its omission.
 - The default declaration MUST be `<?xml version="1.0" encoding="UTF-8"?>`.
 - When present, the XML declaration MUST precede comments, whitespace and other markup, excluding a permitted encoding signature.
 - The encoding declaration MUST correspond to the actual byte encoding.

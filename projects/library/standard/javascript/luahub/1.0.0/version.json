@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "01618ab1afb028554abdb11cf214b3982d556846c3361193ce559b899c8ce8a4",
+   "hash": "53fbf1db3b99d94fc9b874ebf018beaa4e23719a973c23d5dd95605d43c50308",
    "description": "Initial release of JavaScript organization, formatting, JSDoc contracts, modules, asynchronous operations and resource lifecycle requirements.",
    "date": "2026-12-15",
    "language": "en",
@@ -27,7 +27,7 @@
    "examples": [
       {
          "path": "./examples/module.exm.js",
-         "description": "Document parsing and serialization with shared contracts and runtime validation."
+         "description": "Bounded JSON parsing and document structure validation with an explicit upstream unique-key prerequisite."
       },
       {
          "path": "./examples/constants.exm.js",
@@ -43,7 +43,7 @@
       },
       {
          "path": "./examples/async.exm.js",
-         "description": "Cancellable document fetch with response status checking and document validation."
+         "description": "Cancellable streaming fetch with byte and text limits, UTF-8 validation and a controlled unique-key producer contract."
       },
       {
          "path": "./examples/dom.exm.js",

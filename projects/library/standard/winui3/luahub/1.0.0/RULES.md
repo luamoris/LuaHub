@@ -212,6 +212,7 @@ language: en
 ```text
 :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
 ```
+
 - Framework-generated and third-party markup MUST NOT be reformatted solely for compliance.
 - Significant text whitespace and markup extension syntax MUST be preserved.
 - Namespaces MUST correspond to actual type resolution requirements; unused namespaces MUST NOT be retained without justification.

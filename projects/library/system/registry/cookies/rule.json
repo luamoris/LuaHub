@@ -2,7 +2,7 @@
    "id": "28f05866c083454aa6bb4e8890433e6e",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.registry.cookies",
    "name": "LuaHub Browser Storage Registry Rules",
    "description": "Cookies, local storage, session storage and related browser storage technologies.",

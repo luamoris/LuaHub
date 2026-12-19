@@ -2,7 +2,7 @@
    "id": "427c395626e64385b5673f4ade004586",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.tasks",
    "name": "LuaHub Task Rules",
    "description": "Sprints, tasks, acceptance criteria, statuses and links to implementation and checks.",

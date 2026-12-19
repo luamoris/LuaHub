@@ -1,0 +1,128 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "508f2cf3b728a0a2853c0ceb363beb7d0f7db7fc1788ec21ee72de52364a668b",
+   "description": "PostgreSQL-specific rules for native types, constraints, MVCC, privileges, RLS, routines, indexes, migrations, maintenance, recovery, replication and version-aware verification.",
+   "date": "2026-12-19",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "PostgreSQL-specific database design, queries, migrations and operational contracts."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/deployment.tmp.md",
+         "description": "Deployment worksheet covering target versions, ownership, access, configuration and verification."
+      },
+      {
+         "path": "./templates/function.tmp.sql",
+         "description": "SQL-language invoker function template with explicit argument and result contracts."
+      },
+      {
+         "path": "./templates/migration.tmp.md",
+         "description": "Migration worksheet for transactional phases, locks, recovery and verification."
+      },
+      {
+         "path": "./templates/performance-investigation.tmp.md",
+         "description": "Performance investigation worksheet separating observed evidence and hypotheses."
+      },
+      {
+         "path": "./templates/recovery.tmp.md",
+         "description": "Recovery worksheet covering objectives, artifacts, authorization and cutover checks."
+      },
+      {
+         "path": "./templates/table.tmp.sql",
+         "description": "PostgreSQL table template with generated identity and required domain attributes."
+      },
+      {
+         "path": "./templates/upgrade.tmp.md",
+         "description": "Upgrade worksheet covering compatibility, recovery boundaries, cutover and retention."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/backup-recovery.exm.md",
+         "description": "Backup selection and isolated recovery assessment against actual recovery objectives."
+      },
+      {
+         "path": "./examples/concurrent-index.exm.sql",
+         "description": "Nontransactional concurrent index build with catalog validity inspection."
+      },
+      {
+         "path": "./examples/diagnostics.exm.sql",
+         "description": "Read-only session blocking and maintenance diagnostics without exposing query text."
+      },
+      {
+         "path": "./examples/exclusion.exm.sql",
+         "description": "Single-resource booking overlap exclusion using built-in range GiST support."
+      },
+      {
+         "path": "./examples/isolation.exm.md",
+         "description": "Capacity invariant protection with explicit snapshot, lock and transaction retry requirements."
+      },
+      {
+         "path": "./examples/jsonb.exm.sql",
+         "description": "JSONB containment lookup and a workload-dependent path-operator-class GIN index."
+      },
+      {
+         "path": "./examples/migration-constraint.exm.sql",
+         "description": "Staged check-constraint introduction and validation for existing rows."
+      },
+      {
+         "path": "./examples/operational-safety.exm.md",
+         "description": "WAL growth investigation preserving recovery history and live server files."
+      },
+      {
+         "path": "./examples/partial-index.exm.sql",
+         "description": "Pending-job partial index candidate with non-ANALYZE plan inspection."
+      },
+      {
+         "path": "./examples/partitioning.exm.sql",
+         "description": "Monthly range partitioning with explicit composite identity and bounds."
+      },
+      {
+         "path": "./examples/pool-context.exm.md",
+         "description": "Transaction pooling and trusted request context with isolated session state."
+      },
+      {
+         "path": "./examples/queue-claim.exm.sql",
+         "description": "Atomic job selection and leasing with documented recovery and fencing limits."
+      },
+      {
+         "path": "./examples/rls.exm.sql",
+         "description": "Role-specific row visibility with separate ownership and ordinary reader privileges."
+      },
+      {
+         "path": "./examples/role-design.exm.md",
+         "description": "Ownership, migration, runtime and reporting role responsibilities."
+      },
+      {
+         "path": "./examples/routine.exm.sql",
+         "description": "Immutable strict numeric SQL function with invoker privileges."
+      },
+      {
+         "path": "./examples/schema.exm.sql",
+         "description": "Isolated identity and JSONB schema with PostgreSQL 15+ null-aware uniqueness."
+      },
+      {
+         "path": "./examples/security-definer.exm.md",
+         "description": "Elevated-routine review covering authorization, search path, grants and RLS."
+      },
+      {
+         "path": "./examples/temporal.exm.sql",
+         "description": "Explicit instant, local timestamp and time-zone conversion semantics."
+      },
+      {
+         "path": "./examples/trigger.exm.sql",
+         "description": "Invoker trigger setting a statement-time update timestamp."
+      },
+      {
+         "path": "./examples/upsert.exm.sql",
+         "description": "Email-conflict update preserving existing identity and exposing affected values."
+      }
+   ]
+}

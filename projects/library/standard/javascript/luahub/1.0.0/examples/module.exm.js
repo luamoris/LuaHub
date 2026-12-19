@@ -9,7 +9,7 @@
    PUBLIC:
 
    - parse(content: string): DocumentData
-     Parses and validates a document.
+     Parses JSON and validates the document structure.
 
    - serialize(document: DocumentData): string
      Serializes a validated document.
@@ -53,9 +53,9 @@ const isDocument = (value) => {
 
 
 /**
- * Parses and validates a document.
- * @param {string} content - JSON text.
- * @returns {DocumentData} Validated document.
+ * Parses JSON and validates the document structure.
+ * @param {string} content - JSON text whose producer or input boundary rejects duplicate keys.
+ * @returns {DocumentData} Document with validated field structure.
  * @throws {RangeError} If the text exceeds the document length limit.
  * @throws {SyntaxError} If the JSON is invalid.
  * @throws {TypeError} If the document structure is invalid.
@@ -81,7 +81,7 @@ const parse = (content) => {
 /**
  * Serializes a validated document.
  * @param {DocumentData} document - Document to serialize.
- * @returns {string} JSON text.
+ * @returns {string} JSON text whose producer or input boundary rejects duplicate keys.
  * @throws {TypeError} If the document structure is invalid or serialization fails.
  * @throws {RangeError} If the serialized text exceeds the length limit.
  */

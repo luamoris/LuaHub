@@ -8,7 +8,7 @@
 
    PUBLIC
 
-   HomePage(): ReactElement — Renders the home route.
+   HomePage(): JSX.Element — Renders the home route.
 
 :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
 
@@ -16,7 +16,7 @@
 
 
 // ########## TYPES
-import type { ReactElement } from "react";
+import type { JSX } from "react";
 
 
 // ########## COMPONENTS
@@ -30,7 +30,7 @@ import { HomeView } from "@/views/home/HomeView";
  * Renders the home route.
  * @returns Home page presentation.
  */
-const HomePage = (): ReactElement => {
+const HomePage = (): JSX.Element => {
 
    return <HomeView/>;
 

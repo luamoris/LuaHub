@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "756e985eeae539dd0e229dd76b8e1cc994f705be5e65d2a432ff536dc3096088",
+   "hash": "67c1fc704f4138f28897febca4f5c295db1e20effc2d4a171cb657a6ffb6cf39",
    "description": "Qt implementation requirements for Widgets, Quick, object ownership, properties, models, threading, resources and deployment compatibility.",
    "date": "2026-12-16",
    "language": "en",
@@ -46,7 +46,7 @@
       },
       {
          "path": "./examples/model.exm.hpp",
-         "description": "List model with checked indexes, stable roles and insertion notifications."
+         "description": "List model with checked indexes, explicit roles and a guarded int-compatible row count."
       },
       {
          "path": "./examples/delegate.exm.qml",

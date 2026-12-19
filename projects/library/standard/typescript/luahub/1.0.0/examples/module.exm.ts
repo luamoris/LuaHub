@@ -64,9 +64,9 @@ const isDocument = (value: unknown): value is DocumentData => {
 
 
 /**
- * Parses and validates a JSON document.
- * @param content - JSON text.
- * @returns Validated document.
+ * Parses JSON and validates the document structure.
+ * @param content - JSON text whose producer or input boundary rejects duplicate keys.
+ * @returns Document with validated field structure.
  * @throws {RangeError} If the input exceeds the configured limit.
  * @throws {SyntaxError} If the JSON is invalid.
  * @throws {TypeError} If the document structure is invalid.

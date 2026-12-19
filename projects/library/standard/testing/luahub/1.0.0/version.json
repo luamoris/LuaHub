@@ -1,0 +1,92 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "33fec65d881c63ad0227760a4052ab0ca73c4def3ab4f9881b12e171c6e10802",
+   "description": "Language-independent testing rules covering risk-based scope, case design, assertions, fixtures, test doubles, isolation, execution authorization, coverage and truthful verification evidence.",
+   "date": "2026-12-19",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Test design, verification scope, isolation and meaningful behavior checks."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/defect-investigation.tmp.md",
+         "description": "Optional failure investigation worksheet distinguishing observations, causes and required evidence."
+      },
+      {
+         "path": "./templates/manual-scenario.tmp.md",
+         "description": "Manual verification scenario template with preconditions, observations and cleanup."
+      },
+      {
+         "path": "./templates/test-case.tmp.md",
+         "description": "Test case template linking the test basis, scenario, expected effects and isolation."
+      },
+      {
+         "path": "./templates/verification-scope.tmp.md",
+         "description": "Verification planning worksheet covering risks, environment, authorization and completion criteria."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/assertions.exm.md",
+         "description": "Reservation assertions derived from state and success-notification guarantees."
+      },
+      {
+         "path": "./examples/async.exm.md",
+         "description": "Controlled out-of-order refresh completion with bounded synchronization."
+      },
+      {
+         "path": "./examples/boundary-values.exm.md",
+         "description": "Equivalence partitions and boundary cases for a constrained page-size request."
+      },
+      {
+         "path": "./examples/coverage.exm.md",
+         "description": "Prepared requirement mapping distinguished from observed behavioral and code coverage."
+      },
+      {
+         "path": "./examples/decision-table.exm.md",
+         "description": "Access decision combinations with explicit denied and permitted mutation effects."
+      },
+      {
+         "path": "./examples/fixtures.exm.md",
+         "description": "Independent temporary profile fixtures and ownership-safe cleanup."
+      },
+      {
+         "path": "./examples/flakiness.exm.md",
+         "description": "Investigation of timing-dependent failures without hiding unfavorable attempts."
+      },
+      {
+         "path": "./examples/performance.exm.md",
+         "description": "Comparable performance measurement plan with explicit conditions and evidence limits."
+      },
+      {
+         "path": "./examples/regression.exm.md",
+         "description": "Prepared confirmation and regression cases with truthful execution status."
+      },
+      {
+         "path": "./examples/result-classification.exm.md",
+         "description": "Hypothetical observations classified by their actual result semantics."
+      },
+      {
+         "path": "./examples/state-transitions.exm.md",
+         "description": "Valid and rejected lifecycle transitions using independent starting fixtures."
+      },
+      {
+         "path": "./examples/test-double.exm.md",
+         "description": "Controlled storage failure behavior distinguished from real storage integration."
+      },
+      {
+         "path": "./examples/test-levels.exm.md",
+         "description": "Verification responsibilities distributed across appropriate test scopes."
+      },
+      {
+         "path": "./examples/ui-verification.exm.md",
+         "description": "Installed user-interface verification through the actual supported input route."
+      }
+   ]
+}

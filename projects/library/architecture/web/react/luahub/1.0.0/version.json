@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "982b15975c919961e849066b0dd2998b03578c6cc1e3947d2874510664c00fae",
+   "hash": "6ba771f468ca9e5c2b1fb0949df4442fc0b93960f70fdd209a0caa930025f827",
    "description": "React browser application architecture, source responsibilities, routing, public configuration and static deployment contracts.",
    "date": "2026-12-16",
    "language": "en",
@@ -66,7 +66,7 @@
       },
       {
          "path": "./examples/COMMANDS.exm.md",
-         "description": "Illustrative development, build, preview and content validation commands."
+         "description": "Illustrative public command contracts with an unambiguous command interface navigation target."
       },
       {
          "path": "./examples/SCRIPTS.exm.md",

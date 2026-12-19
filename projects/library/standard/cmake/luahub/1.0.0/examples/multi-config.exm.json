@@ -1,0 +1,32 @@
+{
+   "version": 6,
+   "configurePresets": [
+      {
+         "name": "multi",
+         "generator": "Ninja Multi-Config",
+         "binaryDir": "${sourceDir}/build/multi"
+      }
+   ],
+   "buildPresets": [
+      {
+         "name": "multi-debug",
+         "configurePreset": "multi",
+         "configuration": "Debug"
+      },
+      {
+         "name": "multi-release",
+         "configurePreset": "multi",
+         "configuration": "Release"
+      }
+   ],
+   "testPresets": [
+      {
+         "name": "multi-debug",
+         "configurePreset": "multi",
+         "configuration": "Debug",
+         "execution": {
+            "noTestsAction": "error"
+         }
+      }
+   ]
+}

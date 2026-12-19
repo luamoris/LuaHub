@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "5bbaf971d52aeb15cd522923f466dff171a0539a60f9d15131575dad0fab2b59",
+   "hash": "ad643ed0676bf002830c056287ceda57400af09b0c54ab69904ab3f2a22ed25e",
    "description": "XML document organization, formatting, namespaces, data contracts, schema validation and secure processing requirements.",
    "date": "2026-12-16",
    "language": "en",
@@ -12,7 +12,7 @@
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "XML syntax, authored formatting, namespace identity, escaping, whitespace, schema contracts, parsing, serialization, security and compatibility requirements."
+      "description": "XML document organization, formatting, namespaces, validation and specialized declaration contracts."
    },
    "schemas": [],
    "templates": [

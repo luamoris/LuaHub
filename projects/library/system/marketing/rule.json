@@ -2,7 +2,7 @@
    "id": "821f38e83b764451966ad5eb50875e61",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.marketing",
    "name": "LuaHub Marketing Rules",
    "description": "Marketing strategy, tasks, supporting materials and independent progress tracking.",

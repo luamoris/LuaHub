@@ -1,0 +1,18 @@
+{
+   "id": "a776d95774e64906b7f1e2f27921b5eb",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.postgresql.luahub",
+   "name": "LuaHub PostgreSQL",
+   "description": "PostgreSQL-specific database design, queries, migrations and operational contracts.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

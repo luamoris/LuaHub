@@ -1,0 +1,14 @@
+# Illustrative installable package metadata; adapt package discovery and versions.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "example-title-tool"
+version = "1.0.0"
+description = "Illustrative Python title normalization tool"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+example-title = "title_tool.cli:main"

@@ -2,7 +2,7 @@
    "id": "1ede79ad6e0d40099b66e60d41894d7f",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.views",
    "name": "LuaHub View Rules",
    "description": "Self-contained interactive views, embedding metadata and execution isolation.",

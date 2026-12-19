@@ -8,7 +8,7 @@
 
    PUBLIC
 
-   HomeView(): ReactElement — Renders the home view.
+   HomeView(): JSX.Element — Renders the home view.
 
 :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
 
@@ -16,7 +16,7 @@
 
 
 // ########## TYPES
-import type { ReactElement } from "react";
+import type { JSX } from "react";
 
 
 // ########## COMPONENTS
@@ -34,7 +34,7 @@ import "./HomeViewStyle.css";
  * Renders the home view.
  * @returns Home page presentation.
  */
-const HomeView = (): ReactElement => {
+const HomeView = (): JSX.Element => {
 
    return (
 

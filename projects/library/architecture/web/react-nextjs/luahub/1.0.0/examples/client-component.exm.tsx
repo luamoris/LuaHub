@@ -8,7 +8,7 @@
 
    PUBLIC
 
-   HomeCounter(): ReactElement — Renders a counter.
+   HomeCounter(): JSX.Element — Renders a counter.
 
 :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::::::
 
@@ -22,7 +22,7 @@ import { useState } from "react";
 
 
 // ########## TYPES
-import type { ReactElement } from "react";
+import type { JSX } from "react";
 
 
 /* ::::::: :::::::::: :::::::::: :::::::::: :::::::::: :::::::::: ::::::: */
@@ -32,7 +32,7 @@ import type { ReactElement } from "react";
  * Renders a local interactive counter.
  * @returns Counter control.
  */
-const HomeCounter = (): ReactElement => {
+const HomeCounter = (): JSX.Element => {
 
    const [count, setCount] = useState(0);
 

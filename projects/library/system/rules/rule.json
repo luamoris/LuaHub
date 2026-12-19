@@ -2,7 +2,7 @@
    "id": "72aa3eb6fbe14541bdc5a6e00eca3f41",
    "type": "rule",
    "schema": 1,
-   "latest": "1.0.0-beta",
+   "latest": null,
    "key": "system.rules",
    "name": "LuaHub Rule Authoring Rules",
    "description": "Rule authoring, requirement identifiers, metadata, scope, inheritance and overrides.",

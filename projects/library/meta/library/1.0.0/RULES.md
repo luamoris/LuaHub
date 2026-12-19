@@ -162,19 +162,19 @@ File: `rule.json`. Independent rule set metadata.
 
 #### rule.json Fields
 
-| Field       | Type    | Required | Description                                 |
-| ----------- | ------- | -------- | ------------------------------------------- |
-| id          | string  | Yes      | Persistent rule set identifier.             |
-| type        | string  | Yes      | Fixed metadata type `rule`.                 |
-| schema      | integer | Yes      | Metadata schema number.                     |
-| latest      | string  | Yes      | Latest published version.                   |
-| key         | string  | Yes      | Unique human-readable key.                  |
-| name        | string  | Yes      | Display name.                               |
-| description | string  | Yes      | Brief rule set description.                 |
-| author      | string  | Yes      | Rule set author.                            |
-| protected   | boolean | Yes      | Rule set protection.                        |
-| required    | boolean | Yes      | Mandatory status in the applicable context. |
-| versions    | array   | Yes      | Published versions.                         |
+| Field       | Type           | Required | Description                                                  |
+| ----------- | -------------- | -------- | ------------------------------------------------------------ |
+| id          | string         | Yes      | Persistent rule set identifier.                              |
+| type        | string         | Yes      | Fixed metadata type `rule`.                                  |
+| schema      | integer        | Yes      | Metadata schema number.                                      |
+| latest      | string or null | Yes      | Highest eligible stable version, or null for beta-only sets. |
+| key         | string         | Yes      | Unique human-readable key.                                   |
+| name        | string         | Yes      | Display name.                                                |
+| description | string         | Yes      | Brief rule set description.                                  |
+| author      | string         | Yes      | Rule set author.                                             |
+| protected   | boolean        | Yes      | Rule set protection.                                         |
+| required    | boolean        | Yes      | Mandatory status in the applicable context.                  |
+| versions    | array          | Yes      | Registered stable and beta versions.                         |
 
 #### versions[]
 
@@ -187,7 +187,10 @@ File: `rule.json`. Independent rule set metadata.
 - Protection and mandatory status MUST comply with [Protection and Requirements][protection].
 - Versions MUST comply with [Versioning][versioning].
 - Version numbers in `versions` MUST be unique.
-- `latest` MUST identify an existing published version.
+- `versions` MUST register existing available stable and beta versions with their exact metadata paths.
+- `latest` MUST identify the highest eligible registered stable version according to [Versioning][versioning], or contain null when the set has only beta versions.
+- Beta versions MUST NOT be selected through `latest`; explicit beta selection MUST use its registered version number.
+- Schema validation MUST enforce the stable-versus-beta nullability rules; semantic validation MUST also verify that `latest` identifies the highest eligible registered stable version.
 
 ### Version
 
@@ -201,21 +204,21 @@ File: `version.json`. Version metadata and resource registry.
 
 #### version.json Fields
 
-| Field       | Type    | Required | Description                                 |
-| ----------- | ------- | -------- | ------------------------------------------- |
-| type        | string  | Yes      | Fixed metadata type `version`.              |
-| schema      | integer | Yes      | Metadata schema number.                     |
-| version     | string  | Yes      | Rule set version.                           |
-| hash        | string  | Yes      | Version content hash.                       |
-| description | string  | Yes      | Brief revision description.                 |
-| date        | string  | Yes      | Release date.                               |
-| language    | string  | Yes      | Rule language.                              |
-| include     | array   | Yes      | Glob patterns identifying applicable files. |
-| exclude     | array   | Yes      | Glob patterns identifying excluded files.   |
-| rules       | object  | Yes      | Main rules document.                        |
-| schemas     | array   | Yes      | Registered schemas.                         |
-| templates   | array   | Yes      | Registered templates.                       |
-| examples    | array   | Yes      | Registered examples.                        |
+| Field       | Type           | Required | Description                                          |
+| ----------- | -------------- | -------- | ---------------------------------------------------- |
+| type        | string         | Yes      | Fixed metadata type `version`.                       |
+| schema      | integer        | Yes      | Metadata schema number.                              |
+| version     | string         | Yes      | Rule set version.                                    |
+| hash        | string or null | Yes      | Version content hash; null only for unfinished beta. |
+| description | string         | Yes      | Brief revision description.                          |
+| date        | string         | Yes      | Edition date.                                        |
+| language    | string         | Yes      | Rule language.                                       |
+| include     | array          | Yes      | Glob patterns identifying applicable files.          |
+| exclude     | array          | Yes      | Glob patterns identifying excluded files.            |
+| rules       | object         | Yes      | Main rules document.                                 |
+| schemas     | array          | Yes      | Registered schemas.                                  |
+| templates   | array          | Yes      | Registered templates.                                |
+| examples    | array          | Yes      | Registered examples.                                 |
 
 #### include[] and exclude[]
 
@@ -248,8 +251,10 @@ File: `version.json`. Version metadata and resource registry.
 
 `schema` is present for resources associated with a JSON Schema and absent for other resources.
 
-- The version MUST match its directory name. Published versions MUST also match their registration in `rule.json`.
-- The hash MUST be calculated according to [SHA-256][sha-256].
+- The version MUST match its directory name and, when registered, its entry in `rule.json`.
+- A non-null hash MUST be calculated according to [SHA-256][sha-256].
+- An unfinished beta version MUST use null when its hash has not been finalized. A null hash MUST NOT be reported as verified integrity.
+- Stable versions MUST contain a valid non-null hash. Finalized beta versions MUST contain a valid hash when integrity verification is claimed.
 - The date MUST use `YYYY-MM-DD`.
 - The language MUST match the `RULES.md` metadata.
 - Paths MUST comply with [Relative Paths][paths].
@@ -411,7 +416,8 @@ The initial `architecture` collection MUST use the following categories.
 ### Rule Sets
 
 - Each rule set MUST contain `rule.json`.
-- Each completed rule set MUST contain at least one published version.
+- Each completed rule set MUST contain at least one published version, except for prepared stable sets during [Initial Library Development][initial-library-development].
+- An unfinished beta scaffold MUST NOT be presented as a completed or published rule set. An empty `RULES.md` MUST be permitted only for an unfinished beta scaffold. A scaffold with an empty rules document MUST retain a null hash; completed document checks MUST remain required before finalization.
 - Each rule set MUST have a defined responsibility and comply with [Identifiers][identifiers].
 - Rule sets MUST be versioned independently.
 - Rule sets MUST NOT contain nested rule sets or duplicate the responsibility of other sets.
@@ -538,7 +544,8 @@ The remaining sections depend on the rule set content.
 
 - JSON documents MUST comply with their registered schemas, except unfinished templates as defined in [Templates][templates].
 - JSON documents MUST use UTF-8 without BOM, LF line endings and three-space indentation.
-- Keys MUST use camelCase and follow the field order of the applicable template.
+- LuaHub-defined metadata keys MUST use camelCase and follow the field order of the applicable template.
+- JSON Schema keywords, externally defined property names and dynamic keys MUST retain the spelling required by their authoritative contracts; general metadata naming conventions MUST NOT rename them.
 - Fixed values and required fields MUST comply with the schema.
 - Text metadata MUST use English.
 - Empty arrays MUST be retained where the schema permits them and no items are present.
@@ -567,6 +574,7 @@ The remaining sections depend on the rule set content.
 - Templates MUST be stored in `templates/`.
 - Each JSON contract MUST have a corresponding template containing its defined fields.
 - Fixed values and agreed defaults MUST be populated; variable string fields MUST use empty strings.
+- Nullable draft-state fields MUST use the null default defined by their contracts; new rule and version templates MUST initialize `latest` and `hash` to null respectively.
 - Objects MUST contain their defined structure.
 - Each array MUST contain at least one illustrative item with the applicable fields.
 - Arrays supporting multiple item types MUST illustrate each type.
@@ -581,6 +589,7 @@ The remaining sections depend on the rule set content.
 - Each JSON contract MUST have a corresponding example.
 - Examples MUST contain populated illustrative values and comply with their associated schema.
 - Examples MUST demonstrate the expected structure, nested elements and supported item types where applicable.
+- Rule and version examples illustrating unfinished beta states MUST use matching beta version references, a null `latest` and a null `hash`. Stable operational META metadata MUST demonstrate the corresponding non-null state.
 - Examples MUST use valid identifier, version and path formats.
 - Examples MUST NOT contain incomplete required fields or confidential data.
 - Illustrative hashes MUST NOT be presented as verified hashes of actual published versions.
@@ -685,6 +694,7 @@ The three versioning levels are independent.
 - Publication MUST require an explicit release decision.
 - Before publication, authorized changes MUST update the existing initial edition and recalculate affected version hashes.
 - New rule set or schema numbers MUST NOT be introduced solely for changes made during initial unpublished development.
+- A prepared stable initial version MUST be eligible for `latest` before the first library release; selection MUST NOT constitute publication.
 
 ### Library Version
 
@@ -702,7 +712,8 @@ The three versioning levels are independent.
 - The version directory name MUST match the complete version number, including the `-beta` suffix during development.
 - Publication MUST remove the `-beta` suffix from the version number and rename the existing directory accordingly, for example from `1.0.0-beta/` to `1.0.0/`.
 - Each published version MUST be registered in `rule.json` and contain a valid hash according to [SHA-256][sha-256].
-- `latest` MUST identify the highest published version by SemVer precedence.
+- `latest` MUST identify the highest registered published stable version by SemVer precedence, including prepared stable initial versions only under [Initial Library Development][initial-library-development].
+- A beta-only set MUST use `latest: null` and MUST retain its registered beta versions; a fabricated stable version MUST NOT be created to populate `latest`.
 - Previous published versions MUST be retained and MUST NOT be modified.
 
 ### Schema Version
@@ -744,7 +755,8 @@ The hash identifies the content of a specific rule set version.
 ### Data Representation
 
 - Hash input paths MUST be relative to the version directory, use `/` and omit the leading `./`.
-- Text resources MUST use UTF-8 without BOM and LF line endings.
+- Text resources stored in the library MUST use UTF-8 without BOM and LF line endings.
+- Generated files MUST use the encoding required by their target consumer. A generator MUST add a required encoding signature when producing an artifact, without changing the stored resource bytes or the hash calculation scope.
 - Invalid storage formats MUST be treated as validation errors.
 - File content MUST NOT be automatically normalized or repaired during verification.
 - `version.json` without `hash` and the final hash manifest MUST be serialized using JSON Canonicalization Scheme as defined in [RFC 8785][rfc-8785].
@@ -773,7 +785,8 @@ The hash identifies the content of a specific rule set version.
 
 ### Verification
 
-- Verification MUST recalculate the hash and compare it with the stored `hash` value.
+- Verification MUST recalculate a finalized version hash and compare it with the stored `hash` value.
+- A null hash on an unfinished beta MUST be reported as not finalized, not as successful integrity verification. Structural and schema checks MUST still apply to its metadata.
 - A mismatch MUST be treated as a version integrity failure.
 - Verification MUST NOT overwrite the stored hash or modify verified files.
 - A checksum MUST NOT be represented as proof of authorship or protection against deliberate replacement.
@@ -939,6 +952,7 @@ Result: derived trees consistent with their authoritative sources.
 [identifiers]: #identifiers
 [protection]: #protection-and-requirements
 [versioning]: #versioning
+[initial-library-development]: #initial-library-development
 [sha-256]: #sha-256
 [synchronization]: #metadata-synchronization
 [procedures]: #procedures

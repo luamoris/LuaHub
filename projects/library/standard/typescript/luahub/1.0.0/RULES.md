@@ -145,6 +145,10 @@ language: en
 | Example  | [dom.exm.ts][dom-example]               |
 | Example  | [tsconfig.exm.json][tsconfig-example]   |
 
+- The document parser example MUST be treated as a structure validator, not a complete LuaHub JSON validator: its native JSON parser does not detect duplicate object keys.
+- Before passing text to this parser, an authoritative producer or input boundary MUST guarantee unique object keys. Arbitrary external JSON MUST instead pass through an established duplicate-aware parser.
+- The loader example MUST use a controlled endpoint satisfying that unique-key contract and MUST enforce response size limits while reading, before accumulating the complete response.
+
 Templates MUST be completed according to the actual responsibility of the created file.
 
 Illustrative values, dependencies, compiler options and resources MUST be adapted to actual project requirements before use.
