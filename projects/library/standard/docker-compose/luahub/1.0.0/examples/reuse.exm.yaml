@@ -1,0 +1,13 @@
+x-runtime: &runtime
+  image: busybox:1.37
+  user: "65534:65534"
+  read_only: true
+  restart: "no"
+
+services:
+  first:
+    <<: *runtime
+    command: ["/bin/echo", "First"]
+  second:
+    <<: *runtime
+    command: ["/bin/echo", "Second"]

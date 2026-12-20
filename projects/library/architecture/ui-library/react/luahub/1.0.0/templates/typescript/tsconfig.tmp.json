@@ -1,0 +1,26 @@
+{
+   "compilerOptions": {
+      "target": "ES2022",
+      "module": "NodeNext",
+      "moduleResolution": "NodeNext",
+      "jsx": "react-jsx",
+      "lib": [
+         "ES2022",
+         "DOM",
+         "DOM.Iterable"
+      ],
+      "strict": true,
+      "declaration": true,
+      "emitDeclarationOnly": true,
+      "noEmitOnError": true,
+      "rootDir": "src",
+      "outDir": "build/dist",
+      "skipLibCheck": false
+   },
+   "include": [
+      "src"
+   ],
+   "exclude": [
+      "src/build.ts"
+   ]
+}

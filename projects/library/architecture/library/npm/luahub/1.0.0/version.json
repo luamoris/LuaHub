@@ -1,0 +1,132 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "7a102433759dbd8e6c6135b5b69a8ea773fa954f3ee367cbaa67dccf1dabf86d",
+   "description": "Module-based npm library architecture, runtime profiles, public exports and declarations, resource ownership, distribution and prepared consumer verification.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project organization, public package boundaries, source and distribution resources for software libraries distributed through npm."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/package-contract.tmp.md",
+         "description": "Worksheet for package identity, runtime profiles, public API, effects, resources and consumer verification."
+      },
+      {
+         "path": "./templates/typescript/README.tmp.md",
+         "description": "Starter assembly, required identity fields, normalization contract, intended runtimes and unexecuted verification boundaries."
+      },
+      {
+         "path": "./templates/typescript/commands/COMMANDS.tmp.md",
+         "description": "Developer build, unit-test and local packaging operation contracts."
+      },
+      {
+         "path": "./templates/typescript/package.tmp.json",
+         "description": "Private ESM library manifest template with empty identity fields and paired runtime/type exports."
+      },
+      {
+         "path": "./templates/typescript/scripts/SCRIPTS.tmp.md",
+         "description": "Ownership of the local npm packaging implementation."
+      },
+      {
+         "path": "./templates/typescript/scripts/pack.tmp.mjs",
+         "description": "Local package preparation with validated npm invocation and observed failure or signal outcomes."
+      },
+      {
+         "path": "./templates/typescript/src/index.tmp.ts",
+         "description": "Explicit root runtime and type exports without import-time effects."
+      },
+      {
+         "path": "./templates/typescript/src/modules/Text/Normalize.tmp.ts",
+         "description": "Platform-independent text normalization with a readonly options interface and runtime validation."
+      },
+      {
+         "path": "./templates/typescript/tests/package/consumer.test.tmp.mjs",
+         "description": "Prepared installed-package API check for a separately assembled consumer."
+      },
+      {
+         "path": "./templates/typescript/tests/package/consumer.tmp.ts",
+         "description": "Compile-only consumer fixture checking accepted types and a rejected public input type."
+      },
+      {
+         "path": "./templates/typescript/tests/unit/normalize.test.tmp.mjs",
+         "description": "Prepared normalization, non-mutation and invalid input/options checks."
+      },
+      {
+         "path": "./templates/typescript/tsconfig.tmp.json",
+         "description": "Strict NodeNext compilation and declaration emission with relative extension rewriting."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/javascript/README.exm.md",
+         "description": "Example assembly, numeric API contract, runtime targets and separate package/browser/type verification requirements."
+      },
+      {
+         "path": "./examples/javascript/commands/COMMANDS.exm.md",
+         "description": "Developer unit-test and local-package invocation contracts."
+      },
+      {
+         "path": "./examples/javascript/package.exm.json",
+         "description": "Private directly distributed ESM package with root/subpath runtime and declaration entries."
+      },
+      {
+         "path": "./examples/javascript/scripts/SCRIPTS.exm.md",
+         "description": "Ownership and non-publication boundary of local packaging."
+      },
+      {
+         "path": "./examples/javascript/scripts/pack.exm.mjs",
+         "description": "Local npm packing with prerequisite validation and unsuccessful completion reporting."
+      },
+      {
+         "path": "./examples/javascript/src/index.d.exm.ts",
+         "description": "Root declaration exports aligned with the root JavaScript entry."
+      },
+      {
+         "path": "./examples/javascript/src/index.exm.js",
+         "description": "Explicit side-effect-free root numeric API export."
+      },
+      {
+         "path": "./examples/javascript/src/modules/Statistics/Summary.d.exm.ts",
+         "description": "Public Summary interface and function declaration matching the JavaScript implementation."
+      },
+      {
+         "path": "./examples/javascript/src/modules/Statistics/Summary.exm.js",
+         "description": "Documented non-mutating finite-array summary operation with runtime input validation."
+      },
+      {
+         "path": "./examples/javascript/tests/package/consumer.exm.ts",
+         "description": "Compile-only installed root/subpath consumer with a negative input-type assertion."
+      },
+      {
+         "path": "./examples/javascript/tests/package/consumer.test.exm.mjs",
+         "description": "Prepared installed API, shared function identity and rejected private-subpath checks."
+      },
+      {
+         "path": "./examples/javascript/tests/unit/summary.test.exm.js",
+         "description": "Prepared deterministic summary, immutable input and invalid-value checks."
+      },
+      {
+         "path": "./examples/public-exports.exm.md",
+         "description": "Root, subpath and format-specific public export boundaries."
+      },
+      {
+         "path": "./examples/resource-ownership.exm.md",
+         "description": "Library resource ownership, synchronized external contracts and installed lookup responsibilities."
+      },
+      {
+         "path": "./examples/runtime-profiles.exm.md",
+         "description": "Universal, Node.js and browser profiles with independent import and verification boundaries."
+      },
+      {
+         "path": "./examples/tree-shaking.exm.md",
+         "description": "Static exports, truthful side-effect metadata and evidence boundaries for bundle elimination."
+      }
+   ]
+}

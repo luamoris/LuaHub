@@ -1,0 +1,78 @@
+/* =================================
+   BUTTON
+==================================== */
+
+.example-ui-button {
+
+   padding: 0.5rem 1rem;
+
+   border: 1px solid transparent;
+   border-radius: var(--example-ui-radius);
+
+   font: inherit;
+
+   cursor: pointer;
+
+}
+
+.example-ui-button--primary {
+
+   background: var(--example-ui-primary);
+
+   color: var(--example-ui-on-primary);
+
+}
+
+.example-ui-button--secondary {
+
+   background: var(--example-ui-surface);
+   border-color: var(--example-ui-border);
+
+   color: var(--example-ui-text);
+
+}
+
+.example-ui-button:focus-visible {
+
+   outline: 2px solid var(--example-ui-focus);
+   outline-offset: 3px;
+
+}
+
+.example-ui-button:disabled {
+
+   cursor: not-allowed;
+
+   opacity: 0.55;
+
+}
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

@@ -1,0 +1,116 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "eb883774bec4a1d69ce1edfeeff7e68058221e911d16104b2a2539fd3f5fb104",
+   "description": "Component-based React UI library architecture, public props and types, scoped CSS and themes, accessibility, rendering boundaries, npm distribution and prepared verification resources.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project organization, component boundaries, public APIs and resource placement for React user interface libraries."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/component-contract.tmp.md",
+         "description": "Worksheet for public props, state, styling, accessibility, rendering capabilities and verification."
+      },
+      {
+         "path": "./templates/typescript/README.tmp.md",
+         "description": "Starter assembly, style delivery, native button contract, isolated package checks and unexecuted compatibility boundaries."
+      },
+      {
+         "path": "./templates/typescript/commands/COMMANDS.tmp.md",
+         "description": "Developer build, integration-only test and local package operations."
+      },
+      {
+         "path": "./templates/typescript/gitignore.tmp.txt",
+         "description": "Generated dependency, build, coverage and optional visual-test exclusions."
+      },
+      {
+         "path": "./templates/typescript/package.tmp.json",
+         "description": "Private ESM UI manifest template with empty identity fields, React peers, explicit CSS export and isolated test selection."
+      },
+      {
+         "path": "./templates/typescript/scripts/SCRIPTS.tmp.md",
+         "description": "Ownership and invocation boundary of the local packaging script."
+      },
+      {
+         "path": "./templates/typescript/scripts/pack.tmp.mjs",
+         "description": "Local package preparation with npm prerequisite validation and observed process outcomes."
+      },
+      {
+         "path": "./templates/typescript/src/assets/styles/root.tmp.css",
+         "description": "Namespaced shared design variables with CSS-standard headers and baseline MEDIA section."
+      },
+      {
+         "path": "./templates/typescript/src/assets/styles/themes.tmp.css",
+         "description": "Consumer-scoped dark-theme variable overrides with standard CSS organization."
+      },
+      {
+         "path": "./templates/typescript/src/build.tmp.ts",
+         "description": "Private bundler entry collecting shared/component CSS and the public runtime export."
+      },
+      {
+         "path": "./templates/typescript/src/components/controls/Button/Button.tmp.tsx",
+         "description": "Stateless native button with a documented readonly variant interface and preserved caller attributes."
+      },
+      {
+         "path": "./templates/typescript/src/components/controls/Button/ButtonStyle.tmp.css",
+         "description": "BEM component rules, focus and disabled states with semantic property groups and baseline MEDIA section."
+      },
+      {
+         "path": "./templates/typescript/src/index.tmp.ts",
+         "description": "Public component and props exports without raw CSS imports in declaration output."
+      },
+      {
+         "path": "./templates/typescript/tests/integration/Button.test.tmp.tsx",
+         "description": "Prepared DOM checks for native attributes, callbacks, variants, disabled state and internal-prop filtering."
+      },
+      {
+         "path": "./templates/typescript/tests/package/consumer.test.tmp.mjs",
+         "description": "Separate installed-package static-rendering check without browser, hydration or RSC claims."
+      },
+      {
+         "path": "./templates/typescript/tests/package/consumer.tmp.tsx",
+         "description": "Installed-consumer props and scoped-theme usage fixture."
+      },
+      {
+         "path": "./templates/typescript/tsconfig.tmp.json",
+         "description": "Strict NodeNext declaration emission excluding the private CSS-collecting build entry."
+      },
+      {
+         "path": "./templates/typescript/vite.config.tmp.ts",
+         "description": "Vite 6 library configuration with external React imports and explicit extracted stylesheet naming."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/javascript/Button.exm.jsx",
+         "description": "Documented JSX button with native non-ref props and CSS supplied by the private build entry."
+      },
+      {
+         "path": "./examples/javascript/ButtonStyle.exm.css",
+         "description": "Corresponding BEM button styling using the shared public design variables."
+      },
+      {
+         "path": "./examples/javascript/README.exm.md",
+         "description": "JSX adoption, adjacent component styles, shared variable reuse and public-declaration requirements."
+      },
+      {
+         "path": "./examples/style-delivery.exm.md",
+         "description": "Explicit combined stylesheet delivery, optional style subpaths and scoped theme inheritance."
+      },
+      {
+         "path": "./examples/visual/Button.stories.exm.tsx",
+         "description": "Optional Storybook CSF primary, disabled, secondary and dark-theme scenarios."
+      },
+      {
+         "path": "./examples/visual/README.exm.md",
+         "description": "Separate Storybook consumer setup and visual/browser verification boundaries."
+      }
+   ]
+}

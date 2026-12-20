@@ -2,8 +2,8 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "3a07759f4156064b8591f36d789aa01b9647521f0ad7b8a99f4e9fc0ea0256da",
-   "description": "Library organization and metadata contracts, including beta scaffolds and stable version integrity requirements.",
+   "hash": "9e1bb5b80413860a0c6c4585c393da537c18431fb77836875cd7a2f2782e0c4d",
+   "description": "Library organization and metadata contracts, state-independent edition directories, beta scaffolds and stable version integrity requirements.",
    "date": "2026-12-16",
    "language": "en",
    "include": [
@@ -36,12 +36,12 @@
       },
       {
          "path": "./schemas/rule.schema-1.json",
-         "description": "Rule passport contract with registered beta versions and conditional stable latest selection.",
+         "description": "Rule passport contract with one stable or beta registration per edition and state-independent N.0.0 paths.",
          "schema": 1
       },
       {
          "path": "./schemas/version.schema-1.json",
-         "description": "Version contract allowing null hashes only for unfinished beta versions.",
+         "description": "Version contract with stable or beta state in an N.0.0 directory and null hashes only for unfinished beta versions.",
          "schema": 1
       }
    ],
@@ -90,12 +90,12 @@
       },
       {
          "path": "./examples/rule.exm-1.json",
-         "description": "Illustrative beta-only rule passport with latest null and a registered beta version.",
+         "description": "Illustrative beta-only passport with latest null and a state-independent edition path.",
          "schema": 1
       },
       {
          "path": "./examples/version.exm-1.json",
-         "description": "Illustrative unfinished beta metadata with hash null, not a finalized release.",
+         "description": "Illustrative unfinished beta metadata in an N.0.0 directory with hash null.",
          "schema": 1
       }
    ]

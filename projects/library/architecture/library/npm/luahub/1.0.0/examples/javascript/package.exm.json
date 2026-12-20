@@ -1,0 +1,30 @@
+{
+   "name": "example-metrics-library",
+   "version": "0.1.0",
+   "private": true,
+   "type": "module",
+   "description": "Private universal library demonstration.",
+   "license": "UNLICENSED",
+   "engines": {
+      "node": ">=22"
+   },
+   "exports": {
+      ".": {
+         "types": "./src/index.d.ts",
+         "import": "./src/index.js"
+      },
+      "./summary": {
+         "types": "./src/modules/Statistics/Summary.d.ts",
+         "import": "./src/modules/Statistics/Summary.js"
+      }
+   },
+   "types": "./src/index.d.ts",
+   "files": [
+      "src/"
+   ],
+   "sideEffects": false,
+   "scripts": {
+      "test": "node --test tests/unit/summary.test.js",
+      "pack:local": "node scripts/pack.mjs"
+   }
+}

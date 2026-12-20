@@ -5,9 +5,16 @@
    "description": "Architecture organization of software library projects.",
    "items": [
       {
-         "type": "rule",
-         "name": "luahub",
-         "path": "./luahub/rule.json"
+         "type": "category",
+         "name": "npm",
+         "path": "./npm/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./npm/luahub/rule.json"
+            }
+         ]
       }
    ]
 }

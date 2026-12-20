@@ -1,0 +1,43 @@
+services:
+  init:
+    image: busybox:1.37
+    user: "65534:65534"
+    command: ["/bin/echo", "Prerequisite complete"]
+    restart: "no"
+
+  web:
+    image: busybox:1.37
+    user: "65534:65534"
+    command:
+      - /bin/sh
+      - -ec
+      - 'mkdir -p /tmp/www && echo ok > /tmp/www/index.html && exec /bin/httpd -f -p 8080 -h /tmp/www'
+    tmpfs:
+      - /tmp:mode=1777
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+    networks:
+      - application
+
+  check:
+    image: busybox:1.37
+    user: "65534:65534"
+    command: ["/bin/wget", "-q", "-O", "/dev/null", "http://web:8080/"]
+    depends_on:
+      web:
+        condition: service_healthy
+    profiles:
+      - check
+    restart: "no"
+    networks:
+      - application
+
+networks:
+  application:
+    internal: true

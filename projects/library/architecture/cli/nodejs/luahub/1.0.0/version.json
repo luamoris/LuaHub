@@ -1,0 +1,124 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "289785a1441c304a150ea952952318f2e72cf188591836b7bb27340269b9795b",
+   "description": "Command-based layered Node.js CLI architecture, invocation and terminal contracts, preview, resource ownership, npm distribution and prepared verification resources.",
+   "date": "2026-12-20",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Project organization, directory responsibilities, command boundaries and resource placement for Node.js command-line applications."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/command-contract.tmp.md",
+         "description": "Worksheet for canonical command ownership, inputs, authorized effects, preview, output and verification."
+      },
+      {
+         "path": "./templates/typescript/README.tmp.md",
+         "description": "TypeScript starter assembly, required identity fields, result contract and unexecuted verification boundaries."
+      },
+      {
+         "path": "./templates/typescript/commands/COMMANDS.tmp.md",
+         "description": "Developer build, test and local packaging invocation contracts."
+      },
+      {
+         "path": "./templates/typescript/package.tmp.json",
+         "description": "Private ESM CLI manifest template with empty variable identity fields and explicit starter executable defaults."
+      },
+      {
+         "path": "./templates/typescript/scripts/SCRIPTS.tmp.md",
+         "description": "Ownership of the starter local npm packaging script."
+      },
+      {
+         "path": "./templates/typescript/scripts/pack.tmp.mjs",
+         "description": "Caller-authorized local npm packing with prerequisite validation and observed process completion."
+      },
+      {
+         "path": "./templates/typescript/src/commands/general/InfoCommand.tmp.mts",
+         "description": "Categorized read-only command adapter with an explicit InfoResult interface."
+      },
+      {
+         "path": "./templates/typescript/src/main.tmp.mts",
+         "description": "CLI composition, native argument parsing, validated manifest version, canonical outcomes and diagnostics."
+      },
+      {
+         "path": "./templates/typescript/src/services/InfoService.tmp.mts",
+         "description": "Parser-independent runtime information service with a documented Info interface."
+      },
+      {
+         "path": "./templates/typescript/src/terminal/Output.tmp.mts",
+         "description": "Typed result, diagnostic and data interfaces with JSON and human presentation."
+      },
+      {
+         "path": "./templates/typescript/tests/e2e/cli.test.tmp.mjs",
+         "description": "Prepared bounded process checks reading the authoritative manifest version."
+      },
+      {
+         "path": "./templates/typescript/tsconfig.tmp.json",
+         "description": "Strict NodeNext compilation configuration with relative TypeScript import rewriting."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/command-contract.exm.md",
+         "description": "Exclusive file creation contract, aliases, preview and process outcomes."
+      },
+      {
+         "path": "./examples/javascript/README.exm.md",
+         "description": "Example assembly, public result contract, filesystem trust limits and separate verification obligations."
+      },
+      {
+         "path": "./examples/javascript/commands/COMMANDS.exm.md",
+         "description": "Public developer operations for isolated service/process checks and local packaging."
+      },
+      {
+         "path": "./examples/javascript/package.exm.json",
+         "description": "Private directly executed JavaScript CLI manifest with executable aliases and runtime-resource allowlist."
+      },
+      {
+         "path": "./examples/javascript/resources/templates/message.exm.txt",
+         "description": "Synthetic authored content used by the exclusive file creation example."
+      },
+      {
+         "path": "./examples/javascript/scripts/SCRIPTS.exm.md",
+         "description": "Ownership and non-publication boundary of local packaging."
+      },
+      {
+         "path": "./examples/javascript/scripts/pack.exm.mjs",
+         "description": "Local package preparation with explicit npm invocation and unsuccessful completion reporting."
+      },
+      {
+         "path": "./examples/javascript/src/commands/file/CreateCommand.exm.mjs",
+         "description": "Categorized command adapter over validated file-operation options."
+      },
+      {
+         "path": "./examples/javascript/src/main.exm.mjs",
+         "description": "Native CLI parser, validated package version, canonical command selection and normalized failure outcomes."
+      },
+      {
+         "path": "./examples/javascript/src/services/FileService.exm.mjs",
+         "description": "Read-only planning and exclusive file creation with installed-resource lookup and documented local-directory scope."
+      },
+      {
+         "path": "./examples/javascript/src/terminal/Output.exm.mjs",
+         "description": "Documented invocation envelope, human diagnostics and isolated machine-readable stdout."
+      },
+      {
+         "path": "./examples/javascript/tests/e2e/cli.test.exm.mjs",
+         "description": "Prepared isolated process checks for preview, aliases, creation, conflicts, usage, help and manifest version."
+      },
+      {
+         "path": "./examples/javascript/tests/unit/FileService.test.exm.mjs",
+         "description": "Prepared parser-independent checks for read-only preview, exclusive creation and preservation of an existing target."
+      },
+      {
+         "path": "./examples/resource-ownership.exm.md",
+         "description": "Authoritative resource ownership, synchronized offline distribution and installed-package lookup responsibilities."
+      }
+   ]
+}

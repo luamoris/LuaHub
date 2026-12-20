@@ -1,0 +1,6 @@
+# Apply after the project's primary Compose file.
+# Rename the service key to match the actual base model.
+services:
+  task:
+    environment:
+      EXAMPLE_MODE: development

@@ -12,7 +12,7 @@
    "versions": [
       {
          "version": "1.0.0-beta",
-         "path": "./1.0.0-beta/version.json"
+         "path": "./1.0.0/version.json"
       }
    ]
 }

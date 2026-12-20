@@ -1,0 +1,13 @@
+{
+   "type": "category",
+   "schema": 1,
+   "name": "react",
+   "description": "Architecture organization of React user interface libraries.",
+   "items": [
+      {
+         "type": "rule",
+         "name": "luahub",
+         "path": "./luahub/rule.json"
+      }
+   ]
+}

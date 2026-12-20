@@ -1,0 +1,28 @@
+services:
+  writer:
+    image: busybox:1.37
+    # Disposable demonstration: initialize ownership of a fresh volume.
+    # A real service must have an explicit least-privilege storage policy.
+    user: "0:0"
+    command: ["/bin/sh", "-ec", 'printf "%s\n" example > /data/message.txt && chmod 644 /data/message.txt']
+    volumes:
+      - type: volume
+        source: data
+        target: /data
+    restart: "no"
+
+  reader:
+    image: busybox:1.37
+    user: "65534:65534"
+    command: ["/bin/cat", "/data/message.txt"]
+    volumes:
+      - type: volume
+        source: data
+        target: /data
+        read_only: true
+    profiles:
+      - read
+    restart: "no"
+
+volumes:
+  data:

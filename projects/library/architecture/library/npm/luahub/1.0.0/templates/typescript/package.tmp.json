@@ -1,0 +1,30 @@
+{
+   "name": "",
+   "version": "",
+   "private": true,
+   "type": "module",
+   "description": "",
+   "license": "UNLICENSED",
+   "engines": {
+      "node": ">=22"
+   },
+   "exports": {
+      ".": {
+         "types": "./build/dist/index.d.ts",
+         "import": "./build/dist/index.js"
+      }
+   },
+   "types": "./build/dist/index.d.ts",
+   "sideEffects": false,
+   "files": [
+      "build/dist/"
+   ],
+   "scripts": {
+      "build": "tsc -p tsconfig.json",
+      "test": "npm run build && node --test tests/unit/normalize.test.mjs",
+      "pack:local": "npm run build && node scripts/pack.mjs"
+   },
+   "devDependencies": {
+      "typescript": "^5.8.0"
+   }
+}

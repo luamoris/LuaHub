@@ -1,6 +1,7 @@
 {
    "$schema": "https://json-schema.org/draft/2020-12/schema",
    "title": "LuaHub Category Metadata",
+   "description": "Metadata contract for a rule category and its recursive item tree.",
    "type": "object",
    "properties": {
       "type": {

@@ -1,0 +1,18 @@
+{
+   "compilerOptions": {
+      "target": "ES2022",
+      "module": "NodeNext",
+      "moduleResolution": "NodeNext",
+      "strict": true,
+      "rootDir": "src",
+      "outDir": "build/dist",
+      "noEmitOnError": true,
+      "rewriteRelativeImportExtensions": true,
+      "types": [
+         "node"
+      ]
+   },
+   "include": [
+      "src/**/*.mts"
+   ]
+}

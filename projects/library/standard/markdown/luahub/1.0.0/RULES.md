@@ -252,7 +252,6 @@ Formatting MUST NOT be determined solely by the desired visual appearance of the
 - Each paragraph MUST express one main idea.
 - Related sentences MUST be grouped into one paragraph.
 - Independent ideas MUST be separated into distinct paragraphs.
-- Paragraphs MUST generally contain two or three sentences.
 - Independent elements MUST be formatted according to [Lists][lists].
 - Structured recurring data MUST be formatted according to [Tables][tables].
 - Paragraphs MUST NOT be artificially divided when doing so disrupts the integrity of an idea.

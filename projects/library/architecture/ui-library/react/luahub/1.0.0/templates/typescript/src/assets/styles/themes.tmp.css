@@ -1,0 +1,45 @@
+/* =================================
+   THEMES
+==================================== */
+
+/* Apply this attribute to the consumer-selected theme scope. */
+[data-example-theme="dark"] {
+
+   --example-ui-primary: #85d9a1;
+   --example-ui-on-primary: #15291b;
+   --example-ui-surface: #222222;
+   --example-ui-text: #eeeeee;
+   --example-ui-border: #aaaaaa;
+   --example-ui-focus: #88baff;
+
+}
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

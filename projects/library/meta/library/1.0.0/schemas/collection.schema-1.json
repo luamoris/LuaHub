@@ -1,6 +1,7 @@
 {
    "$schema": "https://json-schema.org/draft/2020-12/schema",
    "title": "LuaHub Collection Metadata",
+   "description": "Metadata contract for a library collection and its recursive item tree.",
    "type": "object",
    "properties": {
       "type": {

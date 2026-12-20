@@ -1,6 +1,7 @@
 {
    "$schema": "https://json-schema.org/draft/2020-12/schema",
    "title": "LuaHub Library Metadata",
+   "description": "Metadata contract for the LuaHub library and its collections.",
    "type": "object",
    "properties": {
       "type": {

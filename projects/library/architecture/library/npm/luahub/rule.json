@@ -1,0 +1,18 @@
+{
+   "id": "6c6531d614134d9b8b7c5f9c0f74f212",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "architecture.library.npm.luahub",
+   "name": "LuaHub npm Library Architecture",
+   "description": "Project organization, public package boundaries, source and distribution resources for software libraries distributed through npm.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

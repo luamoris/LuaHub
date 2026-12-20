@@ -1,0 +1,11 @@
+services:
+  task:
+    image: busybox:1.37
+    user: "65534:65534"
+    env_file:
+      - runtime.exm.env
+    environment:
+      EXAMPLE_MESSAGE: "${EXAMPLE_MESSAGE:?Set EXAMPLE_MESSAGE}"
+      EXAMPLE_MODE: "${EXAMPLE_MODE:-development}"
+    command: ["/bin/sh", "-ec", 'printf "%s: %s\n" "$$EXAMPLE_MODE" "$$EXAMPLE_MESSAGE"']
+    restart: "no"

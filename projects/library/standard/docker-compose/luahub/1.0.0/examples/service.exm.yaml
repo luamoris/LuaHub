@@ -1,0 +1,22 @@
+services:
+  web:
+    image: busybox:1.37
+    user: "65534:65534"
+    command:
+      - /bin/sh
+      - -ec
+      - 'mkdir -p /tmp/www && echo ok > /tmp/www/index.html && exec /bin/httpd -f -p 8080 -h /tmp/www'
+    tmpfs:
+      - /tmp:mode=1777
+    ports:
+      - "127.0.0.1:18080:8080"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 10s
+      timeout: 3s
+      retries: 3

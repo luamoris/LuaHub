@@ -1,0 +1,116 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "5e5e20b8a39491972b84fe13a3a9257bfcd1245bec90843b0e6954287d9fb3a0",
+   "description": "Docker Compose models, project identity, composition, interpolation, dependencies, storage, secrets, runtime security, deployment and verification contracts.",
+   "date": "2026-12-20",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Docker Compose application definitions, service configuration and orchestration contracts."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/deployment-contract.tmp.md",
+         "description": "Worksheet for Compose identity, inputs, service resources, deployment, verification and recovery."
+      },
+      {
+         "path": "./templates/environment.tmp.env",
+         "description": "Non-secret model-input template with an illustrative development mode."
+      },
+      {
+         "path": "./templates/override.tmp.yaml",
+         "description": "Minimal environment override to adapt to the selected base service."
+      },
+      {
+         "path": "./templates/service.tmp.yaml",
+         "description": "Single disposable non-root task template with a read-only root filesystem."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/base.exm.yaml",
+         "description": "Base service model with temporary writable content and no published port."
+      },
+      {
+         "path": "./examples/build.exm.Dockerfile",
+         "description": "Minimal locally built non-root one-shot image."
+      },
+      {
+         "path": "./examples/build.exm.yaml",
+         "description": "Explicit local build context, Dockerfile, image name and build pull policy."
+      },
+      {
+         "path": "./examples/compose-operations.exm.md",
+         "description": "Prepared local-service validation, startup, observation and scoped teardown commands."
+      },
+      {
+         "path": "./examples/configs-secrets.exm.yaml",
+         "description": "Explicit non-secret config and environment-sourced secret grants to a non-root check task."
+      },
+      {
+         "path": "./examples/dependencies.exm.yaml",
+         "description": "Successful prerequisite task, health-gated optional check and isolated service network."
+      },
+      {
+         "path": "./examples/dependency-profiles.exm.md",
+         "description": "Prepared startup and targeted profiled-task commands with dependency and health boundaries."
+      },
+      {
+         "path": "./examples/development.exm.yaml",
+         "description": "Development override adding a loopback port and changing a non-secret environment value."
+      },
+      {
+         "path": "./examples/environment-and-secrets.exm.md",
+         "description": "Prepared interpolation and disposable secret-grant commands with implementation and permission caveats."
+      },
+      {
+         "path": "./examples/interpolation.exm.env",
+         "description": "Non-secret model interpolation inputs for the environment example."
+      },
+      {
+         "path": "./examples/interpolation.exm.yaml",
+         "description": "Required model input, service environment precedence and container-side dollar escaping."
+      },
+      {
+         "path": "./examples/local-build.exm.md",
+         "description": "Prepared explicit build and one-shot execution commands without registry publication."
+      },
+      {
+         "path": "./examples/override-resolution.exm.md",
+         "description": "Prepared base and override resolution commands demonstrating environment and port merge behavior."
+      },
+      {
+         "path": "./examples/persistence.exm.yaml",
+         "description": "Disposable root initialization task and non-root read-only reader sharing a named volume."
+      },
+      {
+         "path": "./examples/release-and-recovery.exm.md",
+         "description": "Release identity, container recreation, data compatibility and recovery responsibilities."
+      },
+      {
+         "path": "./examples/reuse.exm.yaml",
+         "description": "Compose-supported mapping reuse through an extension, YAML anchor and merge keys."
+      },
+      {
+         "path": "./examples/runtime.exm.env",
+         "description": "Container environment defaults overridden by the example service environment."
+      },
+      {
+         "path": "./examples/service.exm.yaml",
+         "description": "Non-root loopback HTTP demonstration with temporary storage, healthcheck and runtime restrictions."
+      },
+      {
+         "path": "./examples/settings.exm.txt",
+         "description": "Synthetic non-secret configuration content granted to the check task."
+      },
+      {
+         "path": "./examples/volume-lifecycle.exm.md",
+         "description": "Prepared volume persistence observations across ordinary project teardown without volume removal."
+      }
+   ]
+}

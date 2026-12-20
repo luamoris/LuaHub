@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "4ad1437a061ec55676ad30526c5462923bae0a38fb28390ce9206cde4a9bba24",
+   "hash": "5a2ddc7825a5a2a8be3ccaa0725c71906677c350ddde385a13eddfebebadc996",
    "description": "Node.js runtime contracts for modules, packages, configuration, process and resource lifecycles, I/O, security, distribution and verification.",
    "date": "2026-12-19",
    "language": "en",

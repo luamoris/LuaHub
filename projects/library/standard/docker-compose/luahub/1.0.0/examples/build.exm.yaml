@@ -1,0 +1,8 @@
+services:
+  task:
+    image: luahub-compose-example:dev
+    build:
+      context: .
+      dockerfile: build.exm.Dockerfile
+    pull_policy: build
+    restart: "no"

@@ -1,0 +1,27 @@
+{
+   "name": "",
+   "version": "",
+   "private": true,
+   "type": "module",
+   "description": "",
+   "license": "UNLICENSED",
+   "engines": {
+      "node": ">=22"
+   },
+   "bin": {
+      "example-ts": "./build/dist/main.mjs",
+      "et": "./build/dist/main.mjs"
+   },
+   "files": [
+      "build/dist/"
+   ],
+   "scripts": {
+      "build": "tsc -p tsconfig.json",
+      "test": "npm run build && node --test tests/e2e/cli.test.mjs",
+      "pack:local": "npm run build && node scripts/pack.mjs"
+   },
+   "devDependencies": {
+      "typescript": "^5.8.0",
+      "@types/node": "^22.0.0"
+   }
+}

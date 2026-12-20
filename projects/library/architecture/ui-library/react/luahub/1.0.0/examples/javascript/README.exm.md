@@ -1,0 +1,3 @@
+# JavaScript component example
+
+Rename the example markers and place `Button.jsx` and `ButtonStyle.css` together in `src/components/controls/Button`. Reuse `root.css` and `themes.css` shown in the TypeScript template under `src/assets/styles`. Register `root.css`, `themes.css` and `ButtonStyle.css` in the `private` build entry point. The component intentionally has no CSS import, matching the TypeScript starter and keeping raw CSS imports out of public declaration files. Export Button explicitly and supply compatible public declarations (generated from checked JSDoc or manually maintained). This is an illustrative JSX source example rather than a standalone project.

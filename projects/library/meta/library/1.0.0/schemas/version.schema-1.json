@@ -1,6 +1,7 @@
 {
    "$schema": "https://json-schema.org/draft/2020-12/schema",
    "title": "LuaHub Version Metadata",
+   "description": "Metadata contract for a rule set edition and its registered resources.",
    "type": "object",
    "properties": {
       "type": {
@@ -16,7 +17,7 @@
       },
       "version": {
          "type": "string",
-         "description": "Rule set version.",
+         "description": "Rule set edition and state: N.0.0-beta or N.0.0, stored in the shared N.0.0 directory.",
          "pattern": "^[1-9][0-9]*\\.0\\.0(?:-beta)?$"
       },
       "hash": {

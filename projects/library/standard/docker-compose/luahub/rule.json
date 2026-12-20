@@ -2,7 +2,7 @@
    "id": "d0875c24dd554738af6d17d526ae6cbd",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "standard.docker-compose.luahub",
    "name": "LuaHub Docker Compose",
    "description": "Docker Compose application definitions, service configuration and orchestration contracts.",
@@ -11,8 +11,8 @@
    "required": false,
    "versions": [
       {
-         "version": "1.0.0-beta",
-         "path": "./1.0.0-beta/version.json"
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
       }
    ]
 }

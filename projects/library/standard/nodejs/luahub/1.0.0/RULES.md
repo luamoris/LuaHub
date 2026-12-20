@@ -377,7 +377,7 @@ Reference: [Environment Variables][node-env] and [Process][node-process].
 
 - Secrets MUST be supplied through the approved environment or secret-management mechanism.
 - Real `.env` files, private registry tokens, private keys, secret-bearing certificate containers and credentials MUST NOT be committed or included in package artifacts.
-- Public certificates and trust anchors MAY be committed or included in package artifacts when required by the approved trust configuration and free of private keys or other secret material.
+- Committed or packaged public certificates and trust anchors MUST be required by the approved trust configuration and MUST NOT contain private keys or other secret material.
 - An example environment file MUST contain placeholders or safe synthetic values only.
 - Secret values MUST NOT be printed by configuration validation or diagnostic output.
 - Environment inheritance to workers and subprocesses MUST be restricted where unrelated secrets would cross a trust boundary.

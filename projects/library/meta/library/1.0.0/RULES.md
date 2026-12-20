@@ -331,7 +331,7 @@ library/
     │   │   └── category.json
     │   └── <rule>/
     │       ├── rule.json
-    │       └── 1.0.0-beta/
+    │       └── 1.0.0/
     │           ├── version.json
     │           ├── RULES.md
     │           ├── schemas/
@@ -352,7 +352,7 @@ library/
             └── examples/
 ```
 
-Angle-bracket names represent actual directory names; wildcard resource names illustrate naming conventions, not mandatory individual files. The version directory names illustrate beta and published states of different rule sets.
+Angle-bracket names represent actual directory names; wildcard resource names illustrate naming conventions, not mandatory individual files. Both beta and stable states of a rule set edition use the same `N.0.0/` directory; metadata identifies the state.
 
 - Each organizational level MUST have the corresponding metadata file.
 - Each rule set MUST be registered in its parent collection or category.
@@ -691,7 +691,7 @@ The three versioning levels are independent.
 ### Initial Library Development
 
 - Before the first library release, current rule sets MUST remain within initial major version `1` and metadata contracts MUST retain schema `1`.
-- A prepared rule set stored as `1.0.0` MUST NOT be treated as published solely because the `-beta` suffix is absent.
+- A rule set MUST NOT be treated as published solely because its directory is named `1.0.0` or its metadata version has no `-beta` suffix.
 - Publication MUST require an explicit release decision.
 - Before publication, authorized changes MUST update the existing initial edition and recalculate affected version hashes.
 - New rule set or schema numbers MUST NOT be introduced solely for changes made during initial unpublished development.
@@ -710,9 +710,11 @@ The three versioning levels are independent.
 - Changes during beta development MUST retain the existing version number and directory.
 - Each new revision of a published rule set MUST increment the MAJOR version number and start in the beta state.
 - A new version directory MUST be created only for the first version or a new MAJOR version.
-- The version directory name MUST match the complete version number, including the `-beta` suffix during development.
-- Publication MUST remove the `-beta` suffix from the version number and rename the existing directory accordingly, for example from `1.0.0-beta/` to `1.0.0/`.
+- The version directory MUST be named `N.0.0` for both `N.0.0-beta` and `N.0.0` metadata versions; directory names MUST NOT contain the `-beta` suffix.
+- Publication MUST remove the `-beta` suffix from the metadata version and `RULES.md` front matter without renaming the edition directory or changing its registered path.
 - Each published version MUST be registered in `rule.json` and contain a valid hash according to [SHA-256][sha-256].
+- Each MAJOR edition MUST have one registration in `rule.json`; publication MUST replace its beta registration with the stable version while retaining the same path.
+- A registered version path MUST be `./N.0.0/version.json`, where N matches the MAJOR number of its stable or beta version.
 - `latest` MUST identify the highest registered published stable version by SemVer precedence, including prepared stable initial versions only under [Initial Library Development][initial-library-development].
 - A beta-only set MUST use `latest: null` and MUST retain its registered beta versions; a fabricated stable version MUST NOT be created to populate `latest`.
 - Previous published versions MUST be retained and MUST NOT be modified.
@@ -862,7 +864,7 @@ Result: a version candidate ready for publication checks.
 Prerequisite: the candidate content is complete and approved for publication.
 
 1. Check the rules document, metadata, registered resources, paths, templates and examples against their requirements. Validate candidate metadata except its not-yet-calculated hash.
-2. Remove the `-beta` suffix from the version in `version.json` and the `RULES.md` front matter; rename the existing directory to the release version according to [Versioning][versioning]. Update affected references.
+2. Remove the `-beta` suffix from the version in `version.json` and the `RULES.md` front matter. Replace the beta registration in `rule.json` with the stable version according to [Versioning][versioning], retaining its existing directory and path.
 3. Calculate and store the hash according to [SHA-256][sha-256].
 4. Validate the complete `version.json` and verify the stored hash by recalculation.
 5. Register the release version and its final path in `rule.json` and update `latest`.

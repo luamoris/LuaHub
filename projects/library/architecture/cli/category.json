@@ -5,9 +5,16 @@
    "description": "Architecture organization of command-line application projects.",
    "items": [
       {
-         "type": "rule",
-         "name": "luahub",
-         "path": "./luahub/rule.json"
+         "type": "category",
+         "name": "nodejs",
+         "path": "./nodejs/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./nodejs/luahub/rule.json"
+            }
+         ]
       }
    ]
 }

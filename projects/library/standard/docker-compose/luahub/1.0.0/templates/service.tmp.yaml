@@ -1,0 +1,8 @@
+# Replace the sample image, command and runtime controls with the actual workload.
+services:
+  task:
+    image: busybox:1.37
+    user: "65534:65534"
+    command: ["/bin/echo", "Configure the application"]
+    read_only: true
+    restart: "no"

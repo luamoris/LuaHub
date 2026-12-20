@@ -1,0 +1,23 @@
+{
+   "name": "example-file-cli",
+   "version": "0.1.0",
+   "private": true,
+   "type": "module",
+   "description": "Private local demonstration of a file CLI.",
+   "license": "UNLICENSED",
+   "engines": {
+      "node": ">=22"
+   },
+   "bin": {
+      "example": "./src/main.mjs",
+      "ex": "./src/main.mjs"
+   },
+   "files": [
+      "src/",
+      "resources/"
+   ],
+   "scripts": {
+      "test": "node --test tests/unit/FileService.test.mjs tests/e2e/cli.test.mjs",
+      "pack:local": "node scripts/pack.mjs"
+   }
+}

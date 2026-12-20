@@ -1,0 +1,46 @@
+/* =================================
+   ROOT
+==================================== */
+
+/* Namespaced defaults; no global element styles. */
+:root {
+
+   --example-ui-primary: #216239;
+   --example-ui-on-primary: #ffffff;
+   --example-ui-surface: #ffffff;
+   --example-ui-text: #202020;
+   --example-ui-border: #646464;
+   --example-ui-focus: #236bc2;
+   --example-ui-radius: 0.375rem;
+
+}
+
+/* =================================
+   MEDIA
+==================================== */
+
+@media (max-width: 1024px) {
+
+}
+
+@media (max-width: 768px) {
+
+}
+
+@media (max-width: 500px) {
+
+}
+
+@media (max-width: 425px) {
+
+}
+
+@media (max-width: 375px) {
+
+}
+
+@media (max-width: 320px) {
+
+}
+
+/* ============ END :) ============ */

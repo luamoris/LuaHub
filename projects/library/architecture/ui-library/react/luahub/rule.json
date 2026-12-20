@@ -1,0 +1,18 @@
+{
+   "id": "f681fd60274e47739e58f738f0a4f27e",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "architecture.ui-library.react.luahub",
+   "name": "LuaHub React UI Library Architecture",
+   "description": "Project organization, component boundaries, public APIs and resource placement for React user interface libraries.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}
