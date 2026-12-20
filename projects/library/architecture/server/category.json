@@ -5,9 +5,16 @@
    "description": "Architecture organization of server application projects.",
    "items": [
       {
-         "type": "rule",
-         "name": "luahub",
-         "path": "./luahub/rule.json"
+         "type": "category",
+         "name": "nodejs-express",
+         "path": "./nodejs-express/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./nodejs-express/luahub/rule.json"
+            }
+         ]
       }
    ]
 }

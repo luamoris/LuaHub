@@ -1,0 +1,124 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "4ad1437a061ec55676ad30526c5462923bae0a38fb28390ce9206cde4a9bba24",
+   "description": "Node.js runtime contracts for modules, packages, configuration, process and resource lifecycles, I/O, security, distribution and verification.",
+   "date": "2026-12-19",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Node.js compatibility, modules, dependencies, configuration, cancellation, I/O, lifecycle, secret-material protection, approved public trust resources and verification requirements."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/dependency-change.tmp.md",
+         "description": "Worksheet for dependency need, trust, compatibility and authorized verification."
+      },
+      {
+         "path": "./templates/execution.tmp.md",
+         "description": "Worksheet for runtime, module format, configuration and resource ownership contracts."
+      },
+      {
+         "path": "./templates/operation.tmp.md",
+         "description": "Worksheet for an owned operation, its limits, completion and cleanup behavior."
+      },
+      {
+         "path": "./templates/package.tmp.json",
+         "description": "Private ESM package template with empty variable metadata and command fields."
+      },
+      {
+         "path": "./templates/runtime-upgrade.tmp.md",
+         "description": "Worksheet for runtime upgrade compatibility, verification and rollback."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/async-context.exm.mjs",
+         "description": "Bounded task-local correlation through AsyncLocalStorage and explicit instance cleanup."
+      },
+      {
+         "path": "./examples/cancellation.exm.mjs",
+         "description": "Owned cancellable delay with an already-aborted signal check and documented rejection behavior."
+      },
+      {
+         "path": "./examples/cancellation.test.exm.mjs",
+         "description": "Checks defining pre-aborted and pending timer cancellation behavior; execution is separate."
+      },
+      {
+         "path": "./examples/child-process.exm.mjs",
+         "description": "Owned current-runtime child process with fixed arguments, observed errors and close status."
+      },
+      {
+         "path": "./examples/cli.exm.mjs",
+         "description": "Native argument parsing with bounded name validation, help and separate diagnostic output."
+      },
+      {
+         "path": "./examples/config.exm.mjs",
+         "description": "Side-effect-free validation of TCP port and explicit boolean configuration values."
+      },
+      {
+         "path": "./examples/config.test.exm.mjs",
+         "description": "Checks defining defaults, explicit false values and invalid configuration handling."
+      },
+      {
+         "path": "./examples/dependency-boundary.exm.md",
+         "description": "Dependency classification, trusted installation and authoritative lockfile boundaries."
+      },
+      {
+         "path": "./examples/file-handle.exm.mjs",
+         "description": "Unique temporary file creation, guaranteed cleanup attempts and documented file ownership."
+      },
+      {
+         "path": "./examples/graceful-shutdown.exm.md",
+         "description": "Ordered bounded shutdown responsibilities and platform-specific termination limitations."
+      },
+      {
+         "path": "./examples/http-lifecycle.exm.mjs",
+         "description": "Finite loopback health request with readiness, status checks and owned server shutdown."
+      },
+      {
+         "path": "./examples/module-resource.exm.mjs",
+         "description": "Native filesystem path derived from the module URL independently of the working directory."
+      },
+      {
+         "path": "./examples/modules.exm.md",
+         "description": "Explicit ESM package scope, public module boundaries and justified CommonJS interoperability."
+      },
+      {
+         "path": "./examples/native-type-stripping.exm.mts",
+         "description": "Erasable TypeScript CLI with an Options interface and native parsing, separate from type checking."
+      },
+      {
+         "path": "./examples/native-typescript.exm.md",
+         "description": "Native TypeScript execution, resolution and independent type-checking responsibilities."
+      },
+      {
+         "path": "./examples/package.exm.json",
+         "description": "Private Node.js 24 ESM package manifest exposing the included cancellation and configuration checks."
+      },
+      {
+         "path": "./examples/permission-boundary.exm.md",
+         "description": "OS-level least privilege and limits of runtime permissions, workers and vm isolation."
+      },
+      {
+         "path": "./examples/release-compatibility.exm.md",
+         "description": "Application and library runtime compatibility, upgrade and consumer verification boundaries."
+      },
+      {
+         "path": "./examples/resource-ownership.exm.md",
+         "description": "Ownership and completion boundaries for streams, temporary output and command cancellation."
+      },
+      {
+         "path": "./examples/stream.exm.mjs",
+         "description": "Owned stream pipeline over fixed bounded synthetic byte input."
+      },
+      {
+         "path": "./examples/worker.exm.mjs",
+         "description": "Bounded worker input, message and exit observation, and ownership cleanup."
+      }
+   ]
+}

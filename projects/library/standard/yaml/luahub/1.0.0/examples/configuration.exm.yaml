@@ -1,0 +1,15 @@
+# Fictional application configuration; not a universal YAML contract.
+application:
+  name: Example
+  enabled: true
+  revision: '001'
+
+limits:
+  max_items: 100
+  timeout_seconds: 30
+
+features:
+  - search
+  - export
+
+description: null

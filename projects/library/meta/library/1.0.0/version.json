@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "91f49d89c734240d277c40b35a8d9ecad38a7586ec5b4689c64767c1999d32bb",
+   "hash": "3a07759f4156064b8591f36d789aa01b9647521f0ad7b8a99f4e9fc0ea0256da",
    "description": "Library organization and metadata contracts, including beta scaffolds and stable version integrity requirements.",
    "date": "2026-12-16",
    "language": "en",
@@ -16,7 +16,7 @@
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "Library organization, metadata contracts, explicit beta states, resource storage and initial development rules."
+      "description": "Library organization, approved architecture categories, metadata and explicit beta-state contracts."
    },
    "schemas": [
       {

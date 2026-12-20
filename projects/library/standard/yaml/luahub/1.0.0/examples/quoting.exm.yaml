@@ -1,0 +1,7 @@
+title: 'Status: ready'
+note: 'Keep # as text'
+apostrophe: 'It''s ready'
+path: 'C:\example\file'
+two_lines: "first\nsecond"
+url: https://example.com
+'true': quoted key

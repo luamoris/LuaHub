@@ -1,0 +1,18 @@
+{
+   "id": "6e482616cde24f9bbb5a0ae09d3850a1",
+   "type": "rule",
+   "schema": 1,
+   "latest": "1.0.0",
+   "key": "standard.yaml.luahub",
+   "name": "LuaHub YAML",
+   "description": "YAML document syntax, data representation and formatting contracts.",
+   "author": "LUAMORIS",
+   "protected": false,
+   "required": false,
+   "versions": [
+      {
+         "version": "1.0.0",
+         "path": "./1.0.0/version.json"
+      }
+   ]
+}

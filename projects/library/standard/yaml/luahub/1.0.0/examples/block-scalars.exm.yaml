@@ -1,0 +1,16 @@
+literal: |
+  First line
+  Second line
+stripped: |-
+  First line
+  Second line
+folded: >-
+  First part
+  continues here.
+
+  New paragraph.
+indented: |2-
+    two leading spaces
+kept: |+
+  One line
+

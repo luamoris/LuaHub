@@ -61,9 +61,16 @@
          "path": "./server/category.json",
          "items": [
             {
-               "type": "rule",
-               "name": "luahub",
-               "path": "./server/luahub/rule.json"
+               "type": "category",
+               "name": "nodejs-express",
+               "path": "./server/nodejs-express/category.json",
+               "items": [
+                  {
+                     "type": "rule",
+                     "name": "luahub",
+                     "path": "./server/nodejs-express/luahub/rule.json"
+                  }
+               ]
             }
          ]
       },

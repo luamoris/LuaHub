@@ -1,0 +1,92 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "1d648d2f703714293154abf3d699895953e12002b13ded007ac1d69a59670fc7",
+   "description": "YAML syntax, schema resolution, scalar and collection semantics, presentation, safe processing, validation and interchange contracts.",
+   "date": "2026-12-20",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "YAML document syntax, data representation and formatting contracts."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/configuration.tmp.yaml",
+         "description": "Application-neutral configuration template with empty variable fields and explicit default values."
+      },
+      {
+         "path": "./templates/document.tmp.yaml",
+         "description": "Minimal YAML document template starting with an empty mapping."
+      },
+      {
+         "path": "./templates/validation-contract.tmp.md",
+         "description": "Worksheet for consumer compatibility, application constraints, processing limits and verification."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/anchors.exm.yaml",
+         "description": "Shared representation-node identity using an anchor and an alias."
+      },
+      {
+         "path": "./examples/block-scalars.exm.yaml",
+         "description": "Literal and folded block scalars, explicit indentation and strip, clip and keep chomping."
+      },
+      {
+         "path": "./examples/collections.exm.yaml",
+         "description": "Nested mappings and sequences, quoted identifiers and compact flow collections."
+      },
+      {
+         "path": "./examples/compatibility.exm.md",
+         "description": "YAML 1.2 Core scalar interpretation and legacy resolution risks."
+      },
+      {
+         "path": "./examples/composition.exm.md",
+         "description": "Explicit application-defined scalar and sequence replacement during configuration composition."
+      },
+      {
+         "path": "./examples/configuration.exm.yaml",
+         "description": "Fictional application configuration with explicit scalar types and grouped settings."
+      },
+      {
+         "path": "./examples/directives.exm.yaml",
+         "description": "YAML 1.2 directive with explicit document-start and document-end markers."
+      },
+      {
+         "path": "./examples/invalid-patterns.exm.md",
+         "description": "Rejected or nonportable fragments with duplicate keys, type mismatches, aliases, tags and document-count violations."
+      },
+      {
+         "path": "./examples/json-compatible.exm.yaml",
+         "description": "String-keyed YAML data representable as a JSON-compatible tree."
+      },
+      {
+         "path": "./examples/quoting.exm.yaml",
+         "description": "Quoting syntax-sensitive strings, escapes, paths and a boolean-like mapping key."
+      },
+      {
+         "path": "./examples/round-trip.exm.md",
+         "description": "Data-level and presentation-level preservation requirements for YAML round trips."
+      },
+      {
+         "path": "./examples/scalar-types.exm.yaml",
+         "description": "Boolean, null, numeric and string values with distinct empty collections."
+      },
+      {
+         "path": "./examples/security.exm.md",
+         "description": "Bounded data-only processing, application validation and safe rejection diagnostics."
+      },
+      {
+         "path": "./examples/stream.exm.yaml",
+         "description": "Two independent YAML documents with explicit stream boundaries."
+      },
+      {
+         "path": "./examples/validation.exm.md",
+         "description": "Application constraints for the fictional configuration without requiring a validation framework."
+      }
+   ]
+}

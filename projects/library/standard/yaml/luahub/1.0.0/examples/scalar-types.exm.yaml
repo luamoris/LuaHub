@@ -1,0 +1,12 @@
+boolean_value: true
+boolean_text: 'true'
+null_value: null
+null_text: 'null'
+integer_value: 42
+decimal_value: 2.5
+numeric_text: '0042'
+date_text: '2026-01-15'
+legacy_boolean_text: 'on'
+empty_text: ''
+empty_mapping: {}
+empty_sequence: []

@@ -55,6 +55,30 @@
       },
       {
          "type": "category",
+         "name": "docker",
+         "path": "./docker/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./docker/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "docker-compose",
+         "path": "./docker-compose/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./docker-compose/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
          "name": "documentation",
          "path": "./documentation/category.json",
          "items": [
@@ -134,6 +158,18 @@
                "type": "rule",
                "name": "luahub",
                "path": "./msbuild/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "nodejs",
+         "path": "./nodejs/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./nodejs/luahub/rule.json"
             }
          ]
       },
@@ -314,6 +350,18 @@
                "type": "rule",
                "name": "luahub",
                "path": "./xml/luahub/rule.json"
+            }
+         ]
+      },
+      {
+         "type": "category",
+         "name": "yaml",
+         "path": "./yaml/category.json",
+         "items": [
+            {
+               "type": "rule",
+               "name": "luahub",
+               "path": "./yaml/luahub/rule.json"
             }
          ]
       }

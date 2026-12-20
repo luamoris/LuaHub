@@ -1,0 +1,88 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "533e8967efd92397d712225e2dc51ab1e8838e6c05ba5853ffe4a08ea7e1c95b",
+   "description": "Dockerfile, build-context, image identity, build-stage, cache, secret handling, container runtime, storage, networking and verification contracts.",
+   "date": "2026-12-20",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Docker image definitions, build contexts, container execution and image lifecycle contracts."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/context.tmp.dockerignore",
+         "description": "Build-context exclusion template to adapt to actual required inputs and confidentiality boundaries."
+      },
+      {
+         "path": "./templates/multi-stage.tmp.Dockerfile",
+         "description": "Adaptable multi-stage build and runtime template with explicit artifact transfer and a non-root runtime user."
+      },
+      {
+         "path": "./templates/runtime-contract.tmp.md",
+         "description": "Worksheet for image identity, runtime configuration, storage, networking, lifecycle and verification."
+      },
+      {
+         "path": "./templates/single-stage.tmp.Dockerfile",
+         "description": "Single-stage template with a replaceable development base and harmless placeholder entrypoint."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/build-and-test.exm.md",
+         "description": "Prepared commands for static build checks, explicit test-stage execution and runtime verification."
+      },
+      {
+         "path": "./examples/build-context.exm.md",
+         "description": "Explicit build-context selection, Dockerfile location and Dockerfile-specific ignore precedence."
+      },
+      {
+         "path": "./examples/build-secret.exm.Dockerfile",
+         "description": "Required temporary build-secret mount checked in an independently selected stage without exposing its contents."
+      },
+      {
+         "path": "./examples/build-secrets.exm.md",
+         "description": "Disposable secret-input setup and explicit cache invalidation for the selected demonstration stage."
+      },
+      {
+         "path": "./examples/context.exm.dockerignore",
+         "description": "Illustrative exclusions for repository metadata, local secrets, caches and non-input generated output."
+      },
+      {
+         "path": "./examples/multi-platform.exm.md",
+         "description": "Local multi-platform OCI archive export with explicit builder and runtime-verification boundaries."
+      },
+      {
+         "path": "./examples/multi-stage.exm.Dockerfile",
+         "description": "Separate build, explicitly selected test and unprivileged runtime stages for a synthetic artifact."
+      },
+      {
+         "path": "./examples/persistence.exm.md",
+         "description": "Disposable volume initialization and read-only access demonstrating persistence across container removal."
+      },
+      {
+         "path": "./examples/release-identity.exm.md",
+         "description": "Release identity records distinguishing source, base inputs, image digests, attestations and rollback compatibility."
+      },
+      {
+         "path": "./examples/runtime-service.exm.md",
+         "description": "Prepared loopback service commands with runtime restrictions, health observations and scoped cleanup."
+      },
+      {
+         "path": "./examples/security-boundary.exm.md",
+         "description": "Least-privilege runtime choices and distinct container, daemon and host security boundaries."
+      },
+      {
+         "path": "./examples/service.exm.Dockerfile",
+         "description": "Small non-root foreground HTTP service with a synthetic response and an image-local health probe."
+      },
+      {
+         "path": "./examples/single-stage.exm.Dockerfile",
+         "description": "Minimal non-root one-shot image with exec-form entrypoint and default arguments."
+      }
+   ]
+}

@@ -390,10 +390,11 @@ The initial `architecture` collection MUST use the following categories.
 
 - Architecture categories and rule sets MUST use the existing collection, category, rule and version metadata contracts.
 - Product-type categories MUST support nested architecture-type categories through the existing recursive category contract.
-- The initial specialized categories MUST be `desktop/windows`, `web/react` and `web/react-nextjs`.
+- The approved specialized categories MUST be `desktop/windows`, `web/react`, `web/react-nextjs` and `server/nodejs-express`.
 - Specialized rule set keys MUST follow `architecture.<product-type>.<architecture-type>.<rule-name>` and match their actual locations.
 - LuaHub-authored rule sets MUST use the directory name `luahub`.
-- Existing `server`, `library`, `ui-library` and `cli` categories MUST retain their current rule sets without introducing specialized subcategories in advance.
+- The `server` category MUST use `nodejs-express` for its Node.js and Express architecture rule set; the product-type root MUST NOT retain a duplicate direct rule set.
+- Existing `library`, `ui-library` and `cli` categories MUST retain their current rule sets without introducing specialized subcategories in advance.
 - Empty categories MUST retain `items: []` until actual child categories or rule sets are registered.
 - Architectural rules MUST define project organization, directory responsibilities, program area boundaries and resource placement.
 - Architecture-type categories MUST identify actual project organization differences, including platform or framework constraints when those affect architecture.

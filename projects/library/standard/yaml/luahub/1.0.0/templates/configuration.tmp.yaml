@@ -1,0 +1,6 @@
+# Adapt the fields to the consumer's actual contract.
+application:
+  name: ''
+  enabled: false
+
+settings: {}

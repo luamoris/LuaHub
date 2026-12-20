@@ -1,0 +1,9 @@
+# Example for a repository where these paths are not build inputs.
+.git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+build/
+.cache/

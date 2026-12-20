@@ -1,0 +1,16 @@
+{
+   "name": "luahub-express-layered-example",
+   "version": "0.0.0",
+   "private": true,
+   "type": "module",
+   "engines": {
+      "node": ">=22 <23 || >=24 <25 || >=26 <27"
+   },
+   "scripts": {
+      "start": "node src/main.exm.mjs",
+      "test": "node --test tests/integration/Products.test.exm.mjs"
+   },
+   "dependencies": {
+      "express": "^5.1.0"
+   }
+}

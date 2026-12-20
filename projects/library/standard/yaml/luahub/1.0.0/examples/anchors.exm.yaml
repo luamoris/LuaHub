@@ -1,0 +1,5 @@
+# Both entries refer to the same representation node.
+primary: &shared_limits
+  max_items: 100
+  timeout_seconds: 30
+secondary: *shared_limits

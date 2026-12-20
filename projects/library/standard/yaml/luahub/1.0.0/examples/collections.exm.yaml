@@ -1,0 +1,16 @@
+catalog:
+  entries:
+    - id: '001'
+      labels:
+        - new
+        - available
+    - id: '002'
+      labels: []
+
+  coordinates: [12, 24]
+  dimensions: {width: 320, height: 240}
+
+processing_order:
+  - read
+  - validate
+  - export

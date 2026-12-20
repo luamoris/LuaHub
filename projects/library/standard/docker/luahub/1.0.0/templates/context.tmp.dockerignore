@@ -1,0 +1,8 @@
+# Rename to .dockerignore at the selected context root.
+# Keep only exclusions that are correct for the actual build.
+.git
+.env
+.env.*
+!.env.example
+*.key
+*.pem

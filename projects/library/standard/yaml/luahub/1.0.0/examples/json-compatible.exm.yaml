@@ -1,0 +1,7 @@
+name: Example
+active: true
+count: 3
+value: 2.5
+labels: [alpha, beta]
+metadata:
+  description: null

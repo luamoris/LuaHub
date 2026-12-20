@@ -1,0 +1,128 @@
+{
+   "type": "version",
+   "schema": 1,
+   "version": "1.0.0",
+   "hash": "eaf9f561bf5ef57f56d1aaebd9e9142e566068ae23d6bdfa7ee15d241e16cfcc",
+   "description": "Classical layered Node.js and Express server architecture, composition, HTTP and persistence boundaries, lifecycle, diagnostics and verification.",
+   "date": "2026-12-16",
+   "language": "en",
+   "include": [],
+   "exclude": [],
+   "rules": {
+      "path": "./RULES.md",
+      "description": "Technical layer responsibilities, explicit composition, HTTP contracts, persistence, lifecycle and development organization for Express servers."
+   },
+   "schemas": [],
+   "templates": [
+      {
+         "path": "./templates/commands.tmp.md",
+         "description": "Public command worksheet for invocation, responsibility, prerequisites and effects."
+      },
+      {
+         "path": "./templates/database.tmp.md",
+         "description": "Database integration worksheet for ownership, source authority, lifecycle and isolated verification."
+      },
+      {
+         "path": "./templates/feature.tmp.md",
+         "description": "Endpoint or operation worksheet for contracts, layer ownership, access and verification."
+      },
+      {
+         "path": "./templates/lifecycle.tmp.md",
+         "description": "Application lifecycle worksheet covering startup, repeated-signal policy, bounded shutdown and partial failure."
+      },
+      {
+         "path": "./templates/scripts.tmp.md",
+         "description": "Internal script worksheet containing actual implementations only."
+      },
+      {
+         "path": "./templates/structure.tmp.md",
+         "description": "Classical technical-layer project structure template with optional categories."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/build-layout.exm.md",
+         "description": "Generated output boundaries for direct JavaScript and compiled TypeScript servers."
+      },
+      {
+         "path": "./examples/commands.exm.md",
+         "description": "Illustrative developer command responsibilities and authorized execution effects."
+      },
+      {
+         "path": "./examples/cross-domain.exm.md",
+         "description": "Products, profile and checkout operation ownership across technical layers."
+      },
+      {
+         "path": "./examples/database-layout.exm.md",
+         "description": "Database pool, migration and transaction ownership without executable database changes."
+      },
+      {
+         "path": "./examples/middleware-order.exm.md",
+         "description": "Scenario-specific raw-body verification, parsing, access, routing and error order."
+      },
+      {
+         "path": "./examples/scripts.exm.md",
+         "description": "Illustrative internal automation contracts, not executable scripts or mandatory categories."
+      },
+      {
+         "path": "./examples/server/commands/COMMANDS.exm.md",
+         "description": "Connected sample start and integration-check invocation contracts."
+      },
+      {
+         "path": "./examples/server/package.exm.json",
+         "description": "Private Express 5 ESM package manifest for the connected synthetic example."
+      },
+      {
+         "path": "./examples/server/README.exm.md",
+         "description": "Connected example setup, public fixture scope, diagnostic callback, repeated-signal shutdown policy and unexecuted verification boundaries."
+      },
+      {
+         "path": "./examples/server/scripts/SCRIPTS.exm.md",
+         "description": "Explicit absence of unnecessary executable automation in the minimal sample."
+      },
+      {
+         "path": "./examples/server/src/App.exm.mjs",
+         "description": "Independently constructed Express application with service and trusted diagnostics dependencies."
+      },
+      {
+         "path": "./examples/server/src/controllers/ProductsController.exm.mjs",
+         "description": "Validated HTTP context translated to the public product operation and JSON response."
+      },
+      {
+         "path": "./examples/server/src/main.exm.mjs",
+         "description": "Loopback startup, bounded listener shutdown preserving signal handlers through cleanup, and allowlisted diagnostic output."
+      },
+      {
+         "path": "./examples/server/src/middleware/ErrorHandler.exm.mjs",
+         "description": "Four-argument error middleware with original-error reporting and generic public failure responses."
+      },
+      {
+         "path": "./examples/server/src/middleware/ValidateUserId.exm.mjs",
+         "description": "Bounded route identifier validation stored in request-scoped response locals."
+      },
+      {
+         "path": "./examples/server/src/repositories/ProductsRepository.exm.mjs",
+         "description": "Isolated public synthetic product source with documented record and repository contracts."
+      },
+      {
+         "path": "./examples/server/src/routes/UsersRoutes.exm.mjs",
+         "description": "Express router composing identifier validation and the product controller."
+      },
+      {
+         "path": "./examples/server/src/services/ProductsService.exm.mjs",
+         "description": "Public product listing operation and explicit projection to public response fields."
+      },
+      {
+         "path": "./examples/server/src/shared/configs/ServerConfig.exm.mjs",
+         "description": "Validated TCP port configuration with a fixed loopback bind address."
+      },
+      {
+         "path": "./examples/server/tests/integration/Products.test.exm.mjs",
+         "description": "Prepared HTTP checks for public data, invalid input, not-found and safe failure diagnostics with bodies consumed before assertions."
+      },
+      {
+         "path": "./examples/structure.exm.md",
+         "description": "Growing Express application organized by technical layers and domain subdivisions."
+      }
+   ]
+}
