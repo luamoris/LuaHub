@@ -1,20 +1,71 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "e32cad720e477f11ebfdcc5c26f4c06e01e3b8f10fae4fa8e77e1cd693cb16af",
+   "description": "Single and Multi workspace organization, project manifest schema, local rule bindings, document catalogs and lifecycle requirements.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
-      "**/_luahub.json"
+      "**/luahub.json"
    ],
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
       "description": "Single and Multi organization, naming, relative paths and project metadata."
    },
-   "schemas": [],
-   "templates": [],
-   "examples": []
+   "schemas": [
+      {
+         "path": "./schemas/luahub.schema-1.json",
+         "description": "Single and Multi project manifest contract.",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "./templates/manifest-use.tmp.md",
+         "description": "Instructions for completing and adopting project manifest templates."
+      },
+      {
+         "path": "./templates/single/luahub.tmp-1.json",
+         "description": "Single project manifest template.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/multi/luahub.tmp-1.json",
+         "description": "Multi project manifest template.",
+         "schema": 1
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/manifest-use.exm.md",
+         "description": "Adoption instructions and limitations of the illustrative workspace manifests."
+      },
+      {
+         "path": "./examples/single/luahub.exm-1.json",
+         "description": "Root Single project with managed public documentation.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/multi/luahub.exm-1.json",
+         "description": "Root Multi project with two direct children and optional lifecycle documents.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/multi/projects/application/luahub.exm-1.json",
+         "description": "Nested Multi project with one API child and inherited documentation language.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/multi/projects/application/projects/api/luahub.exm-1.json",
+         "description": "Nested Single API project with mirrored source path and inherited documentation language.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/multi/projects/cli/luahub.exm-1.json",
+         "description": "Nested Single CLI project with its own documentation language and rule selections.",
+         "schema": 1
+      }
+   ]
 }

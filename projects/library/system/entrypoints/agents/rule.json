@@ -2,7 +2,7 @@
    "id": "09286f1778d24f3187186e6f5c657cab",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.entrypoints.agents",
    "name": "LuaHub AGENTS.md Entry Point Rules",
    "description": "Formation, placement and maintenance of AGENTS.md entry points, with the shared agent workflow supplied by system.workflow.",
@@ -11,7 +11,7 @@
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

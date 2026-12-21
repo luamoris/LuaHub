@@ -1,0 +1,105 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "Project Structure",
+   "description": "Annotated physical implementation tree for a single LuaHub project.",
+   "type": "object",
+   "properties": {
+      "type": {
+         "type": "string",
+         "const": "structure",
+         "description": "Fixed document type."
+      },
+      "schema": {
+         "type": "integer",
+         "const": 1,
+         "description": "Contract revision."
+      },
+      "exclude": {
+         "type": "array",
+         "description": "Root-relative exclusion patterns; matching directories exclude their descendants.",
+         "items": {
+            "type": "string",
+            "description": "Nonempty root-relative path or glob.",
+            "pattern": "^(?:(?!\\.{1,2}(?:/|(?![\\s\\S])))[^/\\\\:\\x00-\\x1f]+/)*(?!\\.{1,2}(?![\\s\\S]))[^/\\\\:\\x00-\\x1f]+(?![\\s\\S])"
+         },
+         "uniqueItems": true
+      },
+      "items": {
+         "type": "array",
+         "description": "Entries directly inside the implementation root.",
+         "items": {
+            "$ref": "#/$defs/entry"
+         }
+      }
+   },
+   "required": [
+      "type",
+      "schema",
+      "exclude",
+      "items"
+   ],
+   "additionalProperties": false,
+   "$defs": {
+      "entry": {
+         "type": "object",
+         "description": "One physical entry in the parent directory.",
+         "properties": {
+            "name": {
+               "type": "string",
+               "description": "Actual single path segment, preserving filename spelling.",
+               "pattern": "^(?!\\.{1,2}(?![\\s\\S]))[^/\\\\:\\x00-\\x1f]+(?![\\s\\S])"
+            },
+            "type": {
+               "type": "string",
+               "description": "Physical filesystem entry type.",
+               "enum": [
+                  "directory",
+                  "file",
+                  "symlink"
+               ]
+            },
+            "description": {
+               "type": "string",
+               "description": "Optional meaningful purpose of the entry.",
+               "minLength": 1,
+               "pattern": "\\S"
+            },
+            "items": {
+               "type": "array",
+               "description": "Direct children; required only for directories.",
+               "items": {
+                  "$ref": "#/$defs/entry"
+               }
+            }
+         },
+         "required": [
+            "name",
+            "type"
+         ],
+         "additionalProperties": false,
+         "allOf": [
+            {
+               "if": {
+                  "properties": {
+                     "type": {
+                        "const": "directory"
+                     }
+                  }
+               },
+               "then": {
+                  "required": [
+                     "items"
+                  ]
+               },
+               "else": {
+                  "not": {
+                     "required": [
+                        "items"
+                     ]
+                  }
+               }
+            }
+         ]
+      }
+   }
+}

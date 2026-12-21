@@ -1,0 +1,16 @@
+{
+   "id": "",
+   "type": "requirement",
+   "schema": 1,
+   "name": "",
+   "description": "",
+   "acceptance": [
+      ""
+   ],
+   "dependencies": [
+      {
+         "project": "",
+         "requirement": ""
+      }
+   ]
+}

@@ -2,7 +2,7 @@
    "id": "e1c9b8e06c8a4ae78ae2af516b68a87f",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.app",
    "name": "LuaHub Application Description Rules",
    "description": "Purpose, implemented capabilities and current product behavior in APP.md.",
@@ -11,7 +11,7 @@
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

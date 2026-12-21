@@ -1,0 +1,11 @@
+{
+   "id": "fr_001",
+   "type": "requirement",
+   "schema": 1,
+   "name": "Local notes",
+   "description": "The application MUST create and retrieve notes without network access.",
+   "acceptance": [
+      "A note created while offline is readable after restarting the application."
+   ],
+   "dependencies": []
+}

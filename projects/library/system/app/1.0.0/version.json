@@ -1,11 +1,11 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "7053b92cbcfe7e43a6974e2194bb9c7b3552c861c7400c548a63f0387c0baf59",
+   "description": "APP.md placement, registration, functional content, information ownership, maintenance and validation for Single and Multi project nodes.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
       "**/APP.md"
    ],
@@ -15,6 +15,44 @@
       "description": "Purpose, implemented capabilities and current product behavior in APP.md."
    },
    "schemas": [],
-   "templates": [],
-   "examples": []
+   "templates": [
+      {
+         "path": "./templates/MULTI.tmp.md",
+         "description": "Multi APP.md outline for project purpose, registered children and current functionality Includes the Markdown document wrapper to complete before use."
+      },
+      {
+         "path": "./templates/SINGLE.tmp.md",
+         "description": "Single APP.md outline for project purpose and current functionality Includes the Markdown document wrapper to complete before use."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/cli.exm.md",
+         "description": "Fictional command-line utility description covering commands, output and limitations Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/desktop.exm.md",
+         "description": "Fictional desktop application description covering notes, window behavior and local storage Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/library.exm.md",
+         "description": "Fictional library description covering consumer operations and integration constraints Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/multi.exm.md",
+         "description": "Fictional Multi description covering child responsibilities and integrated behavior Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/server.exm.md",
+         "description": "Fictional service description covering reading lists, access boundaries and persistence Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/ui-library.exm.md",
+         "description": "Fictional UI library description covering components, appearance and consumer responsibilities Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/web.exm.md",
+         "description": "Fictional website description covering pages, language selection and content ownership Includes illustrative document metadata and linked contents."
+      }
+   ]
 }

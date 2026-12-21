@@ -1,0 +1,85 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "Specification Requirement",
+   "type": "object",
+   "description": "One approved product requirement.",
+   "properties": {
+      "id": {
+         "type": "string",
+         "description": "Stable project-local requirement identifier.",
+         "minLength": 1,
+         "pattern": "^(?:fr|qr|con)_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+      },
+      "type": {
+         "type": "string",
+         "description": "Fixed document type.",
+         "const": "requirement"
+      },
+      "schema": {
+         "type": "integer",
+         "description": "Schema revision.",
+         "const": 1
+      },
+      "name": {
+         "type": "string",
+         "description": "Concise requirement name.",
+         "minLength": 1,
+         "pattern": "\\S"
+      },
+      "description": {
+         "type": "string",
+         "description": "Approved, testable requirement statement.",
+         "minLength": 1,
+         "pattern": "\\S"
+      },
+      "acceptance": {
+         "type": "array",
+         "description": "Additional objective acceptance criteria.",
+         "items": {
+            "type": "string",
+            "description": "One acceptance criterion.",
+            "minLength": 1,
+            "pattern": "\\S"
+         },
+         "uniqueItems": true
+      },
+      "dependencies": {
+         "type": "array",
+         "description": "Direct requirement dependencies.",
+         "items": {
+            "type": "object",
+            "description": "Reference to a requirement in a registered project.",
+            "properties": {
+               "project": {
+                  "type": "string",
+                  "description": "Owning project identifier, 128-bit lowercase hexadecimal.",
+                  "minLength": 1,
+                  "pattern": "^[0-9a-f]{32}(?![\\s\\S])"
+               },
+               "requirement": {
+                  "type": "string",
+                  "description": "Referenced local requirement identifier.",
+                  "minLength": 1,
+                  "pattern": "^(?:fr|qr|con)_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+               }
+            },
+            "required": [
+               "project",
+               "requirement"
+            ],
+            "additionalProperties": false
+         },
+         "uniqueItems": true
+      }
+   },
+   "required": [
+      "id",
+      "type",
+      "schema",
+      "name",
+      "description",
+      "acceptance",
+      "dependencies"
+   ],
+   "additionalProperties": false
+}

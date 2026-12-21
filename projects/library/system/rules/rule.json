@@ -2,16 +2,16 @@
    "id": "72aa3eb6fbe14541bdc5a6e00eca3f41",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.rules",
-   "name": "LuaHub Rule Authoring Rules",
-   "description": "Rule authoring, requirement identifiers, metadata, scope, inheritance and overrides.",
+   "name": "LuaHub Rule Management Rules",
+   "description": "Project rule storage, exact version resolution, applicability, local derivation, custom rules, protection and authorized updates.",
    "author": "LUAMORIS",
    "protected": true,
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

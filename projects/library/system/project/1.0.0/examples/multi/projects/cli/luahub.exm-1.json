@@ -1,0 +1,169 @@
+{
+   "id": "e26b35a82bf67354d771ca902346eab5",
+   "type": "single",
+   "schema": 1,
+   "name": "CLI",
+   "description": "Command line program.",
+   "source": "projects/cli",
+   "rules": {
+      "system": {
+         "required": [
+            "system.project",
+            "system.rules",
+            "system.workflow"
+         ],
+         "optional": []
+      },
+      "architecture": "architecture.cli.nodejs.luahub",
+      "standards": [
+         "standard.javascript.luahub",
+         "standard.nodejs.luahub"
+      ]
+   },
+   "documentation": {
+      "language": "en"
+   },
+   "documents": {
+      "files": [
+         {
+            "name": "Application",
+            "description": "Implemented project functionality.",
+            "path": "APP.md",
+            "rules": {
+               "required": [
+                  "standard.kiss.luahub",
+                  "standard.markdown.luahub",
+                  "system.app"
+               ],
+               "optional": []
+            },
+            "permission": "approval"
+         },
+         {
+            "name": "Structure",
+            "description": "Source tree description.",
+            "path": "STRUCTURE.json",
+            "rules": {
+               "required": [
+                  "standard.json.luahub",
+                  "system.structure"
+               ],
+               "optional": []
+            },
+            "permission": "automatic",
+            "schema": {
+               "rule": "system.structure",
+               "path": "schemas/structure.schema-1.json"
+            }
+         }
+      ],
+      "directories": [
+         {
+            "name": "Rules",
+            "description": "Local rule bindings and resolution metadata.",
+            "path": "_rules",
+            "files": [
+               {
+                  "name": "Rule Index",
+                  "description": "Local rule configuration.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.rules"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tasks",
+            "description": "Project tasks and sprint reports.",
+            "path": "_tasks",
+            "files": [
+               {
+                  "name": "Task Index",
+                  "description": "Task and sprint navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tasks"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tests",
+            "description": "Test metadata and results.",
+            "path": "_tests",
+            "files": [
+               {
+                  "name": "Test Index",
+                  "description": "Test navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tests"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Temporary",
+            "description": "Temporary agent files.",
+            "path": "_tmp",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "Views",
+            "description": "Project views.",
+            "path": "_views",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "Registry",
+            "description": "Project registries.",
+            "path": "_registry",
+            "files": [],
+            "directories": [
+               {
+                  "name": "Regist",
+                  "description": "Software entity registry.",
+                  "path": "regist",
+                  "files": [
+                     {
+                        "name": "Registry Index",
+                        "description": "Entity navigation.",
+                        "path": "index.json",
+                        "rules": {
+                           "required": [
+                              "standard.json.luahub",
+                              "system.registry.regist"
+                           ],
+                           "optional": []
+                        },
+                        "permission": "automatic"
+                     }
+                  ],
+                  "directories": []
+               }
+            ]
+         }
+      ]
+   }
+}

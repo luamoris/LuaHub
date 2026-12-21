@@ -2,7 +2,7 @@
    "id": "86c672e1c1fe4fffb7eeb2fffeee1351",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.custom",
    "name": "LuaHub Custom Document Rules",
    "description": "Registration and maintenance of arbitrary project documents without a dedicated system rule set.",
@@ -11,7 +11,7 @@
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

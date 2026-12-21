@@ -1,11 +1,11 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for AGENTS.md entry points; rule content and templates are pending.",
+   "version": "1.0.0",
+   "hash": "ae01d8d71a366a9e4bb5c6521c2bb0b248ac78c7b76139acf2dfc7969a2ba40e",
+   "description": "AGENTS.md placement, manifest navigation, template composition, pinned workflow integration, maintenance and validation for root and nested Single and Multi projects.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
       "**/AGENTS.md"
    ],
@@ -15,6 +15,32 @@
       "description": "AGENTS.md formation, placement, project discovery references and fallback behavior."
    },
    "schemas": [],
-   "templates": [],
-   "examples": []
+   "templates": [
+      {
+         "path": "./templates/MULTI.tmp.md",
+         "description": "Multi project entrypoint template with context, manifest and root protocol placeholders Includes the Markdown document wrapper to complete before use."
+      },
+      {
+         "path": "./templates/SINGLE.tmp.md",
+         "description": "Single project entrypoint template with context, manifest and root protocol placeholders Includes the Markdown document wrapper to complete before use."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/nested-multi.exm.md",
+         "description": "Nested Multi entrypoint referring to the workspace root and its own manifest Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/nested-single.exm.md",
+         "description": "Nested Single entrypoint referring to the workspace root and its own manifest Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/root-multi.exm.md",
+         "description": "Root Multi entrypoint with manifest routing and the canonical workflow protocol Includes illustrative document metadata and linked contents."
+      },
+      {
+         "path": "./examples/root-single.exm.md",
+         "description": "Root Single entrypoint with manifest routing and the canonical workflow protocol Includes illustrative document metadata and linked contents."
+      }
+   ]
 }

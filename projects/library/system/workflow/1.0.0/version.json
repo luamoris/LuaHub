@@ -1,11 +1,11 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for the shared agent workflow; instruction content is pending.",
+   "version": "1.0.0",
+   "hash": "849017e168aabe67b6443d0a5842112e95cd8f51f21996571c8d32a2353f7b0e",
+   "description": "Nine-stage agent workflow covering context, analysis, planning, authorization, implementation, testing, documentation, validation and completion.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [],
    "exclude": [],
    "rules": {
@@ -13,6 +13,32 @@
       "description": "Universal agent workflow and shared permissions and safety boundaries, independent of entry-point format."
    },
    "schemas": [],
-   "templates": [],
-   "examples": []
+   "templates": [
+      {
+         "path": "./templates/completion.tmp.md",
+         "description": "Concise completion report template distinguishing changes, checks, documentation and limitations Includes the Markdown document wrapper to complete before use."
+      },
+      {
+         "path": "./templates/plan.tmp.md",
+         "description": "Proportionate task plan template covering scope, verification, documentation and completion criteria Includes the Markdown document wrapper to complete before use."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/blocked-task.exm.md",
+         "description": "Blocked migration scenario distinguishing authorized preparation from unapproved execution and document writes."
+      },
+      {
+         "path": "./examples/consultation.exm.md",
+         "description": "Read-only architectural consultation without unauthorized implementation or task registration."
+      },
+      {
+         "path": "./examples/implementation.exm.md",
+         "description": "Authorized implementation and regression test preparation with execution left pending."
+      },
+      {
+         "path": "./examples/multi-project.exm.md",
+         "description": "Cross-project change preserving independent rule selections and authorized scope."
+      }
+   ]
 }

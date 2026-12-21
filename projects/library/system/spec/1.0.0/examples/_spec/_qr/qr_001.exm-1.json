@@ -1,0 +1,16 @@
+{
+   "id": "qr_001",
+   "type": "requirement",
+   "schema": 1,
+   "name": "Export recovery",
+   "description": "The application MUST preserve existing notes when an export is interrupted.",
+   "acceptance": [
+      "After interrupting an export and restarting the application, every previously saved note remains readable with its original text."
+   ],
+   "dependencies": [
+      {
+         "project": "a82f01c4e7b24910b33f8c56d902ac71",
+         "requirement": "fr_003"
+      }
+   ]
+}

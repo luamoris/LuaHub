@@ -2,7 +2,7 @@
    "id": "75b4e6bf62a04f4da7fcfc6e158fa061",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.workflow",
    "name": "LuaHub Agent Workflow Rules",
    "description": "Universal agent workflow, approval, permissions, implementation, testing, documentation, validation and reporting.",
@@ -11,7 +11,7 @@
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

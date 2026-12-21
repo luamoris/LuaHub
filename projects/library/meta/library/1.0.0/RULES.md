@@ -251,7 +251,7 @@ File: `version.json`. Version metadata and resource registry.
 
 `schema` is present for resources associated with a JSON Schema and absent for other resources.
 
-- The version MUST match its directory name and, when registered, its entry in `rule.json`.
+- The version MUST match its registered entry in `rule.json`; the directory name MUST equal its `N.0.0` edition number without the optional `-beta` suffix, according to [Versioning][versioning].
 - A non-null hash MUST be calculated according to [SHA-256][sha-256].
 - An unfinished beta version MUST use null when its hash has not been finalized. A null hash MUST NOT be reported as verified integrity.
 - Stable versions MUST contain a valid non-null hash. Finalized beta versions MUST contain a valid hash when integrity verification is claimed.

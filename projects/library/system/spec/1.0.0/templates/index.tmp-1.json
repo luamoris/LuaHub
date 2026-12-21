@@ -1,0 +1,36 @@
+{
+   "type": "spec-index",
+   "schema": 1,
+   "requirements": {
+      "fr": {
+         "name": "Functional Requirements",
+         "description": "Required functionality and behavior.",
+         "path": "_fr",
+         "count": 0,
+         "next": 1,
+         "items": [
+            ""
+         ]
+      },
+      "qr": {
+         "name": "Quality Requirements",
+         "description": "Required product quality characteristics.",
+         "path": "_qr",
+         "count": 0,
+         "next": 1,
+         "items": [
+            ""
+         ]
+      },
+      "con": {
+         "name": "Constraints",
+         "description": "Mandatory product limitations and restrictions.",
+         "path": "_con",
+         "count": 0,
+         "next": 1,
+         "items": [
+            ""
+         ]
+      }
+   }
+}

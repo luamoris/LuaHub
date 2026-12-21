@@ -1,0 +1,85 @@
+{
+   "type": "structure",
+   "schema": 1,
+   "exclude": [
+      ".git",
+      "build",
+      "**/.cache"
+   ],
+   "items": [
+      {
+         "name": "resources",
+         "type": "directory",
+         "description": "Product resources.",
+         "items": [
+            {
+               "name": "icons",
+               "type": "directory",
+               "description": "Interface icon assets.",
+               "items": [
+                  {
+                     "name": "close.svg",
+                     "type": "file"
+                  },
+                  {
+                     "name": "open.svg",
+                     "type": "file"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "name": "src",
+         "type": "directory",
+         "description": "Implementation sources.",
+         "items": [
+            {
+               "name": "modules",
+               "type": "directory",
+               "description": "Independent implementation units.",
+               "items": [
+                  {
+                     "name": "processor",
+                     "type": "file",
+                     "description": "Input processing implementation."
+                  }
+               ]
+            },
+            {
+               "name": "main",
+               "type": "file",
+               "description": "Implementation entrypoint."
+            }
+         ]
+      },
+      {
+         "name": "tests",
+         "type": "directory",
+         "description": "Project verification resources.",
+         "items": [
+            {
+               "name": "fixtures",
+               "type": "directory",
+               "description": "Test fixtures.",
+               "items": []
+            }
+         ]
+      },
+      {
+         "name": "README.md",
+         "type": "file",
+         "description": "Project introduction."
+      },
+      {
+         "name": "config.json",
+         "type": "file",
+         "description": "Project configuration."
+      },
+      {
+         "name": "shared-link",
+         "type": "symlink",
+         "description": "Symbolic link represented without traversing its target."
+      }
+   ]
+}

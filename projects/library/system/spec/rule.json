@@ -2,16 +2,16 @@
    "id": "f167c8d334414874a138e0adcae15b27",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.spec",
    "name": "LuaHub Specification Rules",
-   "description": "Requirements, agreed decisions, constraints and open questions in SPEC.md.",
+   "description": "Narrative and structured project specifications, approved requirements, acceptance criteria, traceability and lifecycle management.",
    "author": "LUAMORIS",
    "protected": true,
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

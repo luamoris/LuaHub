@@ -1,0 +1,34 @@
+{
+   "schema": 1,
+   "rules": [
+      {
+         "key": "system.project",
+         "id": "cc49d5223e9840f1bb138e4515adf0aa",
+         "version": "1.0.0",
+         "source": "library",
+         "hash": "e32cad720e477f11ebfdcc5c26f4c06e01e3b8f10fae4fa8e77e1cd693cb16af"
+      },
+      {
+         "key": "local.typescript",
+         "id": "c04f13e609d45132b55fae780124ce93",
+         "version": "1.0.0-beta",
+         "source": "local",
+         "path": "_local/typescript/1.0.0",
+         "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+         "origin": {
+            "key": "standard.typescript.luahub",
+            "id": "b93e02d5f8c34021a44e9d67e013bd82",
+            "version": "1.0.0-beta",
+            "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+         }
+      },
+      {
+         "key": "custom.components",
+         "id": "d15a24f71ae56243c660bf891235dfa4",
+         "version": "1.0.0-beta",
+         "source": "custom",
+         "path": "_custom/components/1.0.0",
+         "hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      }
+   ]
+}

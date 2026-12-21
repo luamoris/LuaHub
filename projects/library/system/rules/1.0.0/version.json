@@ -1,11 +1,11 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "bedba87c1fd9a343b622e1a0cc8b2334dae89ed2071737110755769f73195940",
+   "description": "Project rule index schema, global and project-owned resource resolution, applicability, version pinning, protection and update requirements.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
       "**/RULES.md",
       "**/_rules/**"
@@ -13,9 +13,48 @@
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "Rule authoring, requirement identifiers, metadata, scope, inheritance and overrides."
+      "description": "Project rule storage, exact version resolution, applicability, local derivation, custom rules, protection and authorized updates."
    },
-   "schemas": [],
-   "templates": [],
-   "examples": []
+   "schemas": [
+      {
+         "path": "./schemas/index.schema-1.json",
+         "description": "Project rule index contract for Library, local and custom sources.",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "./templates/index.tmp-1.json",
+         "description": "Rule index template demonstrating all three source variants.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/index-use.tmp.md",
+         "description": "Instructions for completing and validating the rule index template."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/index.exm-1.json",
+         "description": "Illustrative index with Library, local and custom rule entries.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/library-only/index.exm-1.json",
+         "description": "Illustrative index containing only Library rule entries.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/local-and-custom.exm.md",
+         "description": "META package locations for local and custom rule editions."
+      },
+      {
+         "path": "./examples/resolution.exm.md",
+         "description": "Rule resolution, binding and example adoption limitations."
+      },
+      {
+         "path": "./examples/update.exm.md",
+         "description": "Authorized updates and retention of pinned rule versions."
+      }
+   ]
 }

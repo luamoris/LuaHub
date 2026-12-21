@@ -1,0 +1,587 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "LuaHub Project Manifest",
+   "description": "Manifest for one single or multi project.",
+   "type": "object",
+   "properties": {
+      "id": {
+         "description": "Persistent lowercase 128-bit hexadecimal project identifier.",
+         "type": "string",
+         "pattern": "^[0-9a-f]{32}$(?![\\s\\S])",
+         "minLength": 32,
+         "maxLength": 32
+      },
+      "type": {
+         "description": "LuaHub project organization type.",
+         "type": "string",
+         "enum": [
+            "single",
+            "multi"
+         ]
+      },
+      "schema": {
+         "description": "Project manifest schema number.",
+         "type": "integer",
+         "const": 1
+      },
+      "name": {
+         "description": "Project display name.",
+         "$ref": "#/$defs/text"
+      },
+      "description": {
+         "description": "Concise project purpose.",
+         "$ref": "#/$defs/text"
+      },
+      "source": {
+         "description": "Implementation directory relative to workspace root; single only.",
+         "type": "string",
+         "pattern": "^projects/[a-z0-9]+(?:-[a-z0-9]+)*(?:/[a-z0-9]+(?:-[a-z0-9]+)*)*$(?![\\s\\S])"
+      },
+      "projects": {
+         "description": "Direct child manifests relative to the current manifest; multi only.",
+         "type": "array",
+         "items": {
+            "description": "Direct child manifest path.",
+            "type": "string",
+            "pattern": "^projects/[a-z0-9]+(?:-[a-z0-9]+)*/luahub\\.json$(?![\\s\\S])"
+         },
+         "uniqueItems": true
+      },
+      "rules": {
+         "description": "Project-local rule bindings.",
+         "$ref": "#/$defs/projectRules"
+      },
+      "documentation": {
+         "description": "Documentation settings.",
+         "$ref": "#/$defs/documentation"
+      },
+      "documents": {
+         "description": "Registered document catalog.",
+         "$ref": "#/$defs/catalog"
+      }
+   },
+   "required": [
+      "id",
+      "type",
+      "schema",
+      "name",
+      "description",
+      "rules",
+      "documentation",
+      "documents"
+   ],
+   "additionalProperties": false,
+   "$defs": {
+      "text": {
+         "description": "Nonblank human-readable text.",
+         "type": "string",
+         "minLength": 1,
+         "pattern": "\\S"
+      },
+      "ruleKey": {
+         "description": "Unique Library or registered custom rule key.",
+         "type": "string",
+         "pattern": "^[a-z0-9-]+(?:\\.[a-z0-9-]+)+$(?![\\s\\S])"
+      },
+      "systemKey": {
+         "description": "System rule key.",
+         "type": "string",
+         "pattern": "^system(?:\\.[a-z0-9-]+)+$(?![\\s\\S])",
+         "not": {
+            "pattern": "\\.luahub$"
+         }
+      },
+      "standardKey": {
+         "description": "Standard rule key.",
+         "type": "string",
+         "pattern": "^standard(?:\\.[a-z0-9-]+){2,}$(?![\\s\\S])"
+      },
+      "architectureKey": {
+         "description": "Architecture rule key.",
+         "type": "string",
+         "pattern": "^architecture(?:\\.[a-z0-9-]+){2,}$(?![\\s\\S])"
+      },
+      "pathSegment": {
+         "description": "One portable file or directory name, without slashes or traversal.",
+         "type": "string",
+         "pattern": "^(?!\\.{1,2}(?:/|$))(?![^/]*[. ](?:/|$))[^/\\\\:\\x00-\\x1f<>|?*\"]+$(?![\\s\\S])"
+      },
+      "relativePath": {
+         "description": "Portable path relative to its specified anchor, without a leading slash or dot segment.",
+         "type": "string",
+         "pattern": "^(?!\\.{1,2}(?:/|$))(?![^/]*[. ](?:/|$))[^/\\\\:\\x00-\\x1f<>|?*\"]+(?:/(?!\\.{1,2}(?:/|$))(?![^/]*[. ](?:/|$))[^/\\\\:\\x00-\\x1f<>|?*\"]+)*$(?![\\s\\S])"
+      },
+      "language": {
+         "description": "Language tag using letters and optional hyphen-separated alphanumeric subtags.",
+         "type": "string",
+         "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$(?![\\s\\S])"
+      },
+      "bindings": {
+         "description": "Explicit active rule bindings.",
+         "type": "object",
+         "properties": {
+            "required": {
+               "description": "Rules mandatory in this context.",
+               "type": "array",
+               "items": {
+                  "description": "Required rule key.",
+                  "$ref": "#/$defs/ruleKey"
+               },
+               "uniqueItems": true
+            },
+            "optional": {
+               "description": "Active rules that can be detached if no longer selected.",
+               "type": "array",
+               "items": {
+                  "description": "Optional rule key.",
+                  "$ref": "#/$defs/ruleKey"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "required",
+            "optional"
+         ],
+         "additionalProperties": false
+      },
+      "systemBindings": {
+         "description": "Project-level system bindings.",
+         "type": "object",
+         "properties": {
+            "required": {
+               "description": "Mandatory project-level system rules.",
+               "type": "array",
+               "items": {
+                  "description": "Required system rule key.",
+                  "$ref": "#/$defs/systemKey"
+               },
+               "uniqueItems": true,
+               "contains": {
+                  "const": "system.project"
+               }
+            },
+            "optional": {
+               "description": "Selected optional project-level system rules.",
+               "type": "array",
+               "items": {
+                  "description": "Optional system rule key.",
+                  "$ref": "#/$defs/systemKey"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "required",
+            "optional"
+         ],
+         "additionalProperties": false
+      },
+      "projectRules": {
+         "description": "Rules bound to the project node.",
+         "type": "object",
+         "properties": {
+            "system": {
+               "description": "System rule bindings.",
+               "$ref": "#/$defs/systemBindings"
+            },
+            "architecture": {
+               "description": "Selected architecture, if applicable.",
+               "$ref": "#/$defs/architectureKey"
+            },
+            "standards": {
+               "description": "Selected local standard rules.",
+               "type": "array",
+               "items": {
+                  "description": "Standard rule key.",
+                  "$ref": "#/$defs/standardKey"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "system"
+         ],
+         "additionalProperties": false
+      },
+      "schemaReference": {
+         "description": "Schema resource in the effective rule version.",
+         "type": "object",
+         "properties": {
+            "rule": {
+               "description": "Rule owning the schema.",
+               "$ref": "#/$defs/ruleKey"
+            },
+            "path": {
+               "description": "Schema path relative to its rule version directory.",
+               "type": "string",
+               "pattern": "^schemas/(?:(?!\\.{1,2}(?:/|$))(?![^/]*[. ](?:/|$))[^/\\\\:\\x00-\\x1f<>|?*\"]+/)*[A-Za-z0-9_.-]+\\.schema-[1-9][0-9]*\\.json$(?![\\s\\S])"
+            }
+         },
+         "required": [
+            "rule",
+            "path"
+         ],
+         "additionalProperties": false
+      },
+      "productDoc": {
+         "description": "Managed public documentation for a single project.",
+         "type": "object",
+         "properties": {
+            "path": {
+               "description": "Source-relative documentation directory.",
+               "type": "string",
+               "const": "docs"
+            },
+            "language": {
+               "description": "Original documentation language.",
+               "$ref": "#/$defs/language"
+            },
+            "translations": {
+               "description": "Additional translation languages.",
+               "type": "array",
+               "items": {
+                  "description": "Target language tag.",
+                  "$ref": "#/$defs/language"
+               },
+               "uniqueItems": true
+            },
+            "registry": {
+               "description": "Manifest-relative documentation registry.",
+               "type": "string",
+               "const": "_registry/DOCS.json"
+            },
+            "rules": {
+               "description": "Public documentation rule bindings.",
+               "$ref": "#/$defs/bindings"
+            }
+         },
+         "required": [
+            "path",
+            "language",
+            "translations",
+            "registry",
+            "rules"
+         ],
+         "additionalProperties": false,
+         "allOf": [
+            {
+               "properties": {
+                  "rules": {
+                     "properties": {
+                        "required": {
+                           "allOf": [
+                              {
+                                 "contains": {
+                                    "const": "standard.kiss.luahub"
+                                 }
+                              },
+                              {
+                                 "contains": {
+                                    "const": "standard.markdown.luahub"
+                                 }
+                              },
+                              {
+                                 "contains": {
+                                    "const": "standard.documentation.luahub"
+                                 }
+                              }
+                           ]
+                        }
+                     }
+                  }
+               }
+            },
+            {
+               "if": {
+                  "properties": {
+                     "translations": {
+                        "minItems": 1
+                     }
+                  }
+               },
+               "then": {
+                  "properties": {
+                     "rules": {
+                        "properties": {
+                           "required": {
+                              "contains": {
+                                 "const": "standard.translation.luahub"
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            }
+         ]
+      },
+      "documentation": {
+         "description": "Internal and optional public documentation settings.",
+         "type": "object",
+         "properties": {
+            "language": {
+               "description": "Internal documentation language; required at root, otherwise inherited if omitted.",
+               "$ref": "#/$defs/language"
+            },
+            "product": {
+               "description": "Managed public documentation settings; single only.",
+               "$ref": "#/$defs/productDoc"
+            }
+         },
+         "required": [],
+         "additionalProperties": false
+      },
+      "file": {
+         "description": "Registered project document.",
+         "type": "object",
+         "properties": {
+            "name": {
+               "description": "Display name.",
+               "$ref": "#/$defs/text"
+            },
+            "description": {
+               "description": "Document purpose.",
+               "$ref": "#/$defs/text"
+            },
+            "path": {
+               "description": "File name relative to the containing catalog directory.",
+               "$ref": "#/$defs/pathSegment"
+            },
+            "rules": {
+               "description": "Required and selected optional document rules.",
+               "$ref": "#/$defs/bindings"
+            },
+            "permission": {
+               "description": "Agent write permission within the approved workflow.",
+               "type": "string",
+               "enum": [
+                  "automatic",
+                  "approval",
+                  "readonly"
+               ]
+            },
+            "schema": {
+               "description": "Schema reference when applicable.",
+               "$ref": "#/$defs/schemaReference"
+            }
+         },
+         "required": [
+            "name",
+            "description",
+            "path",
+            "rules",
+            "permission"
+         ],
+         "additionalProperties": false,
+         "allOf": [
+            {
+               "if": {
+                  "properties": {
+                     "path": {
+                        "pattern": "\\.[mM][dD]$"
+                     }
+                  }
+               },
+               "then": {
+                  "allOf": [
+                     {
+                        "properties": {
+                           "rules": {
+                              "properties": {
+                                 "required": {
+                                    "contains": {
+                                       "const": "standard.markdown.luahub"
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     },
+                     {
+                        "properties": {
+                           "rules": {
+                              "properties": {
+                                 "required": {
+                                    "contains": {
+                                       "const": "standard.kiss.luahub"
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  ]
+               }
+            },
+            {
+               "if": {
+                  "properties": {
+                     "path": {
+                        "pattern": "\\.[jJ][sS][oO][nN]$"
+                     }
+                  }
+               },
+               "then": {
+                  "properties": {
+                     "rules": {
+                        "properties": {
+                           "required": {
+                              "contains": {
+                                 "const": "standard.json.luahub"
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            }
+         ]
+      },
+      "directory": {
+         "description": "Registered directory in the document catalog.",
+         "type": "object",
+         "properties": {
+            "name": {
+               "description": "Display name.",
+               "$ref": "#/$defs/text"
+            },
+            "description": {
+               "description": "Directory purpose.",
+               "$ref": "#/$defs/text"
+            },
+            "path": {
+               "description": "Directory name relative to the containing catalog directory.",
+               "$ref": "#/$defs/pathSegment"
+            },
+            "files": {
+               "description": "Directly registered files.",
+               "type": "array",
+               "items": {
+                  "description": "Registered file.",
+                  "$ref": "#/$defs/file"
+               },
+               "uniqueItems": true
+            },
+            "directories": {
+               "description": "Directly registered child directories.",
+               "type": "array",
+               "items": {
+                  "description": "Registered child directory.",
+                  "$ref": "#/$defs/directory"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "name",
+            "description",
+            "path",
+            "files",
+            "directories"
+         ],
+         "additionalProperties": false
+      },
+      "catalog": {
+         "description": "Document catalog relative to this manifest directory.",
+         "type": "object",
+         "properties": {
+            "files": {
+               "description": "Directly registered documents.",
+               "type": "array",
+               "items": {
+                  "description": "Registered document.",
+                  "$ref": "#/$defs/file"
+               },
+               "uniqueItems": true
+            },
+            "directories": {
+               "description": "Directly registered directories.",
+               "type": "array",
+               "items": {
+                  "description": "Registered directory.",
+                  "$ref": "#/$defs/directory"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "files",
+            "directories"
+         ],
+         "additionalProperties": false
+      }
+   },
+   "allOf": [
+      {
+         "if": {
+            "properties": {
+               "type": {
+                  "const": "single"
+               }
+            }
+         },
+         "then": {
+            "required": [
+               "source"
+            ],
+            "not": {
+               "required": [
+                  "projects"
+               ]
+            },
+            "properties": {
+               "rules": {
+                  "required": [
+                     "standards"
+                  ]
+               }
+            }
+         }
+      },
+      {
+         "if": {
+            "properties": {
+               "type": {
+                  "const": "multi"
+               }
+            }
+         },
+         "then": {
+            "required": [
+               "projects"
+            ],
+            "not": {
+               "required": [
+                  "source"
+               ]
+            },
+            "properties": {
+               "rules": {
+                  "not": {
+                     "anyOf": [
+                        {
+                           "required": [
+                              "architecture"
+                           ]
+                        },
+                        {
+                           "required": [
+                              "standards"
+                           ]
+                        }
+                     ]
+                  }
+               },
+               "documentation": {
+                  "not": {
+                     "required": [
+                        "product"
+                     ]
+                  }
+               }
+            }
+         }
+      }
+   ]
+}

@@ -1,0 +1,301 @@
+{
+   "id": "",
+   "type": "single",
+   "schema": 1,
+   "name": "",
+   "description": "",
+   "source": "",
+   "rules": {
+      "system": {
+         "required": [
+            "system.project",
+            "system.rules",
+            "system.workflow"
+         ],
+         "optional": [
+            ""
+         ]
+      },
+      "architecture": "",
+      "standards": [
+         ""
+      ]
+   },
+   "documentation": {
+      "language": "",
+      "product": {
+         "path": "docs",
+         "language": "",
+         "translations": [
+            ""
+         ],
+         "registry": "_registry/DOCS.json",
+         "rules": {
+            "required": [
+               "standard.kiss.luahub",
+               "standard.markdown.luahub",
+               "standard.documentation.luahub",
+               "standard.translation.luahub"
+            ],
+            "optional": [
+               ""
+            ]
+         }
+      }
+   },
+   "documents": {
+      "files": [
+         {
+            "name": "Application",
+            "description": "Implemented project functionality.",
+            "path": "APP.md",
+            "rules": {
+               "required": [
+                  "standard.kiss.luahub",
+                  "standard.markdown.luahub",
+                  "system.app"
+               ],
+               "optional": []
+            },
+            "permission": "approval"
+         },
+         {
+            "name": "Structure",
+            "description": "Source tree description.",
+            "path": "STRUCTURE.json",
+            "rules": {
+               "required": [
+                  "standard.json.luahub",
+                  "system.structure"
+               ],
+               "optional": []
+            },
+            "permission": "automatic",
+            "schema": {
+               "rule": "system.structure",
+               "path": "schemas/structure.schema-1.json"
+            }
+         },
+         {
+            "name": "",
+            "description": "",
+            "path": "",
+            "rules": {
+               "required": [
+                  ""
+               ],
+               "optional": [
+                  ""
+               ]
+            },
+            "permission": "approval",
+            "schema": {
+               "rule": "",
+               "path": ""
+            }
+         }
+      ],
+      "directories": [
+         {
+            "name": "Rules",
+            "description": "Local rule bindings and resolution metadata.",
+            "path": "_rules",
+            "files": [
+               {
+                  "name": "Rule Index",
+                  "description": "Local rule configuration.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.rules"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tasks",
+            "description": "Project tasks and sprint reports.",
+            "path": "_tasks",
+            "files": [
+               {
+                  "name": "Task Index",
+                  "description": "Task and sprint navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tasks"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tools",
+            "description": "Workspace-wide agent tools.",
+            "path": "_tools",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "Tests",
+            "description": "Test metadata and results.",
+            "path": "_tests",
+            "files": [
+               {
+                  "name": "Test Index",
+                  "description": "Test navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tests"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Temporary",
+            "description": "Temporary agent files.",
+            "path": "_tmp",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "Views",
+            "description": "Project views.",
+            "path": "_views",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "Registry",
+            "description": "Project registries.",
+            "path": "_registry",
+            "files": [
+               {
+                  "name": "Documentation Registry",
+                  "description": "Documentation versions and translation hashes.",
+                  "path": "DOCS.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.registry.docs"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic",
+                  "schema": {
+                     "rule": "system.registry.docs",
+                     "path": "schemas/docs.schema-1.json"
+                  }
+               }
+            ],
+            "directories": [
+               {
+                  "name": "Regist",
+                  "description": "Software entity registry.",
+                  "path": "regist",
+                  "files": [
+                     {
+                        "name": "Registry Index",
+                        "description": "Entity navigation.",
+                        "path": "index.json",
+                        "rules": {
+                           "required": [
+                              "standard.json.luahub",
+                              "system.registry.regist"
+                           ],
+                           "optional": []
+                        },
+                        "permission": "automatic"
+                     }
+                  ],
+                  "directories": []
+               }
+            ]
+         },
+         {
+            "name": "",
+            "description": "",
+            "path": "",
+            "files": [
+               {
+                  "name": "",
+                  "description": "",
+                  "path": "",
+                  "rules": {
+                     "required": [
+                        ""
+                     ],
+                     "optional": [
+                        ""
+                     ]
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": [
+               {
+                  "name": "",
+                  "description": "",
+                  "path": "",
+                  "files": [],
+                  "directories": []
+               }
+            ]
+         },
+         {
+            "name": "Specification",
+            "description": "Narrative specification and approved structured requirements.",
+            "path": "_spec",
+            "files": [
+               {
+                  "name": "Specification",
+                  "description": "Technical requirements.",
+                  "path": "SPEC.md",
+                  "rules": {
+                     "required": [
+                        "standard.kiss.luahub",
+                        "standard.markdown.luahub",
+                        "system.spec"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval"
+               },
+               {
+                  "name": "Specification Index",
+                  "description": "Requirement category registration and identifier allocation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.spec"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval",
+                  "schema": {
+                     "rule": "system.spec",
+                     "path": "schemas/index.schema-1.json"
+                  }
+               }
+            ],
+            "directories": []
+         }
+      ]
+   }
+}

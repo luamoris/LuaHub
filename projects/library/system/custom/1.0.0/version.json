@@ -1,11 +1,11 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "35e5e086193ece2f6e698b0f5d67eab3a800ea5737369e0d19b8a796affd9dc5",
+   "description": "Custom document ownership, placement, formats, registration, rule and schema bindings, permissions and lifecycle requirements.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [],
    "exclude": [],
    "rules": {
@@ -14,5 +14,22 @@
    },
    "schemas": [],
    "templates": [],
-   "examples": []
+   "examples": [
+      {
+         "path": "./examples/custom-schema.exm.md",
+         "description": "Custom JSON document registration and validation using a hypothetical rule-owned schema."
+      },
+      {
+         "path": "./examples/document-registration.exm.md",
+         "description": "Nested project document registration with an explicit subdirectory and readonly permission."
+      },
+      {
+         "path": "./examples/json-document.exm.md",
+         "description": "Custom JSON document registration without a specialized schema."
+      },
+      {
+         "path": "./examples/markdown-document.exm.md",
+         "description": "Custom Markdown document registration with format rules and approval permission."
+      }
+   ]
 }

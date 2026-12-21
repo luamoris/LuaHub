@@ -1,0 +1,9 @@
+{
+   "id": "con_001",
+   "type": "requirement",
+   "schema": 1,
+   "name": "Local data storage",
+   "description": "The application MUST store note contents only on the local device.",
+   "acceptance": [],
+   "dependencies": []
+}

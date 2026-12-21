@@ -1,0 +1,37 @@
+{
+   "type": "structure",
+   "schema": 1,
+   "exclude": [
+      ""
+   ],
+   "items": [
+      {
+         "name": "",
+         "type": "directory",
+         "description": "",
+         "items": [
+            {
+               "name": "",
+               "type": "directory",
+               "description": "",
+               "items": []
+            },
+            {
+               "name": "",
+               "type": "file",
+               "description": ""
+            }
+         ]
+      },
+      {
+         "name": "",
+         "type": "file",
+         "description": ""
+      },
+      {
+         "name": "",
+         "type": "symlink",
+         "description": ""
+      }
+   ]
+}

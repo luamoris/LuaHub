@@ -1,0 +1,83 @@
+{
+   "id": "c04f13e609d45132b55fae780124ce93",
+   "type": "multi",
+   "schema": 1,
+   "name": "Application",
+   "description": "Container for the API.",
+   "projects": [
+      "projects/api/luahub.json"
+   ],
+   "rules": {
+      "system": {
+         "required": [
+            "system.project",
+            "system.rules",
+            "system.workflow"
+         ],
+         "optional": []
+      }
+   },
+   "documentation": {},
+   "documents": {
+      "files": [
+         {
+            "name": "Application",
+            "description": "Implemented project functionality.",
+            "path": "APP.md",
+            "rules": {
+               "required": [
+                  "standard.kiss.luahub",
+                  "standard.markdown.luahub",
+                  "system.app"
+               ],
+               "optional": []
+            },
+            "permission": "approval"
+         }
+      ],
+      "directories": [
+         {
+            "name": "Rules",
+            "description": "Local rule bindings and resolution metadata.",
+            "path": "_rules",
+            "files": [
+               {
+                  "name": "Rule Index",
+                  "description": "Local rule configuration.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.rules"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tasks",
+            "description": "Project tasks and sprint reports.",
+            "path": "_tasks",
+            "files": [
+               {
+                  "name": "Task Index",
+                  "description": "Task and sprint navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tasks"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         }
+      ]
+   }
+}

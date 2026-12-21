@@ -1,20 +1,80 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "2ef47d4ed39596c5f4e37780051f269ec5603b9b6b0d860b2dcaace7a9b2b786",
+   "description": "Optional specification subsystem with narrative context, structured approved requirements, stable identifiers, allocation, dependencies, permissions and validation.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
-      "**/SPEC.md"
+      "**/_spec/**"
    ],
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
-      "description": "Requirements, agreed decisions, constraints and open questions in SPEC.md."
+      "description": "Narrative and structured project specifications, approved requirements, acceptance criteria, traceability and lifecycle management."
    },
-   "schemas": [],
-   "templates": [],
-   "examples": []
+   "schemas": [
+      {
+         "path": "./schemas/index.schema-1.json",
+         "description": "Specification index contract with shared category structure and category-specific restrictions.",
+         "schema": 1
+      },
+      {
+         "path": "./schemas/requirement.schema-1.json",
+         "description": "Approved requirement record contract with acceptance criteria and direct dependencies.",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "./templates/index.tmp-1.json",
+         "description": "Specification index template with illustrative category entries to complete or remove.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/MULTI.tmp.md",
+         "description": "Multi project narrative specification outline with child responsibilities and Markdown metadata."
+      },
+      {
+         "path": "./templates/requirement.tmp-1.json",
+         "description": "Requirement record template with acceptance and dependency structures.",
+         "schema": 1
+      },
+      {
+         "path": "./templates/SINGLE.tmp.md",
+         "description": "Single project narrative specification outline with Markdown metadata and contents."
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/_spec/_con/con_001.exm-1.json",
+         "description": "Illustrative local-storage constraint.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/_spec/_fr/fr_001.exm-1.json",
+         "description": "Illustrative offline note creation and retrieval requirement.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/_spec/_fr/fr_003.exm-1.json",
+         "description": "Illustrative note export requirement with two prerequisite references.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/_spec/_qr/qr_001.exm-1.json",
+         "description": "Illustrative interrupted-export recovery quality requirement.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/_spec/index.exm-1.json",
+         "description": "Illustrative requirement index demonstrating allocation gaps and three categories.",
+         "schema": 1
+      },
+      {
+         "path": "./examples/_spec/SPEC.exm.md",
+         "description": "Illustrative narrative specification with Markdown metadata and links to the example index."
+      }
+   ]
 }

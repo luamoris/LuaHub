@@ -1,20 +1,38 @@
 {
    "type": "version",
    "schema": 1,
-   "version": "1.0.0-beta",
-   "description": "Initial metadata for this rule set; rule content is pending.",
+   "version": "1.0.0",
+   "hash": "5934d15298170e51f0b071787aa57323151d4ba6fca6e76bb7c4a0a00aac7cba",
+   "description": "Annotated physical implementation tree with explicit exclusions, recursive entry types, safe path handling, deterministic ordering and synchronization requirements.",
    "date": "2026-12-07",
    "language": "en",
-   "hash": null,
    "include": [
-      "**/_STRUCTURE.json"
+      "**/STRUCTURE.json"
    ],
    "exclude": [],
    "rules": {
       "path": "./RULES.md",
       "description": "Annotated source structure and maintenance of the project structure registry."
    },
-   "schemas": [],
-   "templates": [],
-   "examples": []
+   "schemas": [
+      {
+         "path": "./schemas/structure.schema-1.json",
+         "description": "Physical source tree contract with recursive directory, file and symbolic-link entries.",
+         "schema": 1
+      }
+   ],
+   "templates": [
+      {
+         "path": "./templates/structure.tmp-1.json",
+         "description": "Incomplete structure template demonstrating all entry types and an empty nested directory.",
+         "schema": 1
+      }
+   ],
+   "examples": [
+      {
+         "path": "./examples/structure.exm-1.json",
+         "description": "Illustrative physical tree with exclusions, annotations, deterministic ordering and symbolic links.",
+         "schema": 1
+      }
+   ]
 }

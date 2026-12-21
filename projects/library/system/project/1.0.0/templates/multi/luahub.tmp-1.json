@@ -1,0 +1,142 @@
+{
+   "id": "",
+   "type": "multi",
+   "schema": 1,
+   "name": "",
+   "description": "",
+   "projects": [
+      ""
+   ],
+   "rules": {
+      "system": {
+         "required": [
+            "system.project",
+            "system.rules",
+            "system.workflow"
+         ],
+         "optional": [
+            ""
+         ]
+      }
+   },
+   "documentation": {
+      "language": ""
+   },
+   "documents": {
+      "files": [
+         {
+            "name": "Application",
+            "description": "Implemented project functionality.",
+            "path": "APP.md",
+            "rules": {
+               "required": [
+                  "standard.kiss.luahub",
+                  "standard.markdown.luahub",
+                  "system.app"
+               ],
+               "optional": []
+            },
+            "permission": "approval"
+         },
+         {
+            "name": "",
+            "description": "",
+            "path": "",
+            "rules": {
+               "required": [
+                  ""
+               ],
+               "optional": [
+                  ""
+               ]
+            },
+            "permission": "approval",
+            "schema": {
+               "rule": "",
+               "path": ""
+            }
+         }
+      ],
+      "directories": [
+         {
+            "name": "Rules",
+            "description": "Local rule bindings and resolution metadata.",
+            "path": "_rules",
+            "files": [
+               {
+                  "name": "Rule Index",
+                  "description": "Local rule configuration.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.rules"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tasks",
+            "description": "Project tasks and sprint reports.",
+            "path": "_tasks",
+            "files": [
+               {
+                  "name": "Task Index",
+                  "description": "Task and sprint navigation.",
+                  "path": "index.json",
+                  "rules": {
+                     "required": [
+                        "standard.json.luahub",
+                        "system.tasks"
+                     ],
+                     "optional": []
+                  },
+                  "permission": "automatic"
+               }
+            ],
+            "directories": []
+         },
+         {
+            "name": "Tools",
+            "description": "Workspace-wide agent tools.",
+            "path": "_tools",
+            "files": [],
+            "directories": []
+         },
+         {
+            "name": "",
+            "description": "",
+            "path": "",
+            "files": [
+               {
+                  "name": "",
+                  "description": "",
+                  "path": "",
+                  "rules": {
+                     "required": [
+                        ""
+                     ],
+                     "optional": [
+                        ""
+                     ]
+                  },
+                  "permission": "approval"
+               }
+            ],
+            "directories": [
+               {
+                  "name": "",
+                  "description": "",
+                  "path": "",
+                  "files": [],
+                  "directories": []
+               }
+            ]
+         }
+      ]
+   }
+}

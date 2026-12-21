@@ -1,0 +1,21 @@
+{
+   "id": "fr_003",
+   "type": "requirement",
+   "schema": 1,
+   "name": "Export notes",
+   "description": "The application MUST export selected notes to UTF-8 plain-text files.",
+   "acceptance": [
+      "Each selected note is exported with its original text.",
+      "A failed export reports the error without deleting the original notes."
+   ],
+   "dependencies": [
+      {
+         "project": "a82f01c4e7b24910b33f8c56d902ac71",
+         "requirement": "fr_001"
+      },
+      {
+         "project": "a82f01c4e7b24910b33f8c56d902ac71",
+         "requirement": "con_001"
+      }
+   ]
+}

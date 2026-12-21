@@ -2,7 +2,7 @@
    "id": "cc49d5223e9840f1bb138e4515adf0aa",
    "type": "rule",
    "schema": 1,
-   "latest": null,
+   "latest": "1.0.0",
    "key": "system.project",
    "name": "LuaHub Project Rules",
    "description": "Single and Multi organization, naming, relative paths and project metadata.",
@@ -11,7 +11,7 @@
    "required": true,
    "versions": [
       {
-         "version": "1.0.0-beta",
+         "version": "1.0.0",
          "path": "./1.0.0/version.json"
       }
    ]

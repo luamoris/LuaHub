@@ -2,7 +2,7 @@
    "type": "version",
    "schema": 1,
    "version": "1.0.0",
-   "hash": "9e1bb5b80413860a0c6c4585c393da537c18431fb77836875cd7a2f2782e0c4d",
+   "hash": "9bdc61bfa61452996d0a021e0820cf1db8bd2108f8129a0555b7076949f3772a",
    "description": "Library organization and metadata contracts, state-independent edition directories, beta scaffolds and stable version integrity requirements.",
    "date": "2026-12-16",
    "language": "en",

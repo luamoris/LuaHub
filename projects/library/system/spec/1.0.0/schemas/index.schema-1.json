@@ -1,0 +1,175 @@
+{
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "Specification Index",
+   "type": "object",
+   "description": "Registry for one project specification.",
+   "properties": {
+      "type": {
+         "type": "string",
+         "description": "Fixed document type.",
+         "const": "spec-index"
+      },
+      "schema": {
+         "type": "integer",
+         "description": "Schema revision.",
+         "const": 1
+      },
+      "requirements": {
+         "type": "object",
+         "description": "All supported requirement categories.",
+         "properties": {
+            "fr": {
+               "description": "Functional Requirements category.",
+               "allOf": [
+                  {
+                     "$ref": "#/$defs/category"
+                  },
+                  {
+                     "properties": {
+                        "path": {
+                           "type": "string",
+                           "description": "Directory relative to the specification index.",
+                           "const": "_fr"
+                        },
+                        "items": {
+                           "type": "array",
+                           "description": "Ordered registered requirement identifiers.",
+                           "items": {
+                              "type": "string",
+                              "description": "Identifier belonging to this category.",
+                              "minLength": 1,
+                              "pattern": "^fr_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+                           },
+                           "uniqueItems": true
+                        }
+                     }
+                  }
+               ]
+            },
+            "qr": {
+               "description": "Quality Requirements category.",
+               "allOf": [
+                  {
+                     "$ref": "#/$defs/category"
+                  },
+                  {
+                     "properties": {
+                        "path": {
+                           "type": "string",
+                           "description": "Directory relative to the specification index.",
+                           "const": "_qr"
+                        },
+                        "items": {
+                           "type": "array",
+                           "description": "Ordered registered requirement identifiers.",
+                           "items": {
+                              "type": "string",
+                              "description": "Identifier belonging to this category.",
+                              "minLength": 1,
+                              "pattern": "^qr_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+                           },
+                           "uniqueItems": true
+                        }
+                     }
+                  }
+               ]
+            },
+            "con": {
+               "description": "Constraints category.",
+               "allOf": [
+                  {
+                     "$ref": "#/$defs/category"
+                  },
+                  {
+                     "properties": {
+                        "path": {
+                           "type": "string",
+                           "description": "Directory relative to the specification index.",
+                           "const": "_con"
+                        },
+                        "items": {
+                           "type": "array",
+                           "description": "Ordered registered requirement identifiers.",
+                           "items": {
+                              "type": "string",
+                              "description": "Identifier belonging to this category.",
+                              "minLength": 1,
+                              "pattern": "^con_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+                           },
+                           "uniqueItems": true
+                        }
+                     }
+                  }
+               ]
+            }
+         },
+         "required": [
+            "fr",
+            "qr",
+            "con"
+         ],
+         "additionalProperties": false
+      }
+   },
+   "required": [
+      "type",
+      "schema",
+      "requirements"
+   ],
+   "additionalProperties": false,
+   "$defs": {
+      "category": {
+         "type": "object",
+         "description": "Shared specification category contract.",
+         "properties": {
+            "name": {
+               "type": "string",
+               "description": "Display name of the category.",
+               "minLength": 1,
+               "pattern": "\\S"
+            },
+            "description": {
+               "type": "string",
+               "description": "Brief purpose of the category.",
+               "minLength": 1,
+               "pattern": "\\S"
+            },
+            "path": {
+               "type": "string",
+               "description": "Directory relative to the specification index.",
+               "minLength": 1
+            },
+            "count": {
+               "type": "integer",
+               "description": "Number of registered requirements in items.",
+               "minimum": 0
+            },
+            "next": {
+               "type": "integer",
+               "description": "Next available requirement number, never reduced.",
+               "minimum": 1
+            },
+            "items": {
+               "type": "array",
+               "description": "Ordered registered requirement identifiers.",
+               "items": {
+                  "type": "string",
+                  "description": "Identifier belonging to this category.",
+                  "minLength": 1,
+                  "pattern": "^(?:fr|qr|con)_(?:00[1-9]|0[1-9][0-9]|[1-9][0-9]{2,})(?![\\s\\S])"
+               },
+               "uniqueItems": true
+            }
+         },
+         "required": [
+            "name",
+            "description",
+            "path",
+            "count",
+            "next",
+            "items"
+         ],
+         "additionalProperties": false
+      }
+   }
+}
